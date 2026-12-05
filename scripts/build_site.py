@@ -681,10 +681,10 @@ def generate() -> None:
                      "./assets/css/site.css", "./assets/js/app.js", "./assets/js/ads-config.js",
                      "./assets/data/courses.json", "./assets/data/part-b-scenarios.json",
                      "./manifest.webmanifest", "./favicon.svg"]
-    service_worker = f'''const CACHE = "skillsprint-static-v9";
+    service_worker = f'''const CACHE = "skillsprint-static-v10";
 const CORE = {json.dumps(offline_files)};
-self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE))));
-self.addEventListener("activate", event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key))))));
+self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())));
+self.addEventListener("activate", event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", event => {{
   const url = new URL(event.request.url);
   if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
