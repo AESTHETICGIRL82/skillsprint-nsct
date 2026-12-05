@@ -681,23 +681,30 @@ def generate() -> None:
                      "./assets/css/site.css", "./assets/js/app.js", "./assets/js/ads-config.js",
                      "./assets/data/courses.json", "./assets/data/part-b-scenarios.json",
                      "./manifest.webmanifest", "./favicon.svg"]
-    service_worker = f'''const CACHE = "skillsprint-static-v10";
+    service_worker = f'''const CACHE = "skillsprint-static-v11";
 const CORE = {json.dumps(offline_files)};
-self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())));
+    self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache =>
+      cache.addAll(CORE.map(path => new Request(new URL(path, self.registration.scope), {{ cache: "reload" }})))
+    ).then(() => self.skipWaiting())));
 self.addEventListener("activate", event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", event => {{
   const url = new URL(event.request.url);
   if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
   const cacheRequest = event.request.mode === "navigate" ? new Request(url.origin + url.pathname) : event.request;
-  event.respondWith(caches.match(cacheRequest).then(async cached => {{
-    if (cached) return cached;
-    const response = await fetch(event.request);
-    if (response.ok && (event.request.mode === "navigate" || url.pathname.includes("/assets/"))) {{
-      const cache = await caches.open(CACHE);
-      await cache.put(cacheRequest, response.clone());
-    }}
-    return response;
-  }}));
+      event.respondWith((async () => {{
+        const cached = await caches.match(cacheRequest);
+        try {{
+          const response = await fetch(event.request, {{ cache: "no-cache" }});
+          if (response.ok && (event.request.mode === "navigate" || url.pathname.includes("/assets/"))) {{
+            const cache = await caches.open(CACHE);
+            await cache.put(cacheRequest, response.clone());
+          }}
+          return response;
+        }} catch (error) {{
+          if (cached) return cached;
+          throw error;
+        }}
+      }})());
 }});
 '''
     write("service-worker.js", service_worker)
