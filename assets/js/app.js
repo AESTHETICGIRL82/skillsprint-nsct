@@ -4,6 +4,7 @@
   const emptyState = () => ({ checks: {}, answers: {}, bookmarks: [], history: [], activityDays: [], partBDraft: "", partBDrafts: {} });
   let state = loadState();
   let catalog = null;
+  let adsChoice = "unknown";
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
@@ -66,6 +67,7 @@
     initNavigation();
     initTheme();
     initConsent();
+    initAds();
     initChecklist();
     initHome();
     initSyllabus();
@@ -100,14 +102,78 @@
   }
   function initConsent() {
     const banner = $("#consent-banner");
-    if (!banner) return;
-    let acknowledged = false;
-    try { acknowledged = localStorage.getItem("skillsprint-notice") === "yes"; } catch (_) {}
-    if (!acknowledged) banner.hidden = false;
-    $("#consent-accept")?.addEventListener("click", () => {
+    const essential = $("#consent-essential");
+    const allow = $("#consent-ads");
+    const open = $("#open-ad-choices");
+    if (!banner || !essential || !allow) return;
+    try { adsChoice = localStorage.getItem("skillsprint-ads-consent") || "unknown"; } catch (error) {
+      console.warn("Ad preference could not be read; optional ads stay disabled.", error);
+    }
+    if (!["allow", "essential"].includes(adsChoice)) banner.hidden = false;
+    const setChoice = choice => {
+      adsChoice = choice;
+      try {
+        localStorage.setItem("skillsprint-ads-consent", choice);
+      } catch (error) {
+        console.warn("Ad preference could not be saved in this browser.", error);
+      }
       banner.hidden = true;
-      try { localStorage.setItem("skillsprint-notice", "yes"); } catch (error) { console.warn("Notice preference was not saved.", error); }
+      if (choice === "allow") loadConfiguredAds();
+      else if (window.__skillsprintAdsLoaded) location.reload();
+    };
+    essential.addEventListener("click", () => setChoice("essential"));
+    allow.addEventListener("click", () => setChoice("allow"));
+    open?.addEventListener("click", () => {
+      banner.hidden = false;
+      allow.focus();
     });
+  }
+  function initAds() {
+    if (adsChoice === "allow") loadConfiguredAds();
+  }
+  function loadConfiguredAds() {
+    if (adsChoice !== "allow") return;
+    const config = window.SKILLSPRINT_ADS;
+    if (!config || config.enabled !== true || !/^ca-pub-\d+$/.test(config.publisherId || "")) return;
+    const renderSlots = () => {
+      const placements = $$("[data-ad-position]").filter(element =>
+        element.dataset.adLoaded !== "true" && /^\d+$/.test(config.slots?.[element.dataset.adPosition] || "")
+      );
+      placements.forEach(element => {
+        const ad = document.createElement("ins");
+        ad.className = "adsbygoogle";
+        ad.style.display = "block";
+        ad.dataset.adClient = config.publisherId;
+        ad.dataset.adSlot = config.slots[element.dataset.adPosition];
+        ad.dataset.adFormat = "auto";
+        ad.dataset.fullWidthResponsive = "true";
+        element.replaceChildren(ad);
+        element.dataset.adLoaded = "true";
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      });
+    };
+    if (window.__skillsprintAdsScriptLoaded) {
+      renderSlots();
+      return;
+    }
+    if (window.__skillsprintAdsScriptLoading) return;
+    const script = document.createElement("script");
+    script.async = true;
+    script.crossOrigin = "anonymous";
+    script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(config.publisherId)}`;
+    script.onload = () => {
+      window.__skillsprintAdsScriptLoading = false;
+      window.__skillsprintAdsScriptLoaded = true;
+      renderSlots();
+    };
+    script.onerror = () => {
+      window.__skillsprintAdsScriptLoading = false;
+      console.error("The configured ad script could not be loaded.");
+      $$("[data-ad-position]").forEach(element => { element.textContent = "Ad unavailable. Please try again later."; });
+    };
+    window.__skillsprintAdsScriptLoading = true;
+    window.__skillsprintAdsLoaded = true;
+    document.head.appendChild(script);
   }
   function initChecklist() {
     $$("[data-topic-check]").forEach(input => {
@@ -240,7 +306,8 @@
       const prior = sessionAnswers[q.id];
       const answered = Boolean(prior);
       const bookmark = state.bookmarks.includes(q.id);
-      area.innerHTML = `<article class="question-card"><div class="question-meta"><span class="pill">${escapeHtml(q.course)}</span><span class="pill">${escapeHtml(q.topic)}</span><span class="pill">${escapeHtml(q.cognitiveLevel)} · ${escapeHtml(q.GA)} · ${escapeHtml(q.difficulty)}</span></div><h2>Question ${index + 1} of ${questions.length}</h2><p>${escapeHtml(q.question)}</p>${q.code ? `<pre><code>${escapeHtml(q.code)}</code></pre>` : ""}<ol class="option-list">${q.options.map((option, i) => `<li><button class="option-button${answered && i === q.answer ? " correct" : ""}${answered && prior.selected === i && i !== q.answer ? " incorrect" : ""}" data-option="${i}" ${answered ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${escapeHtml(option)}</button></li>`).join("")}</ol><div class="question-actions"><button class="text-button" id="bookmark-question">${bookmark ? "★ Bookmarked" : "☆ Bookmark"}</button><a class="text-button" href="./contact.html?topic=${encodeURIComponent(q.id)}">Report an issue</a></div>${answered ? `<div class="answer-explanation"><strong>${prior.correct ? "Correct." : "Review this one."}</strong> ${escapeHtml(q.explanation)}</div>` : ""}<div class="question-actions">${answered ? '<button class="button" id="next-question">Next</button>' : mode === "timed" ? '<button class="button secondary" id="skip-question">Skip question</button>' : '<button class="text-button" id="show-hint">Show hint</button>'}</div><div id="hint" hidden class="answer-explanation">Focus on the course concept that most directly matches the task described.</div></article><div class="ad-slot between-questions" aria-label="Advertisement placeholder"><span>Ad space · currently disabled</span></div>`;
+      area.innerHTML = `<article class="question-card"><div class="question-meta"><span class="pill">${escapeHtml(q.course)}</span><span class="pill">${escapeHtml(q.topic)}</span><span class="pill">${escapeHtml(q.cognitiveLevel)} · ${escapeHtml(q.GA)} · ${escapeHtml(q.difficulty)}</span></div><h2>Question ${index + 1} of ${questions.length}</h2><p>${escapeHtml(q.question)}</p>${q.code ? `<pre><code>${escapeHtml(q.code)}</code></pre>` : ""}<ol class="option-list">${q.options.map((option, i) => `<li><button class="option-button${answered && i === q.answer ? " correct" : ""}${answered && prior.selected === i && i !== q.answer ? " incorrect" : ""}" data-option="${i}" ${answered ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${escapeHtml(option)}</button></li>`).join("")}</ol><div class="question-actions"><button class="text-button" id="bookmark-question">${bookmark ? "★ Bookmarked" : "☆ Bookmark"}</button><a class="text-button" href="./contact.html?topic=${encodeURIComponent(q.id)}">Report an issue</a></div>${answered ? `<div class="answer-explanation"><strong>${prior.correct ? "Correct." : "Review this one."}</strong> ${escapeHtml(q.explanation)}</div>` : ""}<div class="question-actions">${answered ? '<button class="button" id="next-question">Next</button>' : mode === "timed" ? '<button class="button secondary" id="skip-question">Skip question</button>' : '<button class="text-button" id="show-hint">Show hint</button>'}</div><div id="hint" hidden class="answer-explanation">Focus on the course concept that most directly matches the task described.</div></article><div class="ad-slot between-questions" data-ad-position="content" aria-label="Optional advertisement"><span>Optional ad placement · disabled until configured and allowed</span></div>`;
+      loadConfiguredAds();
       $$(".option-button", area).forEach(button => button.addEventListener("click", () => {
         const selected = Number(button.dataset.option);
         record(q, selected);
@@ -312,7 +379,8 @@
       const q = questions[index];
       if (!q) return;
       const chosen = answers[q.id];
-      area.innerHTML = `<div class="content-card"><div class="question-meta"><span class="pill">${q.section}</span><span class="pill">${escapeHtml(q.course)}</span><span class="pill">${escapeHtml(q.GA)}</span></div><h2>Question ${index + 1} of ${questions.length}</h2><p>${escapeHtml(q.question)}</p><ol class="option-list">${q.options.map((option, i) => `<li><button class="option-button${chosen === i ? " selected" : ""}" data-mock-option="${i}">${String.fromCharCode(65 + i)}. ${escapeHtml(option)}</button></li>`).join("")}</ol><button id="flag-question" class="text-button">${flags.has(q.id) ? "★ Flagged" : "☆ Flag for review"}</button><button id="mock-submit" class="button secondary">Submit exam</button></div><div class="ad-slot between-questions" aria-label="Advertisement placeholder"><span>Ad space · currently disabled</span></div><nav class="mock-nav" aria-label="Question navigation">${questions.map((item, i) => `<button aria-label="Go to question ${i + 1}" class="${answers[item.id] !== undefined ? "answered" : ""} ${flags.has(item.id) ? "flagged" : ""}" data-mock-nav="${i}">${i + 1}</button>`).join("")}</nav>`;
+      area.innerHTML = `<div class="content-card"><div class="question-meta"><span class="pill">${q.section}</span><span class="pill">${escapeHtml(q.course)}</span><span class="pill">${escapeHtml(q.GA)}</span></div><h2>Question ${index + 1} of ${questions.length}</h2><p>${escapeHtml(q.question)}</p><ol class="option-list">${q.options.map((option, i) => `<li><button class="option-button${chosen === i ? " selected" : ""}" data-mock-option="${i}">${String.fromCharCode(65 + i)}. ${escapeHtml(option)}</button></li>`).join("")}</ol><button id="flag-question" class="text-button">${flags.has(q.id) ? "★ Flagged" : "☆ Flag for review"}</button><button id="mock-submit" class="button secondary">Submit exam</button></div><div class="ad-slot between-questions" data-ad-position="content" aria-label="Optional advertisement"><span>Optional ad placement · disabled until configured and allowed</span></div><nav class="mock-nav" aria-label="Question navigation">${questions.map((item, i) => `<button aria-label="Go to question ${i + 1}" class="${answers[item.id] !== undefined ? "answered" : ""} ${flags.has(item.id) ? "flagged" : ""}" data-mock-nav="${i}">${i + 1}</button>`).join("")}</nav>`;
+      loadConfiguredAds();
       $$(".option-button", area).forEach(button => button.addEventListener("click", () => { answers[q.id] = Number(button.dataset.mockOption); render(); }));
       $$(".mock-nav button", area).forEach(button => button.addEventListener("click", () => { index = Number(button.dataset.mockNav); render(); }));
       $("#flag-question", area).addEventListener("click", () => { flags.has(q.id) ? flags.delete(q.id) : flags.add(q.id); render(); });
