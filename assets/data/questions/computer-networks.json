@@ -1,0 +1,102 @@
+[
+  {
+    "id": "computer-networks-sample-1",
+    "course": "Computer Networks",
+    "topic": "Layered models",
+    "question": "A team is considering separating communication responsibilities into interoperable layers. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "IP addressing",
+      "Routing",
+      "Transport protocols",
+      "Layered models"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Layered models”: it covers separating communication responsibilities into interoperable layers. “IP addressing” instead concerns identifying hosts and dividing an address space into networks; “Routing” instead concerns choosing paths that move packets between different networks; “Transport protocols” instead concerns providing end-to-end delivery, ordering and flow behavior between applications.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "networking/operations",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "computer-networks-sample-2",
+    "course": "Computer Networks",
+    "topic": "IP addressing",
+    "question": "Which topic best fits a study task about identifying hosts and dividing an address space into networks?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Transport protocols",
+      "Application services",
+      "IP addressing",
+      "Routing"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “IP addressing”: it covers identifying hosts and dividing an address space into networks. “Transport protocols” instead concerns providing end-to-end delivery, ordering and flow behavior between applications; “Application services” instead concerns supporting common application-level communication such as name lookup or web access; “Routing” instead concerns choosing paths that move packets between different networks.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-networks-sample-3",
+    "course": "Computer Networks",
+    "topic": "Routing",
+    "question": "When reviewing choosing paths that move packets between different networks in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Layered models",
+      "Routing",
+      "Transport protocols",
+      "Application services"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Routing”: it covers choosing paths that move packets between different networks. “Layered models” instead concerns separating communication responsibilities into interoperable layers; “Transport protocols” instead concerns providing end-to-end delivery, ordering and flow behavior between applications; “Application services” instead concerns supporting common application-level communication such as name lookup or web access.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-networks-sample-4",
+    "course": "Computer Networks",
+    "topic": "Transport protocols",
+    "question": "Which course concept directly addresses work involving providing end-to-end delivery, ordering and flow behavior between applications?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Transport protocols",
+      "Application services",
+      "Layered models",
+      "IP addressing"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Transport protocols”: it covers providing end-to-end delivery, ordering and flow behavior between applications. “Application services” instead concerns supporting common application-level communication such as name lookup or web access; “Layered models” instead concerns separating communication responsibilities into interoperable layers; “IP addressing” instead concerns identifying hosts and dividing an address space into networks.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "computer-networks-sample-5",
+    "course": "Computer Networks",
+    "topic": "Application services",
+    "question": "An assessment covers supporting common application-level communication such as name lookup or web access. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Layered models",
+      "IP addressing",
+      "Routing",
+      "Application services"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Application services”: it covers supporting common application-level communication such as name lookup or web access. “Layered models” instead concerns separating communication responsibilities into interoperable layers; “IP addressing” instead concerns identifying hosts and dividing an address space into networks; “Routing” instead concerns choosing paths that move packets between different networks.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

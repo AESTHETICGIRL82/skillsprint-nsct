@@ -1,0 +1,102 @@
+[
+  {
+    "id": "evolutionary-biology-sample-1",
+    "course": "Evolutionary Biology",
+    "topic": "Variation",
+    "question": "A team is considering describing inherited differences among individuals in a population. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Variation",
+      "Natural selection",
+      "Genetic drift",
+      "Adaptation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Variation”: it covers describing inherited differences among individuals in a population. “Natural selection” instead concerns explaining how differential reproductive success changes trait frequencies; “Genetic drift” instead concerns modeling random changes in allele frequency, especially in small populations; “Adaptation” instead concerns connecting inherited traits with improved reproductive success in an environment.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "evolutionary-biology-sample-2",
+    "course": "Evolutionary Biology",
+    "topic": "Natural selection",
+    "question": "Which topic best fits a study task about explaining how differential reproductive success changes trait frequencies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Genetic drift",
+      "Adaptation",
+      "Population evidence",
+      "Natural selection"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Natural selection”: it covers explaining how differential reproductive success changes trait frequencies. “Genetic drift” instead concerns modeling random changes in allele frequency, especially in small populations; “Adaptation” instead concerns connecting inherited traits with improved reproductive success in an environment; “Population evidence” instead concerns using population-level observations to evaluate evolutionary explanations.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "evolutionary-biology-sample-3",
+    "course": "Evolutionary Biology",
+    "topic": "Genetic drift",
+    "question": "When reviewing modeling random changes in allele frequency, especially in small populations in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Population evidence",
+      "Variation",
+      "Genetic drift",
+      "Adaptation"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Genetic drift”: it covers modeling random changes in allele frequency, especially in small populations. “Population evidence” instead concerns using population-level observations to evaluate evolutionary explanations; “Variation” instead concerns describing inherited differences among individuals in a population; “Adaptation” instead concerns connecting inherited traits with improved reproductive success in an environment.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "evolutionary-biology-sample-4",
+    "course": "Evolutionary Biology",
+    "topic": "Adaptation",
+    "question": "Which course concept directly addresses work involving connecting inherited traits with improved reproductive success in an environment?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Natural selection",
+      "Adaptation",
+      "Population evidence",
+      "Variation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Adaptation”: it covers connecting inherited traits with improved reproductive success in an environment. “Natural selection” instead concerns explaining how differential reproductive success changes trait frequencies; “Population evidence” instead concerns using population-level observations to evaluate evolutionary explanations; “Variation” instead concerns describing inherited differences among individuals in a population.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "evolutionary-biology-sample-5",
+    "course": "Evolutionary Biology",
+    "topic": "Population evidence",
+    "question": "An assessment covers using population-level observations to evaluate evolutionary explanations. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Population evidence",
+      "Variation",
+      "Natural selection",
+      "Genetic drift"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Population evidence”: it covers using population-level observations to evaluate evolutionary explanations. “Variation” instead concerns describing inherited differences among individuals in a population; “Natural selection” instead concerns explaining how differential reproductive success changes trait frequencies; “Genetic drift” instead concerns modeling random changes in allele frequency, especially in small populations.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  }
+]

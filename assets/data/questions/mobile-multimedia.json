@@ -1,0 +1,102 @@
+[
+  {
+    "id": "mobile-multimedia-sample-1",
+    "course": "Mobile Multimedia",
+    "topic": "Media representation",
+    "question": "A team is considering representing images, audio and video in digital forms. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Compression",
+      "Streaming",
+      "Mobile constraints",
+      "Media representation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Media representation”: it covers representing images, audio and video in digital forms. “Compression” instead concerns reducing media size while managing quality and fidelity trade-offs; “Streaming” instead concerns delivering media continuously while adapting to network conditions; “Mobile constraints” instead concerns designing for limited battery, screen, compute and connectivity resources.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "mobile-multimedia-sample-2",
+    "course": "Mobile Multimedia",
+    "topic": "Compression",
+    "question": "Which topic best fits a study task about reducing media size while managing quality and fidelity trade-offs?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Mobile constraints",
+      "User experience",
+      "Compression",
+      "Streaming"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Compression”: it covers reducing media size while managing quality and fidelity trade-offs. “Mobile constraints” instead concerns designing for limited battery, screen, compute and connectivity resources; “User experience” instead concerns making media controls and presentation usable on handheld devices; “Streaming” instead concerns delivering media continuously while adapting to network conditions.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "mobile-multimedia-sample-3",
+    "course": "Mobile Multimedia",
+    "topic": "Streaming",
+    "question": "When reviewing delivering media continuously while adapting to network conditions in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Media representation",
+      "Streaming",
+      "Mobile constraints",
+      "User experience"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Streaming”: it covers delivering media continuously while adapting to network conditions. “Media representation” instead concerns representing images, audio and video in digital forms; “Mobile constraints” instead concerns designing for limited battery, screen, compute and connectivity resources; “User experience” instead concerns making media controls and presentation usable on handheld devices.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "mobile-multimedia-sample-4",
+    "course": "Mobile Multimedia",
+    "topic": "Mobile constraints",
+    "question": "Which course concept directly addresses work involving designing for limited battery, screen, compute and connectivity resources?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Mobile constraints",
+      "User experience",
+      "Media representation",
+      "Compression"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Mobile constraints”: it covers designing for limited battery, screen, compute and connectivity resources. “User experience” instead concerns making media controls and presentation usable on handheld devices; “Media representation” instead concerns representing images, audio and video in digital forms; “Compression” instead concerns reducing media size while managing quality and fidelity trade-offs.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "mobile-multimedia-sample-5",
+    "course": "Mobile Multimedia",
+    "topic": "User experience",
+    "question": "An assessment covers making media controls and presentation usable on handheld devices. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Media representation",
+      "Compression",
+      "Streaming",
+      "User experience"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “User experience”: it covers making media controls and presentation usable on handheld devices. “Media representation” instead concerns representing images, audio and video in digital forms; “Compression” instead concerns reducing media size while managing quality and fidelity trade-offs; “Streaming” instead concerns delivering media continuously while adapting to network conditions.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  }
+]

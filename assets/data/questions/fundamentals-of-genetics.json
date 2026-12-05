@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fundamentals-of-genetics-sample-1",
+    "course": "Fundamentals of Genetics",
+    "topic": "DNA and genes",
+    "question": "A team is considering relating hereditary information to genes and their molecular material. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "DNA and genes",
+      "Inheritance",
+      "Alleles and genotypes",
+      "Gene expression"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “DNA and genes”: it covers relating hereditary information to genes and their molecular material. “Inheritance” instead concerns predicting how inherited variants may pass between generations; “Alleles and genotypes” instead concerns distinguishing an organism's allele combination from its observable traits; “Gene expression” instead concerns explaining how genetic information is used to produce functional products.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "data management/SQL",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "fundamentals-of-genetics-sample-2",
+    "course": "Fundamentals of Genetics",
+    "topic": "Inheritance",
+    "question": "Which topic best fits a study task about predicting how inherited variants may pass between generations?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Alleles and genotypes",
+      "Gene expression",
+      "Population genetics",
+      "Inheritance"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Inheritance”: it covers predicting how inherited variants may pass between generations. “Alleles and genotypes” instead concerns distinguishing an organism's allele combination from its observable traits; “Gene expression” instead concerns explaining how genetic information is used to produce functional products; “Population genetics” instead concerns studying genetic variation and change across populations.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "fundamentals-of-genetics-sample-3",
+    "course": "Fundamentals of Genetics",
+    "topic": "Alleles and genotypes",
+    "question": "When reviewing distinguishing an organism's allele combination from its observable traits in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Population genetics",
+      "DNA and genes",
+      "Alleles and genotypes",
+      "Gene expression"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Alleles and genotypes”: it covers distinguishing an organism's allele combination from its observable traits. “Population genetics” instead concerns studying genetic variation and change across populations; “DNA and genes” instead concerns relating hereditary information to genes and their molecular material; “Gene expression” instead concerns explaining how genetic information is used to produce functional products.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "fundamentals-of-genetics-sample-4",
+    "course": "Fundamentals of Genetics",
+    "topic": "Gene expression",
+    "question": "Which course concept directly addresses work involving explaining how genetic information is used to produce functional products?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Inheritance",
+      "Gene expression",
+      "Population genetics",
+      "DNA and genes"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Gene expression”: it covers explaining how genetic information is used to produce functional products. “Inheritance” instead concerns predicting how inherited variants may pass between generations; “Population genetics” instead concerns studying genetic variation and change across populations; “DNA and genes” instead concerns relating hereditary information to genes and their molecular material.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "fundamentals-of-genetics-sample-5",
+    "course": "Fundamentals of Genetics",
+    "topic": "Population genetics",
+    "question": "An assessment covers studying genetic variation and change across populations. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Population genetics",
+      "DNA and genes",
+      "Inheritance",
+      "Alleles and genotypes"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Population genetics”: it covers studying genetic variation and change across populations. “DNA and genes” instead concerns relating hereditary information to genes and their molecular material; “Inheritance” instead concerns predicting how inherited variants may pass between generations; “Alleles and genotypes” instead concerns distinguishing an organism's allele combination from its observable traits.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "signals-and-systems-sample-1",
+    "course": "Signals & Systems",
+    "topic": "Continuous and discrete signals",
+    "question": "A team is considering distinguishing signals that vary continuously from sampled sequences. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Frequency response",
+      "Continuous and discrete signals",
+      "LTI systems",
+      "Convolution"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Continuous and discrete signals”: it covers distinguishing signals that vary continuously from sampled sequences. “Frequency response” instead concerns examining how a system responds to different frequency components; “LTI systems” instead concerns characterizing systems whose response to combined inputs follows linearity and time invariance; “Convolution” instead concerns computing the output of an LTI system from its input and impulse response.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "concurrency/synchronisation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "signals-and-systems-sample-2",
+    "course": "Signals & Systems",
+    "topic": "LTI systems",
+    "question": "Which topic best fits a study task about characterizing systems whose response to combined inputs follows linearity and time invariance?",
+    "code": null,
+    "language": null,
+    "options": [
+      "LTI systems",
+      "Convolution",
+      "Frequency response",
+      "Sampling"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “LTI systems”: it covers characterizing systems whose response to combined inputs follows linearity and time invariance. “Convolution” instead concerns computing the output of an LTI system from its input and impulse response; “Frequency response” instead concerns examining how a system responds to different frequency components; “Sampling” instead concerns choosing sample rates and filters to represent a band-limited signal.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "signals-and-systems-sample-3",
+    "course": "Signals & Systems",
+    "topic": "Convolution",
+    "question": "When reviewing computing the output of an LTI system from its input and impulse response in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Frequency response",
+      "Sampling",
+      "Continuous and discrete signals",
+      "Convolution"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Convolution”: it covers computing the output of an LTI system from its input and impulse response. “Frequency response” instead concerns examining how a system responds to different frequency components; “Sampling” instead concerns choosing sample rates and filters to represent a band-limited signal; “Continuous and discrete signals” instead concerns distinguishing signals that vary continuously from sampled sequences.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "signals-and-systems-sample-4",
+    "course": "Signals & Systems",
+    "topic": "Frequency response",
+    "question": "Which course concept directly addresses work involving examining how a system responds to different frequency components?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Continuous and discrete signals",
+      "LTI systems",
+      "Frequency response",
+      "Sampling"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Frequency response”: it covers examining how a system responds to different frequency components. “Continuous and discrete signals” instead concerns distinguishing signals that vary continuously from sampled sequences; “LTI systems” instead concerns characterizing systems whose response to combined inputs follows linearity and time invariance; “Sampling” instead concerns choosing sample rates and filters to represent a band-limited signal.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "networking/operations",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "signals-and-systems-sample-5",
+    "course": "Signals & Systems",
+    "topic": "Sampling",
+    "question": "An assessment covers choosing sample rates and filters to represent a band-limited signal. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Convolution",
+      "Sampling",
+      "Continuous and discrete signals",
+      "LTI systems"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Sampling”: it covers choosing sample rates and filters to represent a band-limited signal. “Convolution” instead concerns computing the output of an LTI system from its input and impulse response; “Continuous and discrete signals” instead concerns distinguishing signals that vary continuously from sampled sequences; “LTI systems” instead concerns characterizing systems whose response to combined inputs follows linearity and time invariance.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

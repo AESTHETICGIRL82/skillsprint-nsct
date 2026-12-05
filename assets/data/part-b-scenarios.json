@@ -1,0 +1,26 @@
+[
+  {
+    "title": "A campus clinic wants a safe appointment-booking assistant",
+    "prompt": "Design a prompt that asks an AI to help draft a requirements plan for a campus clinic appointment-booking assistant. Address privacy, roles, booking conflicts and validation."
+  },
+  {
+    "title": "A small retailer needs a stock dashboard",
+    "prompt": "Design a prompt to request a clear data-analysis plan for a small retailer's stock records. Specify questions, assumptions, data-quality checks and useful output formats."
+  },
+  {
+    "title": "A library is migrating its catalogue",
+    "prompt": "Design a prompt for an implementation plan to migrate a library catalogue to a new database. Include constraints, staged checks, rollback and acceptance criteria."
+  },
+  {
+    "title": "A student team is debugging an intermittent failure",
+    "prompt": "Design a prompt that asks for a systematic debugging investigation of an intermittent failure in a student-built web service. Require evidence-led hypotheses and safe tests."
+  },
+  {
+    "title": "A local service needs a network upgrade",
+    "prompt": "Design a prompt for a network upgrade proposal for a small local service. Include requirements gathering, security, availability, cost trade-offs and a validation plan."
+  },
+  {
+    "title": "A dataset may contain sensitive attributes",
+    "prompt": "Design a prompt for a responsible machine-learning project review of a dataset that may contain sensitive attributes. Require leakage checks, evaluation design, limitations and safeguards."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "database-systems-sample-1",
+    "course": "Database Systems",
+    "topic": "Relational model",
+    "question": "A team is considering organizing related records into relations with defined attributes. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Relational model",
+      "SQL and joins",
+      "Normalization",
+      "Transactions"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Relational model”: it covers organizing related records into relations with defined attributes. “SQL and joins” instead concerns selecting, combining and changing relational data with declarative queries; “Normalization” instead concerns reducing update anomalies by structuring dependencies across relations; “Transactions” instead concerns keeping a group of database changes atomic and consistent under concurrent work.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "data management/SQL",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "database-systems-sample-2",
+    "course": "Database Systems",
+    "topic": "SQL and joins",
+    "question": "Which topic best fits a study task about selecting, combining and changing relational data with declarative queries?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Normalization",
+      "Transactions",
+      "Indexes and query plans",
+      "SQL and joins"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “SQL and joins”: it covers selecting, combining and changing relational data with declarative queries. “Normalization” instead concerns reducing update anomalies by structuring dependencies across relations; “Transactions” instead concerns keeping a group of database changes atomic and consistent under concurrent work; “Indexes and query plans” instead concerns speeding up selected lookups while considering storage and write costs.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "database-systems-sample-3",
+    "course": "Database Systems",
+    "topic": "Normalization",
+    "question": "When reviewing reducing update anomalies by structuring dependencies across relations in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Indexes and query plans",
+      "Relational model",
+      "Normalization",
+      "Transactions"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Normalization”: it covers reducing update anomalies by structuring dependencies across relations. “Indexes and query plans” instead concerns speeding up selected lookups while considering storage and write costs; “Relational model” instead concerns organizing related records into relations with defined attributes; “Transactions” instead concerns keeping a group of database changes atomic and consistent under concurrent work.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "database-systems-sample-4",
+    "course": "Database Systems",
+    "topic": "Transactions",
+    "question": "Which course concept directly addresses work involving keeping a group of database changes atomic and consistent under concurrent work?",
+    "code": null,
+    "language": null,
+    "options": [
+      "SQL and joins",
+      "Transactions",
+      "Indexes and query plans",
+      "Relational model"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Transactions”: it covers keeping a group of database changes atomic and consistent under concurrent work. “SQL and joins” instead concerns selecting, combining and changing relational data with declarative queries; “Indexes and query plans” instead concerns speeding up selected lookups while considering storage and write costs; “Relational model” instead concerns organizing related records into relations with defined attributes.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "database-systems-sample-5",
+    "course": "Database Systems",
+    "topic": "Indexes and query plans",
+    "question": "An assessment covers speeding up selected lookups while considering storage and write costs. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Indexes and query plans",
+      "Relational model",
+      "SQL and joins",
+      "Normalization"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Indexes and query plans”: it covers speeding up selected lookups while considering storage and write costs. “Relational model” instead concerns organizing related records into relations with defined attributes; “SQL and joins” instead concerns selecting, combining and changing relational data with declarative queries; “Normalization” instead concerns reducing update anomalies by structuring dependencies across relations.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

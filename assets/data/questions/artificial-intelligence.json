@@ -1,0 +1,102 @@
+[
+  {
+    "id": "artificial-intelligence-sample-1",
+    "course": "Artificial Intelligence",
+    "topic": "Problem formulation",
+    "question": "A team is considering defining states, actions, goals and costs for an intelligent agent. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Uncertainty",
+      "Problem formulation",
+      "Search strategies",
+      "Knowledge representation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Problem formulation”: it covers defining states, actions, goals and costs for an intelligent agent. “Uncertainty” instead concerns making decisions when observations or outcomes are uncertain; “Search strategies” instead concerns exploring possible states to find a route toward a goal; “Knowledge representation” instead concerns representing facts and relationships so a system can reason over them.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "AI/ML practice",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "artificial-intelligence-sample-2",
+    "course": "Artificial Intelligence",
+    "topic": "Search strategies",
+    "question": "Which topic best fits a study task about exploring possible states to find a route toward a goal?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Search strategies",
+      "Knowledge representation",
+      "Uncertainty",
+      "Responsible AI"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Search strategies”: it covers exploring possible states to find a route toward a goal. “Knowledge representation” instead concerns representing facts and relationships so a system can reason over them; “Uncertainty” instead concerns making decisions when observations or outcomes are uncertain; “Responsible AI” instead concerns considering transparency, fairness and human impact in AI systems.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "artificial-intelligence-sample-3",
+    "course": "Artificial Intelligence",
+    "topic": "Knowledge representation",
+    "question": "When reviewing representing facts and relationships so a system can reason over them in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Uncertainty",
+      "Responsible AI",
+      "Problem formulation",
+      "Knowledge representation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Knowledge representation”: it covers representing facts and relationships so a system can reason over them. “Uncertainty” instead concerns making decisions when observations or outcomes are uncertain; “Responsible AI” instead concerns considering transparency, fairness and human impact in AI systems; “Problem formulation” instead concerns defining states, actions, goals and costs for an intelligent agent.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "artificial-intelligence-sample-4",
+    "course": "Artificial Intelligence",
+    "topic": "Uncertainty",
+    "question": "Which course concept directly addresses work involving making decisions when observations or outcomes are uncertain?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Problem formulation",
+      "Search strategies",
+      "Uncertainty",
+      "Responsible AI"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Uncertainty”: it covers making decisions when observations or outcomes are uncertain. “Problem formulation” instead concerns defining states, actions, goals and costs for an intelligent agent; “Search strategies” instead concerns exploring possible states to find a route toward a goal; “Responsible AI” instead concerns considering transparency, fairness and human impact in AI systems.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "data management/SQL",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "artificial-intelligence-sample-5",
+    "course": "Artificial Intelligence",
+    "topic": "Responsible AI",
+    "question": "An assessment covers considering transparency, fairness and human impact in AI systems. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Knowledge representation",
+      "Responsible AI",
+      "Problem formulation",
+      "Search strategies"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Responsible AI”: it covers considering transparency, fairness and human impact in AI systems. “Knowledge representation” instead concerns representing facts and relationships so a system can reason over them; “Problem formulation” instead concerns defining states, actions, goals and costs for an intelligent agent; “Search strategies” instead concerns exploring possible states to find a route toward a goal.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

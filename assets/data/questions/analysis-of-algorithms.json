@@ -1,0 +1,102 @@
+[
+  {
+    "id": "analysis-of-algorithms-sample-1",
+    "course": "Analysis of Algorithms",
+    "topic": "Asymptotic analysis",
+    "question": "A team is considering describing how resource use grows as input size increases. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Sorting and searching",
+      "Greedy and dynamic programming",
+      "Asymptotic analysis",
+      "Recurrences"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Asymptotic analysis”: it covers describing how resource use grows as input size increases. “Sorting and searching” instead concerns ordering items or locating a target in a collection; “Greedy and dynamic programming” instead concerns building solutions through local choices or reused subproblem results; “Recurrences” instead concerns solving running-time relations formed by recursive algorithms.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "algorithms",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "analysis-of-algorithms-sample-2",
+    "course": "Analysis of Algorithms",
+    "topic": "Recurrences",
+    "question": "Which topic best fits a study task about solving running-time relations formed by recursive algorithms?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Graph algorithms",
+      "Recurrences",
+      "Sorting and searching",
+      "Greedy and dynamic programming"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Recurrences”: it covers solving running-time relations formed by recursive algorithms. “Graph algorithms” instead concerns solving problems whose inputs are vertices, edges and paths; “Sorting and searching” instead concerns ordering items or locating a target in a collection; “Greedy and dynamic programming” instead concerns building solutions through local choices or reused subproblem results.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "analysis-of-algorithms-sample-3",
+    "course": "Analysis of Algorithms",
+    "topic": "Sorting and searching",
+    "question": "When reviewing ordering items or locating a target in a collection in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Sorting and searching",
+      "Greedy and dynamic programming",
+      "Graph algorithms",
+      "Asymptotic analysis"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Sorting and searching”: it covers ordering items or locating a target in a collection. “Greedy and dynamic programming” instead concerns building solutions through local choices or reused subproblem results; “Graph algorithms” instead concerns solving problems whose inputs are vertices, edges and paths; “Asymptotic analysis” instead concerns describing how resource use grows as input size increases.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "analysis-of-algorithms-sample-4",
+    "course": "Analysis of Algorithms",
+    "topic": "Greedy and dynamic programming",
+    "question": "Which course concept directly addresses work involving building solutions through local choices or reused subproblem results?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Graph algorithms",
+      "Asymptotic analysis",
+      "Recurrences",
+      "Greedy and dynamic programming"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Greedy and dynamic programming”: it covers building solutions through local choices or reused subproblem results. “Graph algorithms” instead concerns solving problems whose inputs are vertices, edges and paths; “Asymptotic analysis” instead concerns describing how resource use grows as input size increases; “Recurrences” instead concerns solving running-time relations formed by recursive algorithms.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "analysis-of-algorithms-sample-5",
+    "course": "Analysis of Algorithms",
+    "topic": "Graph algorithms",
+    "question": "An assessment covers solving problems whose inputs are vertices, edges and paths. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Recurrences",
+      "Sorting and searching",
+      "Graph algorithms",
+      "Asymptotic analysis"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Graph algorithms”: it covers solving problems whose inputs are vertices, edges and paths. “Recurrences” instead concerns solving running-time relations formed by recursive algorithms; “Sorting and searching” instead concerns ordering items or locating a target in a collection; “Asymptotic analysis” instead concerns describing how resource use grows as input size increases.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

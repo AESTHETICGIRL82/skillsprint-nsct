@@ -1,0 +1,102 @@
+[
+  {
+    "id": "digital-forensics-sample-1",
+    "course": "Digital Forensics",
+    "topic": "Evidence handling",
+    "question": "A team is considering maintaining documented custody and handling of potential evidence. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Acquisition",
+      "Integrity and hashing",
+      "Timeline analysis",
+      "Evidence handling"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Evidence handling”: it covers maintaining documented custody and handling of potential evidence. “Acquisition” instead concerns creating a reliable copy of digital media for examination; “Integrity and hashing” instead concerns checking that evidence has not changed using a digest value; “Timeline analysis” instead concerns ordering events from artifacts and timestamps to reconstruct activity.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "networking/operations",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "digital-forensics-sample-2",
+    "course": "Digital Forensics",
+    "topic": "Acquisition",
+    "question": "Which topic best fits a study task about creating a reliable copy of digital media for examination?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Timeline analysis",
+      "Reporting",
+      "Acquisition",
+      "Integrity and hashing"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Acquisition”: it covers creating a reliable copy of digital media for examination. “Timeline analysis” instead concerns ordering events from artifacts and timestamps to reconstruct activity; “Reporting” instead concerns communicating methods, findings and limitations in a defensible record; “Integrity and hashing” instead concerns checking that evidence has not changed using a digest value.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "digital-forensics-sample-3",
+    "course": "Digital Forensics",
+    "topic": "Integrity and hashing",
+    "question": "When reviewing checking that evidence has not changed using a digest value in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Evidence handling",
+      "Integrity and hashing",
+      "Timeline analysis",
+      "Reporting"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Integrity and hashing”: it covers checking that evidence has not changed using a digest value. “Evidence handling” instead concerns maintaining documented custody and handling of potential evidence; “Timeline analysis” instead concerns ordering events from artifacts and timestamps to reconstruct activity; “Reporting” instead concerns communicating methods, findings and limitations in a defensible record.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "digital-forensics-sample-4",
+    "course": "Digital Forensics",
+    "topic": "Timeline analysis",
+    "question": "Which course concept directly addresses work involving ordering events from artifacts and timestamps to reconstruct activity?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Timeline analysis",
+      "Reporting",
+      "Evidence handling",
+      "Acquisition"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Timeline analysis”: it covers ordering events from artifacts and timestamps to reconstruct activity. “Reporting” instead concerns communicating methods, findings and limitations in a defensible record; “Evidence handling” instead concerns maintaining documented custody and handling of potential evidence; “Acquisition” instead concerns creating a reliable copy of digital media for examination.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "digital-forensics-sample-5",
+    "course": "Digital Forensics",
+    "topic": "Reporting",
+    "question": "An assessment covers communicating methods, findings and limitations in a defensible record. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Evidence handling",
+      "Acquisition",
+      "Integrity and hashing",
+      "Reporting"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Reporting”: it covers communicating methods, findings and limitations in a defensible record. “Evidence handling” instead concerns maintaining documented custody and handling of potential evidence; “Acquisition” instead concerns creating a reliable copy of digital media for examination; “Integrity and hashing” instead concerns checking that evidence has not changed using a digest value.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "data-structures-sample-1",
+    "course": "Data Structures",
+    "topic": "Arrays and linked lists",
+    "question": "A team is considering storing indexed items contiguously for direct access. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Hash tables",
+      "Arrays and linked lists",
+      "Stacks and queues",
+      "Trees and heaps"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Arrays and linked lists”: it covers storing indexed items contiguously for direct access. “Hash tables” instead concerns mapping keys to locations for expected fast lookup; “Stacks and queues” instead concerns linking elements so insertion does not require shifting a contiguous block; “Trees and heaps” instead concerns representing hierarchical relationships and supporting priority removal.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "algorithms",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "data-structures-sample-2",
+    "course": "Data Structures",
+    "topic": "Stacks and queues",
+    "question": "Which topic best fits a study task about linking elements so insertion does not require shifting a contiguous block?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Stacks and queues",
+      "Trees and heaps",
+      "Hash tables",
+      "Graph representations"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Stacks and queues”: it covers linking elements so insertion does not require shifting a contiguous block. “Trees and heaps” instead concerns representing hierarchical relationships and supporting priority removal; “Hash tables” instead concerns mapping keys to locations for expected fast lookup; “Graph representations” instead concerns modeling vertices and the connections between them.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-structures-sample-3",
+    "course": "Data Structures",
+    "topic": "Trees and heaps",
+    "question": "When reviewing representing hierarchical relationships and supporting priority removal in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Hash tables",
+      "Graph representations",
+      "Arrays and linked lists",
+      "Trees and heaps"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Trees and heaps”: it covers representing hierarchical relationships and supporting priority removal. “Hash tables” instead concerns mapping keys to locations for expected fast lookup; “Graph representations” instead concerns modeling vertices and the connections between them; “Arrays and linked lists” instead concerns storing indexed items contiguously for direct access.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-structures-sample-4",
+    "course": "Data Structures",
+    "topic": "Hash tables",
+    "question": "Which course concept directly addresses work involving mapping keys to locations for expected fast lookup?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Arrays and linked lists",
+      "Stacks and queues",
+      "Hash tables",
+      "Graph representations"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Hash tables”: it covers mapping keys to locations for expected fast lookup. “Arrays and linked lists” instead concerns storing indexed items contiguously for direct access; “Stacks and queues” instead concerns linking elements so insertion does not require shifting a contiguous block; “Graph representations” instead concerns modeling vertices and the connections between them.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "data-structures-sample-5",
+    "course": "Data Structures",
+    "topic": "Graph representations",
+    "question": "An assessment covers modeling vertices and the connections between them. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Trees and heaps",
+      "Graph representations",
+      "Arrays and linked lists",
+      "Stacks and queues"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Graph representations”: it covers modeling vertices and the connections between them. “Trees and heaps” instead concerns representing hierarchical relationships and supporting priority removal; “Arrays and linked lists” instead concerns storing indexed items contiguously for direct access; “Stacks and queues” instead concerns linking elements so insertion does not require shifting a contiguous block.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

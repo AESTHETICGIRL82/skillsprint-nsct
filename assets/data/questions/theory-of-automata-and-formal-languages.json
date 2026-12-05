@@ -1,0 +1,102 @@
+[
+  {
+    "id": "theory-of-automata-and-formal-languages-sample-1",
+    "course": "Theory of Automata & Formal Languages",
+    "topic": "Regular languages",
+    "question": "A team is considering describing sets of strings that can be recognized by finite-state models. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Pushdown automata",
+      "Regular languages",
+      "Finite automata",
+      "Context-free grammars"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Regular languages”: it covers describing sets of strings that can be recognized by finite-state models. “Pushdown automata” instead concerns recognizing nested structures with a stack-like memory model; “Finite automata” instead concerns modeling recognition with a finite number of states and transitions; “Context-free grammars” instead concerns specifying nested strings with recursive production rules.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "algorithms",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "theory-of-automata-and-formal-languages-sample-2",
+    "course": "Theory of Automata & Formal Languages",
+    "topic": "Finite automata",
+    "question": "Which topic best fits a study task about modeling recognition with a finite number of states and transitions?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Finite automata",
+      "Context-free grammars",
+      "Pushdown automata",
+      "Decidability"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Finite automata”: it covers modeling recognition with a finite number of states and transitions. “Context-free grammars” instead concerns specifying nested strings with recursive production rules; “Pushdown automata” instead concerns recognizing nested structures with a stack-like memory model; “Decidability” instead concerns determining whether a general class of problems has an algorithmic solution.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "theory-of-automata-and-formal-languages-sample-3",
+    "course": "Theory of Automata & Formal Languages",
+    "topic": "Context-free grammars",
+    "question": "When reviewing specifying nested strings with recursive production rules in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Pushdown automata",
+      "Decidability",
+      "Regular languages",
+      "Context-free grammars"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Context-free grammars”: it covers specifying nested strings with recursive production rules. “Pushdown automata” instead concerns recognizing nested structures with a stack-like memory model; “Decidability” instead concerns determining whether a general class of problems has an algorithmic solution; “Regular languages” instead concerns describing sets of strings that can be recognized by finite-state models.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "theory-of-automata-and-formal-languages-sample-4",
+    "course": "Theory of Automata & Formal Languages",
+    "topic": "Pushdown automata",
+    "question": "Which course concept directly addresses work involving recognizing nested structures with a stack-like memory model?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Regular languages",
+      "Finite automata",
+      "Pushdown automata",
+      "Decidability"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Pushdown automata”: it covers recognizing nested structures with a stack-like memory model. “Regular languages” instead concerns describing sets of strings that can be recognized by finite-state models; “Finite automata” instead concerns modeling recognition with a finite number of states and transitions; “Decidability” instead concerns determining whether a general class of problems has an algorithmic solution.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "theory-of-automata-and-formal-languages-sample-5",
+    "course": "Theory of Automata & Formal Languages",
+    "topic": "Decidability",
+    "question": "An assessment covers determining whether a general class of problems has an algorithmic solution. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Context-free grammars",
+      "Decidability",
+      "Regular languages",
+      "Finite automata"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Decidability”: it covers determining whether a general class of problems has an algorithmic solution. “Context-free grammars” instead concerns specifying nested strings with recursive production rules; “Regular languages” instead concerns describing sets of strings that can be recognized by finite-state models; “Finite automata” instead concerns modeling recognition with a finite number of states and transitions.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

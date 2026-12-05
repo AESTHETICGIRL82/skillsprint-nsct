@@ -1,0 +1,102 @@
+[
+  {
+    "id": "programming-fundamentals-sample-1",
+    "course": "Programming Fundamentals",
+    "topic": "Variables and types",
+    "question": "A team is considering choosing a representation that constrains the values a variable can hold. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Variables and types",
+      "Control flow",
+      "Functions and scope",
+      "Arrays and strings"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Variables and types”: it covers choosing a representation that constrains the values a variable can hold. “Control flow” instead concerns controlling which statements run next, including repetition and branching; “Functions and scope” instead concerns reusing a named operation while managing where its names are visible; “Arrays and strings” instead concerns processing ordered collections of values and character sequences.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "code reading/debugging",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "programming-fundamentals-sample-2",
+    "course": "Programming Fundamentals",
+    "topic": "Control flow",
+    "question": "Which topic best fits a study task about controlling which statements run next, including repetition and branching?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Functions and scope",
+      "Arrays and strings",
+      "Testing and debugging",
+      "Control flow"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Control flow”: it covers controlling which statements run next, including repetition and branching. “Functions and scope” instead concerns reusing a named operation while managing where its names are visible; “Arrays and strings” instead concerns processing ordered collections of values and character sequences; “Testing and debugging” instead concerns finding and correcting defects with deliberate checks.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "programming-fundamentals-sample-3",
+    "course": "Programming Fundamentals",
+    "topic": "Functions and scope",
+    "question": "When reviewing reusing a named operation while managing where its names are visible in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Testing and debugging",
+      "Variables and types",
+      "Functions and scope",
+      "Arrays and strings"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Functions and scope”: it covers reusing a named operation while managing where its names are visible. “Testing and debugging” instead concerns finding and correcting defects with deliberate checks; “Variables and types” instead concerns choosing a representation that constrains the values a variable can hold; “Arrays and strings” instead concerns processing ordered collections of values and character sequences.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "programming-fundamentals-sample-4",
+    "course": "Programming Fundamentals",
+    "topic": "Arrays and strings",
+    "question": "Which course concept directly addresses work involving processing ordered collections of values and character sequences?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Control flow",
+      "Arrays and strings",
+      "Testing and debugging",
+      "Variables and types"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Arrays and strings”: it covers processing ordered collections of values and character sequences. “Control flow” instead concerns controlling which statements run next, including repetition and branching; “Testing and debugging” instead concerns finding and correcting defects with deliberate checks; “Variables and types” instead concerns choosing a representation that constrains the values a variable can hold.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "programming-fundamentals-sample-5",
+    "course": "Programming Fundamentals",
+    "topic": "Testing and debugging",
+    "question": "An assessment covers finding and correcting defects with deliberate checks. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Testing and debugging",
+      "Variables and types",
+      "Control flow",
+      "Functions and scope"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Testing and debugging”: it covers finding and correcting defects with deliberate checks. “Variables and types” instead concerns choosing a representation that constrains the values a variable can hold; “Control flow” instead concerns controlling which statements run next, including repetition and branching; “Functions and scope” instead concerns reusing a named operation while managing where its names are visible.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "SkillSprint NSCT",
+  "short_name": "SkillSprint",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#173b78",
+  "description": "Free independent NSCT practice"
+}

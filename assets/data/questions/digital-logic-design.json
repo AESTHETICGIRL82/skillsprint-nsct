@@ -1,0 +1,102 @@
+[
+  {
+    "id": "digital-logic-design-sample-1",
+    "course": "Digital Logic Design",
+    "topic": "Boolean algebra",
+    "question": "A team is considering simplifying logic expressions using algebraic identities. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Boolean algebra",
+      "Combinational logic",
+      "Sequential logic",
+      "State machines"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Boolean algebra”: it covers simplifying logic expressions using algebraic identities. “Combinational logic” instead concerns combining logic gates to produce outputs from current inputs; “Sequential logic” instead concerns storing state so outputs can depend on previous clocked inputs; “State machines” instead concerns representing state transitions and outputs for sequential behavior.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "algorithms",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "digital-logic-design-sample-2",
+    "course": "Digital Logic Design",
+    "topic": "Combinational logic",
+    "question": "Which topic best fits a study task about combining logic gates to produce outputs from current inputs?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Sequential logic",
+      "State machines",
+      "Timing and interfaces",
+      "Combinational logic"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Combinational logic”: it covers combining logic gates to produce outputs from current inputs. “Sequential logic” instead concerns storing state so outputs can depend on previous clocked inputs; “State machines” instead concerns representing state transitions and outputs for sequential behavior; “Timing and interfaces” instead concerns checking signal timing and compatibility between connected components.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "digital-logic-design-sample-3",
+    "course": "Digital Logic Design",
+    "topic": "Sequential logic",
+    "question": "When reviewing storing state so outputs can depend on previous clocked inputs in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Timing and interfaces",
+      "Boolean algebra",
+      "Sequential logic",
+      "State machines"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Sequential logic”: it covers storing state so outputs can depend on previous clocked inputs. “Timing and interfaces” instead concerns checking signal timing and compatibility between connected components; “Boolean algebra” instead concerns simplifying logic expressions using algebraic identities; “State machines” instead concerns representing state transitions and outputs for sequential behavior.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "digital-logic-design-sample-4",
+    "course": "Digital Logic Design",
+    "topic": "State machines",
+    "question": "Which course concept directly addresses work involving representing state transitions and outputs for sequential behavior?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Combinational logic",
+      "State machines",
+      "Timing and interfaces",
+      "Boolean algebra"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “State machines”: it covers representing state transitions and outputs for sequential behavior. “Combinational logic” instead concerns combining logic gates to produce outputs from current inputs; “Timing and interfaces” instead concerns checking signal timing and compatibility between connected components; “Boolean algebra” instead concerns simplifying logic expressions using algebraic identities.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "digital-logic-design-sample-5",
+    "course": "Digital Logic Design",
+    "topic": "Timing and interfaces",
+    "question": "An assessment covers checking signal timing and compatibility between connected components. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Timing and interfaces",
+      "Boolean algebra",
+      "Combinational logic",
+      "Sequential logic"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Timing and interfaces”: it covers checking signal timing and compatibility between connected components. “Boolean algebra” instead concerns simplifying logic expressions using algebraic identities; “Combinational logic” instead concerns combining logic gates to produce outputs from current inputs; “Sequential logic” instead concerns storing state so outputs can depend on previous clocked inputs.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

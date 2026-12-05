@@ -1,0 +1,102 @@
+[
+  {
+    "id": "network-security-sample-1",
+    "course": "Network Security",
+    "topic": "Network threats",
+    "question": "A team is considering recognizing attacks against hosts, protocols and network services. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Network threats",
+      "Segmentation",
+      "Firewalls and filtering",
+      "Detection and response"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Network threats”: it covers recognizing attacks against hosts, protocols and network services. “Segmentation” instead concerns separating systems into zones to restrict unnecessary communication; “Firewalls and filtering” instead concerns allowing or rejecting traffic according to explicit network rules; “Detection and response” instead concerns detecting suspicious activity and coordinating a response.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "networking/operations",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "network-security-sample-2",
+    "course": "Network Security",
+    "topic": "Segmentation",
+    "question": "Which topic best fits a study task about separating systems into zones to restrict unnecessary communication?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Firewalls and filtering",
+      "Detection and response",
+      "Secure protocols",
+      "Segmentation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Segmentation”: it covers separating systems into zones to restrict unnecessary communication. “Firewalls and filtering” instead concerns allowing or rejecting traffic according to explicit network rules; “Detection and response” instead concerns detecting suspicious activity and coordinating a response; “Secure protocols” instead concerns protecting communications with protocols that provide security properties.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "network-security-sample-3",
+    "course": "Network Security",
+    "topic": "Firewalls and filtering",
+    "question": "When reviewing allowing or rejecting traffic according to explicit network rules in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Secure protocols",
+      "Network threats",
+      "Firewalls and filtering",
+      "Detection and response"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Firewalls and filtering”: it covers allowing or rejecting traffic according to explicit network rules. “Secure protocols” instead concerns protecting communications with protocols that provide security properties; “Network threats” instead concerns recognizing attacks against hosts, protocols and network services; “Detection and response” instead concerns detecting suspicious activity and coordinating a response.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "network-security-sample-4",
+    "course": "Network Security",
+    "topic": "Detection and response",
+    "question": "Which course concept directly addresses work involving detecting suspicious activity and coordinating a response?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Segmentation",
+      "Detection and response",
+      "Secure protocols",
+      "Network threats"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Detection and response”: it covers detecting suspicious activity and coordinating a response. “Segmentation” instead concerns separating systems into zones to restrict unnecessary communication; “Secure protocols” instead concerns protecting communications with protocols that provide security properties; “Network threats” instead concerns recognizing attacks against hosts, protocols and network services.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "network-security-sample-5",
+    "course": "Network Security",
+    "topic": "Secure protocols",
+    "question": "An assessment covers protecting communications with protocols that provide security properties. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Secure protocols",
+      "Network threats",
+      "Segmentation",
+      "Firewalls and filtering"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Secure protocols”: it covers protecting communications with protocols that provide security properties. “Network threats” instead concerns recognizing attacks against hosts, protocols and network services; “Segmentation” instead concerns separating systems into zones to restrict unnecessary communication; “Firewalls and filtering” instead concerns allowing or rejecting traffic according to explicit network rules.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

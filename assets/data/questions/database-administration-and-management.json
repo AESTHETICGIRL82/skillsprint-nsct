@@ -1,0 +1,102 @@
+[
+  {
+    "id": "database-administration-and-management-sample-1",
+    "course": "DB Administration & Management",
+    "topic": "Backup and recovery",
+    "question": "A team is considering restoring service and data after loss or corruption. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Monitoring",
+      "Capacity and tuning",
+      "Backup and recovery",
+      "Access management"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Backup and recovery”: it covers restoring service and data after loss or corruption. “Monitoring” instead concerns observing health, workload and error signals over time; “Capacity and tuning” instead concerns tuning resource use as workload and stored data grow; “Access management” instead concerns granting database privileges according to operational need.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "data management/SQL",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "database-administration-and-management-sample-2",
+    "course": "DB Administration & Management",
+    "topic": "Access management",
+    "question": "Which topic best fits a study task about granting database privileges according to operational need?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Availability",
+      "Access management",
+      "Monitoring",
+      "Capacity and tuning"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Access management”: it covers granting database privileges according to operational need. “Availability” instead concerns reducing downtime through resilience and recovery planning; “Monitoring” instead concerns observing health, workload and error signals over time; “Capacity and tuning” instead concerns tuning resource use as workload and stored data grow.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "database-administration-and-management-sample-3",
+    "course": "DB Administration & Management",
+    "topic": "Monitoring",
+    "question": "When reviewing observing health, workload and error signals over time in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Monitoring",
+      "Capacity and tuning",
+      "Availability",
+      "Backup and recovery"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Monitoring”: it covers observing health, workload and error signals over time. “Capacity and tuning” instead concerns tuning resource use as workload and stored data grow; “Availability” instead concerns reducing downtime through resilience and recovery planning; “Backup and recovery” instead concerns restoring service and data after loss or corruption.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "database-administration-and-management-sample-4",
+    "course": "DB Administration & Management",
+    "topic": "Capacity and tuning",
+    "question": "Which course concept directly addresses work involving tuning resource use as workload and stored data grow?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Availability",
+      "Backup and recovery",
+      "Access management",
+      "Capacity and tuning"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Capacity and tuning”: it covers tuning resource use as workload and stored data grow. “Availability” instead concerns reducing downtime through resilience and recovery planning; “Backup and recovery” instead concerns restoring service and data after loss or corruption; “Access management” instead concerns granting database privileges according to operational need.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "database-administration-and-management-sample-5",
+    "course": "DB Administration & Management",
+    "topic": "Availability",
+    "question": "An assessment covers reducing downtime through resilience and recovery planning. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Access management",
+      "Monitoring",
+      "Availability",
+      "Backup and recovery"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Availability”: it covers reducing downtime through resilience and recovery planning. “Access management” instead concerns granting database privileges according to operational need; “Monitoring” instead concerns observing health, workload and error signals over time; “Backup and recovery” instead concerns restoring service and data after loss or corruption.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

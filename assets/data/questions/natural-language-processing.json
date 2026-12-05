@@ -1,0 +1,102 @@
+[
+  {
+    "id": "natural-language-processing-sample-1",
+    "course": "Natural Language Processing",
+    "topic": "Text preprocessing",
+    "question": "A team is considering cleaning and normalizing text before computational analysis. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Sequence tasks",
+      "Text preprocessing",
+      "Tokenization",
+      "Language models"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Text preprocessing”: it covers cleaning and normalizing text before computational analysis. “Sequence tasks” instead concerns solving tasks such as classification, tagging or sequence generation; “Tokenization” instead concerns splitting text into units a model can process; “Language models” instead concerns estimating patterns or probabilities over sequences of language.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "AI/ML practice",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "natural-language-processing-sample-2",
+    "course": "Natural Language Processing",
+    "topic": "Tokenization",
+    "question": "Which topic best fits a study task about splitting text into units a model can process?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Tokenization",
+      "Language models",
+      "Sequence tasks",
+      "Evaluation and bias"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Tokenization”: it covers splitting text into units a model can process. “Language models” instead concerns estimating patterns or probabilities over sequences of language; “Sequence tasks” instead concerns solving tasks such as classification, tagging or sequence generation; “Evaluation and bias” instead concerns measuring model quality while checking for language and data bias.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "natural-language-processing-sample-3",
+    "course": "Natural Language Processing",
+    "topic": "Language models",
+    "question": "When reviewing estimating patterns or probabilities over sequences of language in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Sequence tasks",
+      "Evaluation and bias",
+      "Text preprocessing",
+      "Language models"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Language models”: it covers estimating patterns or probabilities over sequences of language. “Sequence tasks” instead concerns solving tasks such as classification, tagging or sequence generation; “Evaluation and bias” instead concerns measuring model quality while checking for language and data bias; “Text preprocessing” instead concerns cleaning and normalizing text before computational analysis.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "natural-language-processing-sample-4",
+    "course": "Natural Language Processing",
+    "topic": "Sequence tasks",
+    "question": "Which course concept directly addresses work involving solving tasks such as classification, tagging or sequence generation?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Text preprocessing",
+      "Tokenization",
+      "Sequence tasks",
+      "Evaluation and bias"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Sequence tasks”: it covers solving tasks such as classification, tagging or sequence generation. “Text preprocessing” instead concerns cleaning and normalizing text before computational analysis; “Tokenization” instead concerns splitting text into units a model can process; “Evaluation and bias” instead concerns measuring model quality while checking for language and data bias.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "data management/SQL",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "natural-language-processing-sample-5",
+    "course": "Natural Language Processing",
+    "topic": "Evaluation and bias",
+    "question": "An assessment covers measuring model quality while checking for language and data bias. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Language models",
+      "Evaluation and bias",
+      "Text preprocessing",
+      "Tokenization"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Evaluation and bias”: it covers measuring model quality while checking for language and data bias. “Language models” instead concerns estimating patterns or probabilities over sequences of language; “Text preprocessing” instead concerns cleaning and normalizing text before computational analysis; “Tokenization” instead concerns splitting text into units a model can process.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

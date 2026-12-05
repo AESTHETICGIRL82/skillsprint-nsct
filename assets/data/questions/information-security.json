@@ -1,0 +1,102 @@
+[
+  {
+    "id": "information-security-sample-1",
+    "course": "Information Security",
+    "topic": "Security goals",
+    "question": "A team is considering preserving confidentiality, integrity and availability of information. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Security goals",
+      "Threat modeling",
+      "Cryptography concepts",
+      "Access control"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Security goals”: it covers preserving confidentiality, integrity and availability of information. “Threat modeling” instead concerns identifying assets, threats, weaknesses and mitigations before implementation; “Cryptography concepts” instead concerns using mathematical methods to protect information and verify authenticity; “Access control” instead concerns limiting actions according to a verified identity and its permissions.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "secure engineering",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "information-security-sample-2",
+    "course": "Information Security",
+    "topic": "Threat modeling",
+    "question": "Which topic best fits a study task about identifying assets, threats, weaknesses and mitigations before implementation?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Cryptography concepts",
+      "Access control",
+      "Secure development",
+      "Threat modeling"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Threat modeling”: it covers identifying assets, threats, weaknesses and mitigations before implementation. “Cryptography concepts” instead concerns using mathematical methods to protect information and verify authenticity; “Access control” instead concerns limiting actions according to a verified identity and its permissions; “Secure development” instead concerns building safeguards into design, implementation and maintenance.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "information-security-sample-3",
+    "course": "Information Security",
+    "topic": "Cryptography concepts",
+    "question": "When reviewing using mathematical methods to protect information and verify authenticity in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Secure development",
+      "Security goals",
+      "Cryptography concepts",
+      "Access control"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Cryptography concepts”: it covers using mathematical methods to protect information and verify authenticity. “Secure development” instead concerns building safeguards into design, implementation and maintenance; “Security goals” instead concerns preserving confidentiality, integrity and availability of information; “Access control” instead concerns limiting actions according to a verified identity and its permissions.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "networking/operations",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "information-security-sample-4",
+    "course": "Information Security",
+    "topic": "Access control",
+    "question": "Which course concept directly addresses work involving limiting actions according to a verified identity and its permissions?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Threat modeling",
+      "Access control",
+      "Secure development",
+      "Security goals"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Access control”: it covers limiting actions according to a verified identity and its permissions. “Threat modeling” instead concerns identifying assets, threats, weaknesses and mitigations before implementation; “Secure development” instead concerns building safeguards into design, implementation and maintenance; “Security goals” instead concerns preserving confidentiality, integrity and availability of information.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "information-security-sample-5",
+    "course": "Information Security",
+    "topic": "Secure development",
+    "question": "An assessment covers building safeguards into design, implementation and maintenance. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Secure development",
+      "Security goals",
+      "Threat modeling",
+      "Cryptography concepts"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Secure development”: it covers building safeguards into design, implementation and maintenance. “Security goals” instead concerns preserving confidentiality, integrity and availability of information; “Threat modeling” instead concerns identifying assets, threats, weaknesses and mitigations before implementation; “Cryptography concepts” instead concerns using mathematical methods to protect information and verify authenticity.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

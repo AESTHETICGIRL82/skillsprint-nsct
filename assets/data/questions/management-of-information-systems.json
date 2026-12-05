@@ -1,0 +1,102 @@
+[
+  {
+    "id": "management-of-information-systems-sample-1",
+    "course": "Management of Information Systems",
+    "topic": "Information systems in organizations",
+    "question": "A team is considering understanding how technology-supported information flows serve an organization. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Decision support",
+      "Strategy alignment",
+      "Risk and governance",
+      "Information systems in organizations"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Information systems in organizations”: it covers understanding how technology-supported information flows serve an organization. “Decision support” instead concerns providing information that supports operational and managerial choices; “Strategy alignment” instead concerns aligning technology investments with organizational objectives; “Risk and governance” instead concerns overseeing controls, accountability and risks in information systems.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "management-of-information-systems-sample-2",
+    "course": "Management of Information Systems",
+    "topic": "Decision support",
+    "question": "Which topic best fits a study task about providing information that supports operational and managerial choices?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Risk and governance",
+      "Business value",
+      "Decision support",
+      "Strategy alignment"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Decision support”: it covers providing information that supports operational and managerial choices. “Risk and governance” instead concerns overseeing controls, accountability and risks in information systems; “Business value” instead concerns evaluating how information systems contribute to organizational outcomes; “Strategy alignment” instead concerns aligning technology investments with organizational objectives.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "management-of-information-systems-sample-3",
+    "course": "Management of Information Systems",
+    "topic": "Strategy alignment",
+    "question": "When reviewing aligning technology investments with organizational objectives in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Information systems in organizations",
+      "Strategy alignment",
+      "Risk and governance",
+      "Business value"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Strategy alignment”: it covers aligning technology investments with organizational objectives. “Information systems in organizations” instead concerns understanding how technology-supported information flows serve an organization; “Risk and governance” instead concerns overseeing controls, accountability and risks in information systems; “Business value” instead concerns evaluating how information systems contribute to organizational outcomes.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "management-of-information-systems-sample-4",
+    "course": "Management of Information Systems",
+    "topic": "Risk and governance",
+    "question": "Which course concept directly addresses work involving overseeing controls, accountability and risks in information systems?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Risk and governance",
+      "Business value",
+      "Information systems in organizations",
+      "Decision support"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Risk and governance”: it covers overseeing controls, accountability and risks in information systems. “Business value” instead concerns evaluating how information systems contribute to organizational outcomes; “Information systems in organizations” instead concerns understanding how technology-supported information flows serve an organization; “Decision support” instead concerns providing information that supports operational and managerial choices.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "management-of-information-systems-sample-5",
+    "course": "Management of Information Systems",
+    "topic": "Business value",
+    "question": "An assessment covers evaluating how information systems contribute to organizational outcomes. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Information systems in organizations",
+      "Decision support",
+      "Strategy alignment",
+      "Business value"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Business value”: it covers evaluating how information systems contribute to organizational outcomes. “Information systems in organizations” instead concerns understanding how technology-supported information flows serve an organization; “Decision support” instead concerns providing information that supports operational and managerial choices; “Strategy alignment” instead concerns aligning technology investments with organizational objectives.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  }
+]

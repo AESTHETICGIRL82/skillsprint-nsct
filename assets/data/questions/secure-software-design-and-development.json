@@ -1,0 +1,102 @@
+[
+  {
+    "id": "secure-software-design-and-development-sample-1",
+    "course": "Secure Software Design & Development",
+    "topic": "Security requirements",
+    "question": "A team is considering turning security expectations into verifiable product requirements. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Input handling",
+      "Authentication and authorization",
+      "Security requirements",
+      "Trust boundaries"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Security requirements”: it covers turning security expectations into verifiable product requirements. “Input handling” instead concerns checking and constraining untrusted data before it affects a system; “Authentication and authorization” instead concerns proving identity and separately checking permitted actions; “Trust boundaries” instead concerns identifying where data or control crosses a trust boundary.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "secure engineering",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "secure-software-design-and-development-sample-2",
+    "course": "Secure Software Design & Development",
+    "topic": "Trust boundaries",
+    "question": "Which topic best fits a study task about identifying where data or control crosses a trust boundary?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Security testing",
+      "Trust boundaries",
+      "Input handling",
+      "Authentication and authorization"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Trust boundaries”: it covers identifying where data or control crosses a trust boundary. “Security testing” instead concerns testing for weaknesses throughout the development lifecycle; “Input handling” instead concerns checking and constraining untrusted data before it affects a system; “Authentication and authorization” instead concerns proving identity and separately checking permitted actions.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "secure-software-design-and-development-sample-3",
+    "course": "Secure Software Design & Development",
+    "topic": "Input handling",
+    "question": "When reviewing checking and constraining untrusted data before it affects a system in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Input handling",
+      "Authentication and authorization",
+      "Security testing",
+      "Security requirements"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Input handling”: it covers checking and constraining untrusted data before it affects a system. “Authentication and authorization” instead concerns proving identity and separately checking permitted actions; “Security testing” instead concerns testing for weaknesses throughout the development lifecycle; “Security requirements” instead concerns turning security expectations into verifiable product requirements.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "networking/operations",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "secure-software-design-and-development-sample-4",
+    "course": "Secure Software Design & Development",
+    "topic": "Authentication and authorization",
+    "question": "Which course concept directly addresses work involving proving identity and separately checking permitted actions?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Security testing",
+      "Security requirements",
+      "Trust boundaries",
+      "Authentication and authorization"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Authentication and authorization”: it covers proving identity and separately checking permitted actions. “Security testing” instead concerns testing for weaknesses throughout the development lifecycle; “Security requirements” instead concerns turning security expectations into verifiable product requirements; “Trust boundaries” instead concerns identifying where data or control crosses a trust boundary.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "secure-software-design-and-development-sample-5",
+    "course": "Secure Software Design & Development",
+    "topic": "Security testing",
+    "question": "An assessment covers testing for weaknesses throughout the development lifecycle. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Trust boundaries",
+      "Input handling",
+      "Security testing",
+      "Security requirements"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Security testing”: it covers testing for weaknesses throughout the development lifecycle. “Trust boundaries” instead concerns identifying where data or control crosses a trust boundary; “Input handling” instead concerns checking and constraining untrusted data before it affects a system; “Security requirements” instead concerns turning security expectations into verifiable product requirements.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "big-data-analytics-sample-1",
+    "course": "Big Data Analytics",
+    "topic": "Volume and velocity",
+    "question": "A team is considering handling datasets characterized by scale, speed or diverse formats. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Batch and stream processing",
+      "Partitioning",
+      "Volume and velocity",
+      "Distributed storage"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Volume and velocity”: it covers handling datasets characterized by scale, speed or diverse formats. “Batch and stream processing” instead concerns processing bounded datasets in batches or continuously arriving events; “Partitioning” instead concerns splitting data and work to improve distributed processing; “Distributed storage” instead concerns storing data across multiple machines with distributed access.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "data management/SQL",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "big-data-analytics-sample-2",
+    "course": "Big Data Analytics",
+    "topic": "Distributed storage",
+    "question": "Which topic best fits a study task about storing data across multiple machines with distributed access?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Data governance",
+      "Distributed storage",
+      "Batch and stream processing",
+      "Partitioning"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Distributed storage”: it covers storing data across multiple machines with distributed access. “Data governance” instead concerns managing data quality, access, lineage and responsible use; “Batch and stream processing” instead concerns processing bounded datasets in batches or continuously arriving events; “Partitioning” instead concerns splitting data and work to improve distributed processing.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "big-data-analytics-sample-3",
+    "course": "Big Data Analytics",
+    "topic": "Batch and stream processing",
+    "question": "When reviewing processing bounded datasets in batches or continuously arriving events in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Batch and stream processing",
+      "Partitioning",
+      "Data governance",
+      "Volume and velocity"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Batch and stream processing”: it covers processing bounded datasets in batches or continuously arriving events. “Partitioning” instead concerns splitting data and work to improve distributed processing; “Data governance” instead concerns managing data quality, access, lineage and responsible use; “Volume and velocity” instead concerns handling datasets characterized by scale, speed or diverse formats.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "big-data-analytics-sample-4",
+    "course": "Big Data Analytics",
+    "topic": "Partitioning",
+    "question": "Which course concept directly addresses work involving splitting data and work to improve distributed processing?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Data governance",
+      "Volume and velocity",
+      "Distributed storage",
+      "Partitioning"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Partitioning”: it covers splitting data and work to improve distributed processing. “Data governance” instead concerns managing data quality, access, lineage and responsible use; “Volume and velocity” instead concerns handling datasets characterized by scale, speed or diverse formats; “Distributed storage” instead concerns storing data across multiple machines with distributed access.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "big-data-analytics-sample-5",
+    "course": "Big Data Analytics",
+    "topic": "Data governance",
+    "question": "An assessment covers managing data quality, access, lineage and responsible use. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Distributed storage",
+      "Batch and stream processing",
+      "Data governance",
+      "Volume and velocity"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Data governance”: it covers managing data quality, access, lineage and responsible use. “Distributed storage” instead concerns storing data across multiple machines with distributed access; “Batch and stream processing” instead concerns processing bounded datasets in batches or continuously arriving events; “Volume and velocity” instead concerns handling datasets characterized by scale, speed or diverse formats.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

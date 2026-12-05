@@ -1,0 +1,102 @@
+[
+  {
+    "id": "operating-systems-sample-1",
+    "course": "Operating Systems",
+    "topic": "Processes and threads",
+    "question": "A team is considering tracking executing programs and the threads that share their resources. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Scheduling",
+      "Synchronization",
+      "Memory management",
+      "Processes and threads"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Processes and threads”: it covers tracking executing programs and the threads that share their resources. “Scheduling” instead concerns deciding which ready task receives processor time next; “Synchronization” instead concerns coordinating shared state so concurrent tasks do not corrupt it; “Memory management” instead concerns allocating address spaces and moving data between memory levels.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "concurrency/synchronisation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "operating-systems-sample-2",
+    "course": "Operating Systems",
+    "topic": "Scheduling",
+    "question": "Which topic best fits a study task about deciding which ready task receives processor time next?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Memory management",
+      "File systems",
+      "Scheduling",
+      "Synchronization"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Scheduling”: it covers deciding which ready task receives processor time next. “Memory management” instead concerns allocating address spaces and moving data between memory levels; “File systems” instead concerns organizing persistent files and directories on storage; “Synchronization” instead concerns coordinating shared state so concurrent tasks do not corrupt it.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "operating-systems-sample-3",
+    "course": "Operating Systems",
+    "topic": "Synchronization",
+    "question": "When reviewing coordinating shared state so concurrent tasks do not corrupt it in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Processes and threads",
+      "Synchronization",
+      "Memory management",
+      "File systems"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Synchronization”: it covers coordinating shared state so concurrent tasks do not corrupt it. “Processes and threads” instead concerns tracking executing programs and the threads that share their resources; “Memory management” instead concerns allocating address spaces and moving data between memory levels; “File systems” instead concerns organizing persistent files and directories on storage.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "operating-systems-sample-4",
+    "course": "Operating Systems",
+    "topic": "Memory management",
+    "question": "Which course concept directly addresses work involving allocating address spaces and moving data between memory levels?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Memory management",
+      "File systems",
+      "Processes and threads",
+      "Scheduling"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Memory management”: it covers allocating address spaces and moving data between memory levels. “File systems” instead concerns organizing persistent files and directories on storage; “Processes and threads” instead concerns tracking executing programs and the threads that share their resources; “Scheduling” instead concerns deciding which ready task receives processor time next.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "networking/operations",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "operating-systems-sample-5",
+    "course": "Operating Systems",
+    "topic": "File systems",
+    "question": "An assessment covers organizing persistent files and directories on storage. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Processes and threads",
+      "Scheduling",
+      "Synchronization",
+      "File systems"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “File systems”: it covers organizing persistent files and directories on storage. “Processes and threads” instead concerns tracking executing programs and the threads that share their resources; “Scheduling” instead concerns deciding which ready task receives processor time next; “Synchronization” instead concerns coordinating shared state so concurrent tasks do not corrupt it.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

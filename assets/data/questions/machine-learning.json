@@ -1,0 +1,102 @@
+[
+  {
+    "id": "machine-learning-sample-1",
+    "course": "Machine Learning",
+    "topic": "Learning paradigms",
+    "question": "A team is considering distinguishing supervised, unsupervised and other ways a model learns. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Learning paradigms",
+      "Feature preparation",
+      "Model evaluation",
+      "Overfitting and regularization"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Learning paradigms”: it covers distinguishing supervised, unsupervised and other ways a model learns. “Feature preparation” instead concerns transforming raw inputs into useful, consistent model features; “Model evaluation” instead concerns measuring predictive performance on data not used to fit a model; “Overfitting and regularization” instead concerns reducing a model's tendency to memorize training examples.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "AI/ML practice",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "machine-learning-sample-2",
+    "course": "Machine Learning",
+    "topic": "Feature preparation",
+    "question": "Which topic best fits a study task about transforming raw inputs into useful, consistent model features?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Model evaluation",
+      "Overfitting and regularization",
+      "Responsible deployment",
+      "Feature preparation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Feature preparation”: it covers transforming raw inputs into useful, consistent model features. “Model evaluation” instead concerns measuring predictive performance on data not used to fit a model; “Overfitting and regularization” instead concerns reducing a model's tendency to memorize training examples; “Responsible deployment” instead concerns monitoring a model's behavior and limitations after deployment.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "machine-learning-sample-3",
+    "course": "Machine Learning",
+    "topic": "Model evaluation",
+    "question": "When reviewing measuring predictive performance on data not used to fit a model in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Responsible deployment",
+      "Learning paradigms",
+      "Model evaluation",
+      "Overfitting and regularization"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Model evaluation”: it covers measuring predictive performance on data not used to fit a model. “Responsible deployment” instead concerns monitoring a model's behavior and limitations after deployment; “Learning paradigms” instead concerns distinguishing supervised, unsupervised and other ways a model learns; “Overfitting and regularization” instead concerns reducing a model's tendency to memorize training examples.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "machine-learning-sample-4",
+    "course": "Machine Learning",
+    "topic": "Overfitting and regularization",
+    "question": "Which course concept directly addresses work involving reducing a model's tendency to memorize training examples?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Feature preparation",
+      "Overfitting and regularization",
+      "Responsible deployment",
+      "Learning paradigms"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Overfitting and regularization”: it covers reducing a model's tendency to memorize training examples. “Feature preparation” instead concerns transforming raw inputs into useful, consistent model features; “Responsible deployment” instead concerns monitoring a model's behavior and limitations after deployment; “Learning paradigms” instead concerns distinguishing supervised, unsupervised and other ways a model learns.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "data management/SQL",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "machine-learning-sample-5",
+    "course": "Machine Learning",
+    "topic": "Responsible deployment",
+    "question": "An assessment covers monitoring a model's behavior and limitations after deployment. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Responsible deployment",
+      "Learning paradigms",
+      "Feature preparation",
+      "Model evaluation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Responsible deployment”: it covers monitoring a model's behavior and limitations after deployment. “Learning paradigms” instead concerns distinguishing supervised, unsupervised and other ways a model learns; “Feature preparation” instead concerns transforming raw inputs into useful, consistent model features; “Model evaluation” instead concerns measuring predictive performance on data not used to fit a model.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

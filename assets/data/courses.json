@@ -1,0 +1,622 @@
+{
+  "programs": {
+    "CS": [
+      "theory-of-automata-and-formal-languages",
+      "computer-architecture",
+      "parallel-and-distributed-computing"
+    ],
+    "SE": [
+      "software-construction-and-development",
+      "software-quality-engineering",
+      "software-requirement-engineering"
+    ],
+    "AI": [
+      "machine-learning",
+      "artificial-neural-networks-and-deep-learning",
+      "natural-language-processing"
+    ],
+    "DS": [
+      "data-mining",
+      "data-visualization",
+      "big-data-analytics"
+    ],
+    "CY": [
+      "network-security",
+      "secure-software-design-and-development",
+      "digital-forensics"
+    ],
+    "BI": [
+      "evolutionary-biology",
+      "introduction-to-bioinformatics-and-computational-biology",
+      "fundamentals-of-genetics"
+    ],
+    "ISY": [
+      "system-analysis",
+      "enterprise-resource-planning-systems",
+      "management-of-information-systems"
+    ],
+    "MG": [
+      "mobile-multimedia",
+      "game-design-and-development",
+      "video-production-techniques"
+    ],
+    "IT": [
+      "web-technologies",
+      "database-administration-and-management",
+      "system-and-network-administration"
+    ],
+    "CE": [
+      "digital-logic-design",
+      "computer-architecture",
+      "signals-and-systems"
+    ]
+  },
+  "courses": [
+    {
+      "slug": "programming-fundamentals",
+      "title": "Programming Fundamentals",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Variables and types",
+        "Control flow",
+        "Functions and scope",
+        "Arrays and strings",
+        "Testing and debugging"
+      ]
+    },
+    {
+      "slug": "object-oriented-programming",
+      "title": "Object Oriented Programming",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Classes and objects",
+        "Encapsulation",
+        "Inheritance",
+        "Polymorphism",
+        "Composition and interfaces"
+      ]
+    },
+    {
+      "slug": "database-systems",
+      "title": "Database Systems",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Relational model",
+        "SQL and joins",
+        "Normalization",
+        "Transactions",
+        "Indexes and query plans"
+      ]
+    },
+    {
+      "slug": "data-structures",
+      "title": "Data Structures",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Arrays and linked lists",
+        "Stacks and queues",
+        "Trees and heaps",
+        "Hash tables",
+        "Graph representations"
+      ]
+    },
+    {
+      "slug": "information-security",
+      "title": "Information Security",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Security goals",
+        "Threat modeling",
+        "Cryptography concepts",
+        "Access control",
+        "Secure development"
+      ]
+    },
+    {
+      "slug": "artificial-intelligence",
+      "title": "Artificial Intelligence",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Problem formulation",
+        "Search strategies",
+        "Knowledge representation",
+        "Uncertainty",
+        "Responsible AI"
+      ]
+    },
+    {
+      "slug": "computer-networks",
+      "title": "Computer Networks",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Layered models",
+        "IP addressing",
+        "Routing",
+        "Transport protocols",
+        "Application services"
+      ]
+    },
+    {
+      "slug": "software-engineering",
+      "title": "Software Engineering",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Lifecycle models",
+        "Requirements",
+        "Architecture and design",
+        "Testing",
+        "Maintenance and teamwork"
+      ]
+    },
+    {
+      "slug": "operating-systems",
+      "title": "Operating Systems",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Processes and threads",
+        "Scheduling",
+        "Synchronization",
+        "Memory management",
+        "File systems"
+      ]
+    },
+    {
+      "slug": "analysis-of-algorithms",
+      "title": "Analysis of Algorithms",
+      "group": "Core",
+      "programs": [],
+      "topics": [
+        "Asymptotic analysis",
+        "Recurrences",
+        "Sorting and searching",
+        "Greedy and dynamic programming",
+        "Graph algorithms"
+      ]
+    },
+    {
+      "slug": "theory-of-automata-and-formal-languages",
+      "title": "Theory of Automata & Formal Languages",
+      "group": "Domain",
+      "programs": [
+        "CS"
+      ],
+      "topics": [
+        "Regular languages",
+        "Finite automata",
+        "Context-free grammars",
+        "Pushdown automata",
+        "Decidability"
+      ]
+    },
+    {
+      "slug": "computer-architecture",
+      "title": "Computer Architecture",
+      "group": "Domain",
+      "programs": [
+        "CS",
+        "CE"
+      ],
+      "topics": [
+        "Instruction sets",
+        "Datapaths and control",
+        "Pipelining",
+        "Memory hierarchy",
+        "I/O and performance"
+      ]
+    },
+    {
+      "slug": "parallel-and-distributed-computing",
+      "title": "Parallel & Distributed Computing",
+      "group": "Domain",
+      "programs": [
+        "CS"
+      ],
+      "topics": [
+        "Parallel models",
+        "Concurrency",
+        "Synchronization",
+        "Distributed communication",
+        "Consistency and scalability"
+      ]
+    },
+    {
+      "slug": "software-construction-and-development",
+      "title": "Software Construction & Development",
+      "group": "Domain",
+      "programs": [
+        "SE"
+      ],
+      "topics": [
+        "Modular design",
+        "Code quality",
+        "Version control",
+        "Build and integration",
+        "Refactoring"
+      ]
+    },
+    {
+      "slug": "software-quality-engineering",
+      "title": "Software Quality Engineering",
+      "group": "Domain",
+      "programs": [
+        "SE"
+      ],
+      "topics": [
+        "Quality attributes",
+        "Verification and validation",
+        "Test design",
+        "Reliability",
+        "Quality measurement"
+      ]
+    },
+    {
+      "slug": "software-requirement-engineering",
+      "title": "Software Requirement Engineering",
+      "group": "Domain",
+      "programs": [
+        "SE"
+      ],
+      "topics": [
+        "Stakeholders",
+        "Elicitation",
+        "Specification",
+        "Validation",
+        "Change management"
+      ]
+    },
+    {
+      "slug": "machine-learning",
+      "title": "Machine Learning",
+      "group": "Domain",
+      "programs": [
+        "AI"
+      ],
+      "topics": [
+        "Learning paradigms",
+        "Feature preparation",
+        "Model evaluation",
+        "Overfitting and regularization",
+        "Responsible deployment"
+      ]
+    },
+    {
+      "slug": "artificial-neural-networks-and-deep-learning",
+      "title": "Artificial Neural Networks & Deep Learning",
+      "group": "Domain",
+      "programs": [
+        "AI"
+      ],
+      "topics": [
+        "Neurons and layers",
+        "Activation and loss",
+        "Backpropagation",
+        "Optimization",
+        "Generalization"
+      ]
+    },
+    {
+      "slug": "natural-language-processing",
+      "title": "Natural Language Processing",
+      "group": "Domain",
+      "programs": [
+        "AI"
+      ],
+      "topics": [
+        "Text preprocessing",
+        "Tokenization",
+        "Language models",
+        "Sequence tasks",
+        "Evaluation and bias"
+      ]
+    },
+    {
+      "slug": "data-mining",
+      "title": "Data Mining",
+      "group": "Domain",
+      "programs": [
+        "DS"
+      ],
+      "topics": [
+        "Data preparation",
+        "Classification",
+        "Clustering",
+        "Association rules",
+        "Evaluation"
+      ]
+    },
+    {
+      "slug": "data-visualization",
+      "title": "Data Visualization",
+      "group": "Domain",
+      "programs": [
+        "DS"
+      ],
+      "topics": [
+        "Chart selection",
+        "Visual encoding",
+        "Interaction",
+        "Uncertainty",
+        "Accessible design"
+      ]
+    },
+    {
+      "slug": "big-data-analytics",
+      "title": "Big Data Analytics",
+      "group": "Domain",
+      "programs": [
+        "DS"
+      ],
+      "topics": [
+        "Volume and velocity",
+        "Distributed storage",
+        "Batch and stream processing",
+        "Partitioning",
+        "Data governance"
+      ]
+    },
+    {
+      "slug": "network-security",
+      "title": "Network Security",
+      "group": "Domain",
+      "programs": [
+        "CY"
+      ],
+      "topics": [
+        "Network threats",
+        "Segmentation",
+        "Firewalls and filtering",
+        "Detection and response",
+        "Secure protocols"
+      ]
+    },
+    {
+      "slug": "secure-software-design-and-development",
+      "title": "Secure Software Design & Development",
+      "group": "Domain",
+      "programs": [
+        "CY"
+      ],
+      "topics": [
+        "Security requirements",
+        "Trust boundaries",
+        "Input handling",
+        "Authentication and authorization",
+        "Security testing"
+      ]
+    },
+    {
+      "slug": "digital-forensics",
+      "title": "Digital Forensics",
+      "group": "Domain",
+      "programs": [
+        "CY"
+      ],
+      "topics": [
+        "Evidence handling",
+        "Acquisition",
+        "Integrity and hashing",
+        "Timeline analysis",
+        "Reporting"
+      ]
+    },
+    {
+      "slug": "evolutionary-biology",
+      "title": "Evolutionary Biology",
+      "group": "Domain",
+      "programs": [
+        "BI"
+      ],
+      "topics": [
+        "Variation",
+        "Natural selection",
+        "Genetic drift",
+        "Adaptation",
+        "Population evidence"
+      ]
+    },
+    {
+      "slug": "introduction-to-bioinformatics-and-computational-biology",
+      "title": "Intro to Bioinformatics & Computational Biology",
+      "group": "Domain",
+      "programs": [
+        "BI"
+      ],
+      "topics": [
+        "Sequence representation",
+        "Alignment",
+        "Databases",
+        "Phylogenetic analysis",
+        "Reproducibility"
+      ]
+    },
+    {
+      "slug": "fundamentals-of-genetics",
+      "title": "Fundamentals of Genetics",
+      "group": "Domain",
+      "programs": [
+        "BI"
+      ],
+      "topics": [
+        "DNA and genes",
+        "Inheritance",
+        "Alleles and genotypes",
+        "Gene expression",
+        "Population genetics"
+      ]
+    },
+    {
+      "slug": "system-analysis",
+      "title": "System Analysis",
+      "group": "Domain",
+      "programs": [
+        "ISY"
+      ],
+      "topics": [
+        "Problem definition",
+        "Stakeholder needs",
+        "Process modeling",
+        "Data modeling",
+        "Feasibility and validation"
+      ]
+    },
+    {
+      "slug": "enterprise-resource-planning-systems",
+      "title": "Enterprise Resource Planning Systems",
+      "group": "Domain",
+      "programs": [
+        "ISY"
+      ],
+      "topics": [
+        "Integrated processes",
+        "Master data",
+        "Modules and workflows",
+        "Implementation",
+        "Governance and change"
+      ]
+    },
+    {
+      "slug": "management-of-information-systems",
+      "title": "Management of Information Systems",
+      "group": "Domain",
+      "programs": [
+        "ISY"
+      ],
+      "topics": [
+        "Information systems in organizations",
+        "Decision support",
+        "Strategy alignment",
+        "Risk and governance",
+        "Business value"
+      ]
+    },
+    {
+      "slug": "mobile-multimedia",
+      "title": "Mobile Multimedia",
+      "group": "Domain",
+      "programs": [
+        "MG"
+      ],
+      "topics": [
+        "Media representation",
+        "Compression",
+        "Streaming",
+        "Mobile constraints",
+        "User experience"
+      ]
+    },
+    {
+      "slug": "game-design-and-development",
+      "title": "Game Design & Development",
+      "group": "Domain",
+      "programs": [
+        "MG"
+      ],
+      "topics": [
+        "Game loops",
+        "Mechanics and feedback",
+        "Prototyping",
+        "Game architecture",
+        "Playtesting"
+      ]
+    },
+    {
+      "slug": "video-production-techniques",
+      "title": "Video Production Techniques",
+      "group": "Domain",
+      "programs": [
+        "MG"
+      ],
+      "topics": [
+        "Pre-production",
+        "Composition and capture",
+        "Audio",
+        "Editing",
+        "Delivery formats"
+      ]
+    },
+    {
+      "slug": "web-technologies",
+      "title": "Web Technologies",
+      "group": "Domain",
+      "programs": [
+        "IT"
+      ],
+      "topics": [
+        "HTTP and URLs",
+        "HTML semantics",
+        "CSS layout",
+        "JavaScript and the DOM",
+        "Accessibility and security"
+      ]
+    },
+    {
+      "slug": "database-administration-and-management",
+      "title": "DB Administration & Management",
+      "group": "Domain",
+      "programs": [
+        "IT"
+      ],
+      "topics": [
+        "Backup and recovery",
+        "Access management",
+        "Monitoring",
+        "Capacity and tuning",
+        "Availability"
+      ]
+    },
+    {
+      "slug": "system-and-network-administration",
+      "title": "System & Network Administration",
+      "group": "Domain",
+      "programs": [
+        "IT"
+      ],
+      "topics": [
+        "Configuration management",
+        "Identity and access",
+        "Monitoring",
+        "Network services",
+        "Incident response"
+      ]
+    },
+    {
+      "slug": "digital-logic-design",
+      "title": "Digital Logic Design",
+      "group": "Domain",
+      "programs": [
+        "CE"
+      ],
+      "topics": [
+        "Boolean algebra",
+        "Combinational logic",
+        "Sequential logic",
+        "State machines",
+        "Timing and interfaces"
+      ]
+    },
+    {
+      "slug": "signals-and-systems",
+      "title": "Signals & Systems",
+      "group": "Domain",
+      "programs": [
+        "CE"
+      ],
+      "topics": [
+        "Continuous and discrete signals",
+        "LTI systems",
+        "Convolution",
+        "Frequency response",
+        "Sampling"
+      ]
+    }
+  ]
+}

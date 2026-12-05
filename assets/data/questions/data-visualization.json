@@ -1,0 +1,102 @@
+[
+  {
+    "id": "data-visualization-sample-1",
+    "course": "Data Visualization",
+    "topic": "Chart selection",
+    "question": "A team is considering matching a chart form to the comparison or trend being communicated. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Interaction",
+      "Uncertainty",
+      "Chart selection",
+      "Visual encoding"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Chart selection”: it covers matching a chart form to the comparison or trend being communicated. “Interaction” instead concerns letting readers explore a display through filters or linked views; “Uncertainty” instead concerns showing uncertainty rather than implying unsupported precision; “Visual encoding” instead concerns mapping data values to position, color, size or other visual channels.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "data management/SQL",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "data-visualization-sample-2",
+    "course": "Data Visualization",
+    "topic": "Visual encoding",
+    "question": "Which topic best fits a study task about mapping data values to position, color, size or other visual channels?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Accessible design",
+      "Visual encoding",
+      "Interaction",
+      "Uncertainty"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Visual encoding”: it covers mapping data values to position, color, size or other visual channels. “Accessible design” instead concerns making charts perceivable and understandable to diverse audiences; “Interaction” instead concerns letting readers explore a display through filters or linked views; “Uncertainty” instead concerns showing uncertainty rather than implying unsupported precision.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-visualization-sample-3",
+    "course": "Data Visualization",
+    "topic": "Interaction",
+    "question": "When reviewing letting readers explore a display through filters or linked views in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Interaction",
+      "Uncertainty",
+      "Accessible design",
+      "Chart selection"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Interaction”: it covers letting readers explore a display through filters or linked views. “Uncertainty” instead concerns showing uncertainty rather than implying unsupported precision; “Accessible design” instead concerns making charts perceivable and understandable to diverse audiences; “Chart selection” instead concerns matching a chart form to the comparison or trend being communicated.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-visualization-sample-4",
+    "course": "Data Visualization",
+    "topic": "Uncertainty",
+    "question": "Which course concept directly addresses work involving showing uncertainty rather than implying unsupported precision?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Accessible design",
+      "Chart selection",
+      "Visual encoding",
+      "Uncertainty"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Uncertainty”: it covers showing uncertainty rather than implying unsupported precision. “Accessible design” instead concerns making charts perceivable and understandable to diverse audiences; “Chart selection” instead concerns matching a chart form to the comparison or trend being communicated; “Visual encoding” instead concerns mapping data values to position, color, size or other visual channels.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "data-visualization-sample-5",
+    "course": "Data Visualization",
+    "topic": "Accessible design",
+    "question": "An assessment covers making charts perceivable and understandable to diverse audiences. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Visual encoding",
+      "Interaction",
+      "Accessible design",
+      "Chart selection"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Accessible design”: it covers making charts perceivable and understandable to diverse audiences. “Visual encoding” instead concerns mapping data values to position, color, size or other visual channels; “Interaction” instead concerns letting readers explore a display through filters or linked views; “Chart selection” instead concerns matching a chart form to the comparison or trend being communicated.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

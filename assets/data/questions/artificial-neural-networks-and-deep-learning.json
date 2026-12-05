@@ -1,0 +1,102 @@
+[
+  {
+    "id": "artificial-neural-networks-and-deep-learning-sample-1",
+    "course": "Artificial Neural Networks & Deep Learning",
+    "topic": "Neurons and layers",
+    "question": "A team is considering connecting weighted computational units into layers. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Neurons and layers",
+      "Activation and loss",
+      "Backpropagation",
+      "Optimization"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Neurons and layers”: it covers connecting weighted computational units into layers. “Activation and loss” instead concerns choosing nonlinear transformations and a training objective; “Backpropagation” instead concerns computing gradients backward through a network to update parameters; “Optimization” instead concerns adjusting parameters to reduce a defined loss function.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "networking/operations",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "artificial-neural-networks-and-deep-learning-sample-2",
+    "course": "Artificial Neural Networks & Deep Learning",
+    "topic": "Activation and loss",
+    "question": "Which topic best fits a study task about choosing nonlinear transformations and a training objective?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Backpropagation",
+      "Optimization",
+      "Generalization",
+      "Activation and loss"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Activation and loss”: it covers choosing nonlinear transformations and a training objective. “Backpropagation” instead concerns computing gradients backward through a network to update parameters; “Optimization” instead concerns adjusting parameters to reduce a defined loss function; “Generalization” instead concerns checking that performance generalizes beyond the training examples.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "artificial-neural-networks-and-deep-learning-sample-3",
+    "course": "Artificial Neural Networks & Deep Learning",
+    "topic": "Backpropagation",
+    "question": "When reviewing computing gradients backward through a network to update parameters in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Generalization",
+      "Neurons and layers",
+      "Backpropagation",
+      "Optimization"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Backpropagation”: it covers computing gradients backward through a network to update parameters. “Generalization” instead concerns checking that performance generalizes beyond the training examples; “Neurons and layers” instead concerns connecting weighted computational units into layers; “Optimization” instead concerns adjusting parameters to reduce a defined loss function.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "artificial-neural-networks-and-deep-learning-sample-4",
+    "course": "Artificial Neural Networks & Deep Learning",
+    "topic": "Optimization",
+    "question": "Which course concept directly addresses work involving adjusting parameters to reduce a defined loss function?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Activation and loss",
+      "Optimization",
+      "Generalization",
+      "Neurons and layers"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Optimization”: it covers adjusting parameters to reduce a defined loss function. “Activation and loss” instead concerns choosing nonlinear transformations and a training objective; “Generalization” instead concerns checking that performance generalizes beyond the training examples; “Neurons and layers” instead concerns connecting weighted computational units into layers.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "artificial-neural-networks-and-deep-learning-sample-5",
+    "course": "Artificial Neural Networks & Deep Learning",
+    "topic": "Generalization",
+    "question": "An assessment covers checking that performance generalizes beyond the training examples. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Generalization",
+      "Neurons and layers",
+      "Activation and loss",
+      "Backpropagation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Generalization”: it covers checking that performance generalizes beyond the training examples. “Neurons and layers” instead concerns connecting weighted computational units into layers; “Activation and loss” instead concerns choosing nonlinear transformations and a training objective; “Backpropagation” instead concerns computing gradients backward through a network to update parameters.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  }
+]

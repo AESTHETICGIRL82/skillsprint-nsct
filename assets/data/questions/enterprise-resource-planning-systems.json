@@ -1,0 +1,102 @@
+[
+  {
+    "id": "enterprise-resource-planning-systems-sample-1",
+    "course": "Enterprise Resource Planning Systems",
+    "topic": "Integrated processes",
+    "question": "A team is considering connecting business functions through shared processes and information. Which course topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Integrated processes",
+      "Master data",
+      "Modules and workflows",
+      "Implementation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Integrated processes”: it covers connecting business functions through shared processes and information. “Master data” instead concerns maintaining consistent reference records used by multiple departments; “Modules and workflows” instead concerns coordinating work across modules using defined business rules; “Implementation” instead concerns planning configuration, migration, testing and rollout of an integrated suite.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "enterprise-resource-planning-systems-sample-2",
+    "course": "Enterprise Resource Planning Systems",
+    "topic": "Master data",
+    "question": "Which topic best fits a study task about maintaining consistent reference records used by multiple departments?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Modules and workflows",
+      "Implementation",
+      "Governance and change",
+      "Master data"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Master data”: it covers maintaining consistent reference records used by multiple departments. “Modules and workflows” instead concerns coordinating work across modules using defined business rules; “Implementation” instead concerns planning configuration, migration, testing and rollout of an integrated suite; “Governance and change” instead concerns managing access, accountability and organizational change around the system.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "enterprise-resource-planning-systems-sample-3",
+    "course": "Enterprise Resource Planning Systems",
+    "topic": "Modules and workflows",
+    "question": "When reviewing coordinating work across modules using defined business rules in a system design, which course area is most relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Governance and change",
+      "Integrated processes",
+      "Modules and workflows",
+      "Implementation"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Modules and workflows”: it covers coordinating work across modules using defined business rules. “Governance and change” instead concerns managing access, accountability and organizational change around the system; “Integrated processes” instead concerns connecting business functions through shared processes and information; “Implementation” instead concerns planning configuration, migration, testing and rollout of an integrated suite.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "enterprise-resource-planning-systems-sample-4",
+    "course": "Enterprise Resource Planning Systems",
+    "topic": "Implementation",
+    "question": "Which course concept directly addresses work involving planning configuration, migration, testing and rollout of an integrated suite?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Master data",
+      "Implementation",
+      "Governance and change",
+      "Integrated processes"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Implementation”: it covers planning configuration, migration, testing and rollout of an integrated suite. “Master data” instead concerns maintaining consistent reference records used by multiple departments; “Governance and change” instead concerns managing access, accountability and organizational change around the system; “Integrated processes” instead concerns connecting business functions through shared processes and information.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "enterprise-resource-planning-systems-sample-5",
+    "course": "Enterprise Resource Planning Systems",
+    "topic": "Governance and change",
+    "question": "An assessment covers managing access, accountability and organizational change around the system. Which topic label best matches the concept?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Governance and change",
+      "Integrated processes",
+      "Master data",
+      "Modules and workflows"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Governance and change”: it covers managing access, accountability and organizational change around the system. “Integrated processes” instead concerns connecting business functions through shared processes and information; “Master data” instead concerns maintaining consistent reference records used by multiple departments; “Modules and workflows” instead concerns coordinating work across modules using defined business rules.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  }
+]
