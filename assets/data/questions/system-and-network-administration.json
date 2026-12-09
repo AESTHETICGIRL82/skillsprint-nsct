@@ -7,15 +7,15 @@
     "code": null,
     "language": null,
     "options": [
-      "Identity and access",
       "Monitoring",
       "Network services",
+      "Incident response",
       "Configuration management"
     ],
     "answer": 3,
-    "explanation": "The best match is “Configuration management”: it covers keeping system settings consistent through repeatable procedures. “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Monitoring” instead concerns using logs and metrics to understand service health; “Network services” instead concerns configuring shared protocols and network-facing services.",
+    "explanation": "The best match is “Configuration management”: it covers keeping system settings consistent through repeatable procedures. “Monitoring” instead concerns using logs and metrics to understand service health; “Network services” instead concerns configuring shared protocols and network-facing services; “Incident response” instead concerns containing, investigating and recovering from operational incidents.",
     "cognitiveLevel": "Apply",
-    "GA": "GA5",
+    "GA": "GA4",
     "competency": "networking/operations",
     "difficulty": "Easy"
   },
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Network services",
       "Incident response",
+      "Configuration management",
       "Identity and access",
-      "Monitoring"
+      "Network services"
     ],
     "answer": 2,
-    "explanation": "The best match is “Identity and access”: it covers managing accounts, credentials and permissions across services. “Network services” instead concerns configuring shared protocols and network-facing services; “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Monitoring” instead concerns using logs and metrics to understand service health.",
+    "explanation": "The best match is “Identity and access”: it covers managing accounts, credentials and permissions across services. “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Network services” instead concerns configuring shared protocols and network-facing services.",
     "cognitiveLevel": "Understand",
     "GA": "GA2",
     "competency": "secure engineering",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "system-and-network-administration-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Configuration management",
+      "Identity and access",
       "Monitoring",
-      "Network services",
-      "Incident response"
+      "Incident response",
+      "Configuration management"
     ],
     "answer": 1,
-    "explanation": "The best match is “Monitoring”: it covers using logs and metrics to understand service health. “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Network services” instead concerns configuring shared protocols and network-facing services; “Incident response” instead concerns containing, investigating and recovering from operational incidents.",
+    "explanation": "The best match is “Monitoring”: it covers using logs and metrics to understand service health. “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures.",
     "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "performance/capacity estimation",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "system-and-network-administration-sample-4",
@@ -68,16 +68,16 @@
     "language": null,
     "options": [
       "Network services",
-      "Incident response",
       "Configuration management",
-      "Identity and access"
+      "Identity and access",
+      "Monitoring"
     ],
     "answer": 0,
-    "explanation": "The best match is “Network services”: it covers configuring shared protocols and network-facing services. “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Identity and access” instead concerns managing accounts, credentials and permissions across services.",
+    "explanation": "The best match is “Network services”: it covers configuring shared protocols and network-facing services. “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Monitoring” instead concerns using logs and metrics to understand service health.",
     "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "software/system design",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "system-and-network-administration-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Identity and access",
+      "Monitoring",
+      "Network services",
+      "Incident response"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Incident response”: it covers containing, investigating and recovering from operational incidents. “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Monitoring” instead concerns using logs and metrics to understand service health; “Network services” instead concerns configuring shared protocols and network-facing services.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "system-and-network-administration-sample-6",
+    "course": "System & Network Administration",
+    "topic": "Configuration management",
+    "question": "A learner needs to understand keeping system settings consistent through repeatable procedures. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Network services",
+      "Incident response",
+      "Configuration management",
+      "Identity and access"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Configuration management”: it covers keeping system settings consistent through repeatable procedures. “Network services” instead concerns configuring shared protocols and network-facing services; “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Identity and access” instead concerns managing accounts, credentials and permissions across services.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "networking/operations",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-7",
+    "course": "System & Network Administration",
+    "topic": "Identity and access",
+    "question": "Which course area would help explain managing accounts, credentials and permissions across services to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Configuration management",
       "Identity and access",
       "Monitoring",
       "Incident response"
     ],
+    "answer": 1,
+    "explanation": "The best match is “Identity and access”: it covers managing accounts, credentials and permissions across services. “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Monitoring” instead concerns using logs and metrics to understand service health; “Incident response” instead concerns containing, investigating and recovering from operational incidents.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-8",
+    "course": "System & Network Administration",
+    "topic": "Monitoring",
+    "question": "A project brief describes using logs and metrics to understand service health. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Monitoring",
+      "Network services",
+      "Configuration management",
+      "Identity and access"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Monitoring”: it covers using logs and metrics to understand service health. “Network services” instead concerns configuring shared protocols and network-facing services; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Identity and access” instead concerns managing accounts, credentials and permissions across services.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-9",
+    "course": "System & Network Administration",
+    "topic": "Network services",
+    "question": "Which topic should a student connect with the goal of configuring shared protocols and network-facing services?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Incident response",
+      "Identity and access",
+      "Monitoring",
+      "Network services"
+    ],
     "answer": 3,
+    "explanation": "The best match is “Network services”: it covers configuring shared protocols and network-facing services. “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Monitoring” instead concerns using logs and metrics to understand service health.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-10",
+    "course": "System & Network Administration",
+    "topic": "Incident response",
+    "question": "A team is planning work around containing, investigating and recovering from operational incidents. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Monitoring",
+      "Network services",
+      "Incident response",
+      "Configuration management"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Incident response”: it covers containing, investigating and recovering from operational incidents. “Monitoring” instead concerns using logs and metrics to understand service health; “Network services” instead concerns configuring shared protocols and network-facing services; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-11",
+    "course": "System & Network Administration",
+    "topic": "Configuration management",
+    "question": "Which course topic gives the best starting point for reasoning about keeping system settings consistent through repeatable procedures?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Incident response",
+      "Configuration management",
+      "Identity and access",
+      "Monitoring"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Configuration management”: it covers keeping system settings consistent through repeatable procedures. “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Monitoring” instead concerns using logs and metrics to understand service health.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "networking/operations",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-and-network-administration-sample-12",
+    "course": "System & Network Administration",
+    "topic": "Identity and access",
+    "question": "A study group is asked to discuss managing accounts, credentials and permissions across services. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Identity and access",
+      "Monitoring",
+      "Network services",
+      "Configuration management"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Identity and access”: it covers managing accounts, credentials and permissions across services. “Monitoring” instead concerns using logs and metrics to understand service health; “Network services” instead concerns configuring shared protocols and network-facing services; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-and-network-administration-sample-13",
+    "course": "System & Network Administration",
+    "topic": "Monitoring",
+    "question": "Which lesson would best prepare someone to work with using logs and metrics to understand service health?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Network services",
+      "Incident response",
+      "Identity and access",
+      "Monitoring"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Monitoring”: it covers using logs and metrics to understand service health. “Network services” instead concerns configuring shared protocols and network-facing services; “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Identity and access” instead concerns managing accounts, credentials and permissions across services.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-and-network-administration-sample-14",
+    "course": "System & Network Administration",
+    "topic": "Network services",
+    "question": "A technical task involves configuring shared protocols and network-facing services. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Configuration management",
+      "Monitoring",
+      "Network services",
+      "Incident response"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Network services”: it covers configuring shared protocols and network-facing services. “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Monitoring” instead concerns using logs and metrics to understand service health; “Incident response” instead concerns containing, investigating and recovering from operational incidents.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-and-network-administration-sample-15",
+    "course": "System & Network Administration",
+    "topic": "Incident response",
+    "question": "Which concept would you select to investigate a problem involving containing, investigating and recovering from operational incidents?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Network services",
+      "Incident response",
+      "Configuration management",
+      "Identity and access"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Incident response”: it covers containing, investigating and recovering from operational incidents. “Network services” instead concerns configuring shared protocols and network-facing services; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Identity and access” instead concerns managing accounts, credentials and permissions across services.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-and-network-administration-sample-16",
+    "course": "System & Network Administration",
+    "topic": "Configuration management",
+    "question": "A student is revising keeping system settings consistent through repeatable procedures. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Configuration management",
+      "Identity and access",
+      "Monitoring",
+      "Network services"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Configuration management”: it covers keeping system settings consistent through repeatable procedures. “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Monitoring” instead concerns using logs and metrics to understand service health; “Network services” instead concerns configuring shared protocols and network-facing services.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "networking/operations",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-17",
+    "course": "System & Network Administration",
+    "topic": "Identity and access",
+    "question": "Which topic is most useful when a system must support managing accounts, credentials and permissions across services?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Monitoring",
+      "Network services",
+      "Incident response",
+      "Identity and access"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Identity and access”: it covers managing accounts, credentials and permissions across services. “Monitoring” instead concerns using logs and metrics to understand service health; “Network services” instead concerns configuring shared protocols and network-facing services; “Incident response” instead concerns containing, investigating and recovering from operational incidents.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-18",
+    "course": "System & Network Administration",
+    "topic": "Monitoring",
+    "question": "A design review raises the need for using logs and metrics to understand service health. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Incident response",
+      "Configuration management",
+      "Monitoring",
+      "Network services"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Monitoring”: it covers using logs and metrics to understand service health. “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Network services” instead concerns configuring shared protocols and network-facing services.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-19",
+    "course": "System & Network Administration",
+    "topic": "Network services",
+    "question": "Which course topic should be applied to a task focused on configuring shared protocols and network-facing services?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Identity and access",
+      "Network services",
+      "Incident response",
+      "Configuration management"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Network services”: it covers configuring shared protocols and network-facing services. “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Incident response” instead concerns containing, investigating and recovering from operational incidents; “Configuration management” instead concerns keeping system settings consistent through repeatable procedures.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-and-network-administration-sample-20",
+    "course": "System & Network Administration",
+    "topic": "Incident response",
+    "question": "A scenario asks for an approach to containing, investigating and recovering from operational incidents. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Incident response",
+      "Configuration management",
+      "Identity and access",
+      "Monitoring"
+    ],
+    "answer": 0,
     "explanation": "The best match is “Incident response”: it covers containing, investigating and recovering from operational incidents. “Configuration management” instead concerns keeping system settings consistent through repeatable procedures; “Identity and access” instead concerns managing accounts, credentials and permissions across services; “Monitoring” instead concerns using logs and metrics to understand service health.",
     "cognitiveLevel": "Apply",
-    "GA": "GA4",
+    "GA": "GA2",
     "competency": "process/testing/tooling",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   }
 ]

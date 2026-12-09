@@ -8,14 +8,14 @@
     "language": null,
     "options": [
       "Sequence representation",
-      "Alignment",
       "Databases",
-      "Phylogenetic analysis"
+      "Phylogenetic analysis",
+      "Reproducibility"
     ],
     "answer": 0,
-    "explanation": "The best match is “Sequence representation”: it covers representing biological molecules as sequences that can be analyzed computationally. “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Databases” instead concerns retrieving structured biological records from curated repositories; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA5",
+    "explanation": "The best match is “Sequence representation”: it covers representing biological molecules as sequences that can be analyzed computationally. “Databases” instead concerns retrieving structured biological records from curated repositories; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
     "competency": "data management/SQL",
     "difficulty": "Easy"
   },
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Databases",
       "Phylogenetic analysis",
       "Reproducibility",
+      "Sequence representation",
       "Alignment"
     ],
     "answer": 3,
-    "explanation": "The best match is “Alignment”: it covers comparing sequences to identify similarities and possible relationships. “Databases” instead concerns retrieving structured biological records from curated repositories; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated.",
-    "cognitiveLevel": "Apply",
+    "explanation": "The best match is “Alignment”: it covers comparing sequences to identify similarities and possible relationships. “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally.",
+    "cognitiveLevel": "Understand",
     "GA": "GA2",
     "competency": "performance/capacity estimation",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "introduction-to-bioinformatics-and-computational-biology-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Reproducibility",
       "Sequence representation",
+      "Alignment",
       "Databases",
-      "Phylogenetic analysis"
+      "Reproducibility"
     ],
     "answer": 2,
-    "explanation": "The best match is “Databases”: it covers retrieving structured biological records from curated repositories. “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA4",
+    "explanation": "The best match is “Databases”: it covers retrieving structured biological records from curated repositories. “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
     "competency": "software/system design",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "introduction-to-bioinformatics-and-computational-biology-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Alignment",
+      "Databases",
       "Phylogenetic analysis",
-      "Reproducibility",
-      "Sequence representation"
+      "Sequence representation",
+      "Alignment"
     ],
     "answer": 1,
-    "explanation": "The best match is “Phylogenetic analysis”: it covers inferring evolutionary relationships from molecular or trait data. “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally.",
-    "cognitiveLevel": "Understand",
+    "explanation": "The best match is “Phylogenetic analysis”: it covers inferring evolutionary relationships from molecular or trait data. “Databases” instead concerns retrieving structured biological records from curated repositories; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "algorithms",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "introduction-to-bioinformatics-and-computational-biology-sample-5",
@@ -88,15 +88,315 @@
     "language": null,
     "options": [
       "Reproducibility",
+      "Alignment",
+      "Databases",
+      "Phylogenetic analysis"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Reproducibility”: it covers recording data, methods and software so an analysis can be repeated. “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Databases” instead concerns retrieving structured biological records from curated repositories; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-6",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Sequence representation",
+    "question": "A learner needs to understand representing biological molecules as sequences that can be analyzed computationally. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Alignment",
+      "Phylogenetic analysis",
+      "Reproducibility",
+      "Sequence representation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Sequence representation”: it covers representing biological molecules as sequences that can be analyzed computationally. “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "data management/SQL",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-7",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Alignment",
+    "question": "Which course area would help explain comparing sequences to identify similarities and possible relationships to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Reproducibility",
       "Sequence representation",
       "Alignment",
       "Databases"
     ],
+    "answer": 2,
+    "explanation": "The best match is “Alignment”: it covers comparing sequences to identify similarities and possible relationships. “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Databases” instead concerns retrieving structured biological records from curated repositories.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-8",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Databases",
+    "question": "A project brief describes retrieving structured biological records from curated repositories. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Alignment",
+      "Databases",
+      "Phylogenetic analysis",
+      "Sequence representation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Databases”: it covers retrieving structured biological records from curated repositories. “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-9",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Phylogenetic analysis",
+    "question": "Which topic should a student connect with the goal of inferring evolutionary relationships from molecular or trait data?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Phylogenetic analysis",
+      "Reproducibility",
+      "Alignment",
+      "Databases"
+    ],
     "answer": 0,
-    "explanation": "The best match is “Reproducibility”: it covers recording data, methods and software so an analysis can be repeated. “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Databases” instead concerns retrieving structured biological records from curated repositories.",
+    "explanation": "The best match is “Phylogenetic analysis”: it covers inferring evolutionary relationships from molecular or trait data. “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Databases” instead concerns retrieving structured biological records from curated repositories.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-10",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Reproducibility",
+    "question": "A team is planning work around recording data, methods and software so an analysis can be repeated. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Sequence representation",
+      "Databases",
+      "Phylogenetic analysis",
+      "Reproducibility"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Reproducibility”: it covers recording data, methods and software so an analysis can be repeated. “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Databases” instead concerns retrieving structured biological records from curated repositories; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-11",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Sequence representation",
+    "question": "Which course topic gives the best starting point for reasoning about representing biological molecules as sequences that can be analyzed computationally?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Databases",
+      "Reproducibility",
+      "Sequence representation",
+      "Alignment"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Sequence representation”: it covers representing biological molecules as sequences that can be analyzed computationally. “Databases” instead concerns retrieving structured biological records from curated repositories; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "data management/SQL",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-12",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Alignment",
+    "question": "A study group is asked to discuss comparing sequences to identify similarities and possible relationships. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Sequence representation",
+      "Alignment",
+      "Databases",
+      "Phylogenetic analysis"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Alignment”: it covers comparing sequences to identify similarities and possible relationships. “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Databases” instead concerns retrieving structured biological records from curated repositories; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-13",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Databases",
+    "question": "Which lesson would best prepare someone to work with retrieving structured biological records from curated repositories?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Databases",
+      "Phylogenetic analysis",
+      "Reproducibility",
+      "Alignment"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Databases”: it covers retrieving structured biological records from curated repositories. “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-14",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Phylogenetic analysis",
+    "question": "A technical task involves inferring evolutionary relationships from molecular or trait data. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Reproducibility",
+      "Sequence representation",
+      "Databases",
+      "Phylogenetic analysis"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Phylogenetic analysis”: it covers inferring evolutionary relationships from molecular or trait data. “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Databases” instead concerns retrieving structured biological records from curated repositories.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-15",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Reproducibility",
+    "question": "Which concept would you select to investigate a problem involving recording data, methods and software so an analysis can be repeated?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Alignment",
+      "Phylogenetic analysis",
+      "Reproducibility",
+      "Sequence representation"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Reproducibility”: it covers recording data, methods and software so an analysis can be repeated. “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally.",
     "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "process/testing/tooling",
-    "difficulty": "Easy"
+    "difficulty": "Hard"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-16",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Sequence representation",
+    "question": "A student is revising representing biological molecules as sequences that can be analyzed computationally. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Phylogenetic analysis",
+      "Sequence representation",
+      "Alignment",
+      "Databases"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Sequence representation”: it covers representing biological molecules as sequences that can be analyzed computationally. “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Databases” instead concerns retrieving structured biological records from curated repositories.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "data management/SQL",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-17",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Alignment",
+    "question": "Which topic is most useful when a system must support comparing sequences to identify similarities and possible relationships?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Alignment",
+      "Databases",
+      "Phylogenetic analysis",
+      "Reproducibility"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Alignment”: it covers comparing sequences to identify similarities and possible relationships. “Databases” instead concerns retrieving structured biological records from curated repositories; “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-18",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Databases",
+    "question": "A design review raises the need for retrieving structured biological records from curated repositories. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Phylogenetic analysis",
+      "Reproducibility",
+      "Sequence representation",
+      "Databases"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Databases”: it covers retrieving structured biological records from curated repositories. “Phylogenetic analysis” instead concerns inferring evolutionary relationships from molecular or trait data; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-19",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Phylogenetic analysis",
+    "question": "Which course topic should be applied to a task focused on inferring evolutionary relationships from molecular or trait data?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Sequence representation",
+      "Alignment",
+      "Phylogenetic analysis",
+      "Reproducibility"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Phylogenetic analysis”: it covers inferring evolutionary relationships from molecular or trait data. “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships; “Reproducibility” instead concerns recording data, methods and software so an analysis can be repeated.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "introduction-to-bioinformatics-and-computational-biology-sample-20",
+    "course": "Intro to Bioinformatics & Computational Biology",
+    "topic": "Reproducibility",
+    "question": "A scenario asks for an approach to recording data, methods and software so an analysis can be repeated. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Databases",
+      "Reproducibility",
+      "Sequence representation",
+      "Alignment"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Reproducibility”: it covers recording data, methods and software so an analysis can be repeated. “Databases” instead concerns retrieving structured biological records from curated repositories; “Sequence representation” instead concerns representing biological molecules as sequences that can be analyzed computationally; “Alignment” instead concerns comparing sequences to identify similarities and possible relationships.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
   }
 ]

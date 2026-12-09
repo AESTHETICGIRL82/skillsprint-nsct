@@ -8,14 +8,14 @@
     "language": null,
     "options": [
       "Lifecycle models",
-      "Requirements",
       "Architecture and design",
-      "Testing"
+      "Testing",
+      "Maintenance and teamwork"
     ],
     "answer": 0,
-    "explanation": "The best match is “Lifecycle models”: it covers organizing development work into defined activities and feedback stages. “Requirements” instead concerns discovering and documenting what users and systems need; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Testing” instead concerns checking behavior against expected results at multiple levels.",
+    "explanation": "The best match is “Lifecycle models”: it covers organizing development work into defined activities and feedback stages. “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Testing” instead concerns checking behavior against expected results at multiple levels; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery.",
     "cognitiveLevel": "Apply",
-    "GA": "GA5",
+    "GA": "GA2",
     "competency": "software/system design",
     "difficulty": "Easy"
   },
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Architecture and design",
       "Testing",
       "Maintenance and teamwork",
+      "Lifecycle models",
       "Requirements"
     ],
     "answer": 3,
-    "explanation": "The best match is “Requirements”: it covers discovering and documenting what users and systems need. “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Testing” instead concerns checking behavior against expected results at multiple levels; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA2",
+    "explanation": "The best match is “Requirements”: it covers discovering and documenting what users and systems need. “Testing” instead concerns checking behavior against expected results at multiple levels; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA5",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "software-engineering-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Maintenance and teamwork",
       "Lifecycle models",
+      "Requirements",
       "Architecture and design",
-      "Testing"
+      "Maintenance and teamwork"
     ],
     "answer": 2,
-    "explanation": "The best match is “Architecture and design”: it covers deciding how components interact and satisfy quality constraints. “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Testing” instead concerns checking behavior against expected results at multiple levels.",
-    "cognitiveLevel": "Understand",
+    "explanation": "The best match is “Architecture and design”: it covers deciding how components interact and satisfy quality constraints. “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Requirements” instead concerns discovering and documenting what users and systems need; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery.",
+    "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "code reading/debugging",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "software-engineering-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Requirements",
+      "Architecture and design",
       "Testing",
-      "Maintenance and teamwork",
-      "Lifecycle models"
+      "Lifecycle models",
+      "Requirements"
     ],
     "answer": 1,
-    "explanation": "The best match is “Testing”: it covers checking behavior against expected results at multiple levels. “Requirements” instead concerns discovering and documenting what users and systems need; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA4",
+    "explanation": "The best match is “Testing”: it covers checking behavior against expected results at multiple levels. “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Requirements” instead concerns discovering and documenting what users and systems need.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
     "competency": "secure engineering",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "software-engineering-sample-5",
@@ -88,15 +88,315 @@
     "language": null,
     "options": [
       "Maintenance and teamwork",
+      "Requirements",
+      "Architecture and design",
+      "Testing"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Maintenance and teamwork”: it covers changing, supporting and improving a system after delivery. “Requirements” instead concerns discovering and documenting what users and systems need; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Testing” instead concerns checking behavior against expected results at multiple levels.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "software-engineering-sample-6",
+    "course": "Software Engineering",
+    "topic": "Lifecycle models",
+    "question": "A learner needs to understand organizing development work into defined activities and feedback stages. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Requirements",
+      "Testing",
+      "Maintenance and teamwork",
+      "Lifecycle models"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Lifecycle models”: it covers organizing development work into defined activities and feedback stages. “Requirements” instead concerns discovering and documenting what users and systems need; “Testing” instead concerns checking behavior against expected results at multiple levels; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-7",
+    "course": "Software Engineering",
+    "topic": "Requirements",
+    "question": "Which course area would help explain discovering and documenting what users and systems need to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Maintenance and teamwork",
       "Lifecycle models",
       "Requirements",
       "Architecture and design"
     ],
+    "answer": 2,
+    "explanation": "The best match is “Requirements”: it covers discovering and documenting what users and systems need. “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-8",
+    "course": "Software Engineering",
+    "topic": "Architecture and design",
+    "question": "A project brief describes deciding how components interact and satisfy quality constraints. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Requirements",
+      "Architecture and design",
+      "Testing",
+      "Lifecycle models"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Architecture and design”: it covers deciding how components interact and satisfy quality constraints. “Requirements” instead concerns discovering and documenting what users and systems need; “Testing” instead concerns checking behavior against expected results at multiple levels; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-9",
+    "course": "Software Engineering",
+    "topic": "Testing",
+    "question": "Which topic should a student connect with the goal of checking behavior against expected results at multiple levels?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Testing",
+      "Maintenance and teamwork",
+      "Requirements",
+      "Architecture and design"
+    ],
     "answer": 0,
-    "explanation": "The best match is “Maintenance and teamwork”: it covers changing, supporting and improving a system after delivery. “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Requirements” instead concerns discovering and documenting what users and systems need; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints.",
+    "explanation": "The best match is “Testing”: it covers checking behavior against expected results at multiple levels. “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Requirements” instead concerns discovering and documenting what users and systems need; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-10",
+    "course": "Software Engineering",
+    "topic": "Maintenance and teamwork",
+    "question": "A team is planning work around changing, supporting and improving a system after delivery. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Lifecycle models",
+      "Architecture and design",
+      "Testing",
+      "Maintenance and teamwork"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Maintenance and teamwork”: it covers changing, supporting and improving a system after delivery. “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Testing” instead concerns checking behavior against expected results at multiple levels.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-11",
+    "course": "Software Engineering",
+    "topic": "Lifecycle models",
+    "question": "Which course topic gives the best starting point for reasoning about organizing development work into defined activities and feedback stages?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Architecture and design",
+      "Maintenance and teamwork",
+      "Lifecycle models",
+      "Requirements"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Lifecycle models”: it covers organizing development work into defined activities and feedback stages. “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Requirements” instead concerns discovering and documenting what users and systems need.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-engineering-sample-12",
+    "course": "Software Engineering",
+    "topic": "Requirements",
+    "question": "A study group is asked to discuss discovering and documenting what users and systems need. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Lifecycle models",
+      "Requirements",
+      "Architecture and design",
+      "Testing"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Requirements”: it covers discovering and documenting what users and systems need. “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Testing” instead concerns checking behavior against expected results at multiple levels.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-engineering-sample-13",
+    "course": "Software Engineering",
+    "topic": "Architecture and design",
+    "question": "Which lesson would best prepare someone to work with deciding how components interact and satisfy quality constraints?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Architecture and design",
+      "Testing",
+      "Maintenance and teamwork",
+      "Requirements"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Architecture and design”: it covers deciding how components interact and satisfy quality constraints. “Testing” instead concerns checking behavior against expected results at multiple levels; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Requirements” instead concerns discovering and documenting what users and systems need.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-engineering-sample-14",
+    "course": "Software Engineering",
+    "topic": "Testing",
+    "question": "A technical task involves checking behavior against expected results at multiple levels. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Maintenance and teamwork",
+      "Lifecycle models",
+      "Architecture and design",
+      "Testing"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Testing”: it covers checking behavior against expected results at multiple levels. “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-engineering-sample-15",
+    "course": "Software Engineering",
+    "topic": "Maintenance and teamwork",
+    "question": "Which concept would you select to investigate a problem involving changing, supporting and improving a system after delivery?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Requirements",
+      "Testing",
+      "Maintenance and teamwork",
+      "Lifecycle models"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Maintenance and teamwork”: it covers changing, supporting and improving a system after delivery. “Requirements” instead concerns discovering and documenting what users and systems need; “Testing” instead concerns checking behavior against expected results at multiple levels; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-engineering-sample-16",
+    "course": "Software Engineering",
+    "topic": "Lifecycle models",
+    "question": "A student is revising organizing development work into defined activities and feedback stages. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Testing",
+      "Lifecycle models",
+      "Requirements",
+      "Architecture and design"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Lifecycle models”: it covers organizing development work into defined activities and feedback stages. “Testing” instead concerns checking behavior against expected results at multiple levels; “Requirements” instead concerns discovering and documenting what users and systems need; “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-17",
+    "course": "Software Engineering",
+    "topic": "Requirements",
+    "question": "Which topic is most useful when a system must support discovering and documenting what users and systems need?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Requirements",
+      "Architecture and design",
+      "Testing",
+      "Maintenance and teamwork"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Requirements”: it covers discovering and documenting what users and systems need. “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Testing” instead concerns checking behavior against expected results at multiple levels; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-18",
+    "course": "Software Engineering",
+    "topic": "Architecture and design",
+    "question": "A design review raises the need for deciding how components interact and satisfy quality constraints. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Testing",
+      "Maintenance and teamwork",
+      "Lifecycle models",
+      "Architecture and design"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Architecture and design”: it covers deciding how components interact and satisfy quality constraints. “Testing” instead concerns checking behavior against expected results at multiple levels; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-19",
+    "course": "Software Engineering",
+    "topic": "Testing",
+    "question": "Which course topic should be applied to a task focused on checking behavior against expected results at multiple levels?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Lifecycle models",
+      "Requirements",
+      "Testing",
+      "Maintenance and teamwork"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Testing”: it covers checking behavior against expected results at multiple levels. “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Requirements” instead concerns discovering and documenting what users and systems need; “Maintenance and teamwork” instead concerns changing, supporting and improving a system after delivery.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-engineering-sample-20",
+    "course": "Software Engineering",
+    "topic": "Maintenance and teamwork",
+    "question": "A scenario asks for an approach to changing, supporting and improving a system after delivery. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Architecture and design",
+      "Maintenance and teamwork",
+      "Lifecycle models",
+      "Requirements"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Maintenance and teamwork”: it covers changing, supporting and improving a system after delivery. “Architecture and design” instead concerns deciding how components interact and satisfy quality constraints; “Lifecycle models” instead concerns organizing development work into defined activities and feedback stages; “Requirements” instead concerns discovering and documenting what users and systems need.",
     "cognitiveLevel": "Apply",
     "GA": "GA2",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   }
 ]

@@ -7,13 +7,13 @@
     "code": null,
     "language": null,
     "options": [
-      "Synchronization",
       "Distributed communication",
+      "Consistency and scalability",
       "Parallel models",
-      "Concurrency"
+      "Synchronization"
     ],
     "answer": 2,
-    "explanation": "The best match is “Parallel models”: it covers expressing work that can execute simultaneously across processing resources. “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state.",
+    "explanation": "The best match is “Parallel models”: it covers expressing work that can execute simultaneously across processing resources. “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks.",
     "cognitiveLevel": "Apply",
     "GA": "GA2",
     "competency": "concurrency/synchronisation",
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Consistency and scalability",
+      "Parallel models",
       "Concurrency",
-      "Synchronization",
-      "Distributed communication"
+      "Distributed communication",
+      "Consistency and scalability"
     ],
     "answer": 1,
-    "explanation": "The best match is “Concurrency”: it covers managing tasks that overlap in time and may access shared state. “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Distributed communication” instead concerns exchanging messages between processes on separate machines.",
+    "explanation": "The best match is “Concurrency”: it covers managing tasks that overlap in time and may access shared state. “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes.",
     "cognitiveLevel": "Understand",
-    "GA": "GA4",
+    "GA": "GA5",
     "competency": "performance/capacity estimation",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "parallel-and-distributed-computing-sample-3",
@@ -48,16 +48,16 @@
     "language": null,
     "options": [
       "Synchronization",
-      "Distributed communication",
       "Consistency and scalability",
-      "Parallel models"
+      "Parallel models",
+      "Concurrency"
     ],
     "answer": 0,
-    "explanation": "The best match is “Synchronization”: it covers ordering access to shared resources to prevent races and deadlocks. “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources.",
+    "explanation": "The best match is “Synchronization”: it covers ordering access to shared resources to prevent races and deadlocks. “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state.",
     "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "software/system design",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "parallel-and-distributed-computing-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Consistency and scalability",
       "Parallel models",
       "Concurrency",
+      "Synchronization",
       "Distributed communication"
     ],
     "answer": 3,
-    "explanation": "The best match is “Distributed communication”: it covers exchanging messages between processes on separate machines. “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state.",
+    "explanation": "The best match is “Distributed communication”: it covers exchanging messages between processes on separate machines. “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks.",
     "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "networking/operations",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "parallel-and-distributed-computing-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Synchronization",
+      "Distributed communication",
+      "Consistency and scalability",
+      "Concurrency"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Consistency and scalability”: it covers balancing correctness guarantees with availability and growth across nodes. “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-6",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Parallel models",
+    "question": "A learner needs to understand expressing work that can execute simultaneously across processing resources. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Consistency and scalability",
+      "Parallel models",
+      "Concurrency",
+      "Distributed communication"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Parallel models”: it covers expressing work that can execute simultaneously across processing resources. “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Distributed communication” instead concerns exchanging messages between processes on separate machines.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "concurrency/synchronisation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-7",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Concurrency",
+    "question": "Which course area would help explain managing tasks that overlap in time and may access shared state to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Concurrency",
       "Synchronization",
       "Consistency and scalability",
       "Parallel models"
     ],
-    "answer": 2,
-    "explanation": "The best match is “Consistency and scalability”: it covers balancing correctness guarantees with availability and growth across nodes. “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources.",
-    "cognitiveLevel": "Apply",
+    "answer": 0,
+    "explanation": "The best match is “Concurrency”: it covers managing tasks that overlap in time and may access shared state. “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-8",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Synchronization",
+    "question": "A project brief describes ordering access to shared resources to prevent races and deadlocks. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Distributed communication",
+      "Parallel models",
+      "Concurrency",
+      "Synchronization"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Synchronization”: it covers ordering access to shared resources to prevent races and deadlocks. “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-9",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Distributed communication",
+    "question": "Which topic should a student connect with the goal of exchanging messages between processes on separate machines?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Concurrency",
+      "Synchronization",
+      "Distributed communication",
+      "Consistency and scalability"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Distributed communication”: it covers exchanging messages between processes on separate machines. “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "networking/operations",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-10",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Consistency and scalability",
+    "question": "A team is planning work around balancing correctness guarantees with availability and growth across nodes. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Distributed communication",
+      "Consistency and scalability",
+      "Parallel models",
+      "Synchronization"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Consistency and scalability”: it covers balancing correctness guarantees with availability and growth across nodes. “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
     "competency": "process/testing/tooling",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-11",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Parallel models",
+    "question": "Which course topic gives the best starting point for reasoning about expressing work that can execute simultaneously across processing resources?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Parallel models",
+      "Concurrency",
+      "Synchronization",
+      "Consistency and scalability"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Parallel models”: it covers expressing work that can execute simultaneously across processing resources. “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "concurrency/synchronisation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-12",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Concurrency",
+    "question": "A study group is asked to discuss managing tasks that overlap in time and may access shared state. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Synchronization",
+      "Distributed communication",
+      "Parallel models",
+      "Concurrency"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Concurrency”: it covers managing tasks that overlap in time and may access shared state. “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-13",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Synchronization",
+    "question": "Which lesson would best prepare someone to work with ordering access to shared resources to prevent races and deadlocks?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Consistency and scalability",
+      "Concurrency",
+      "Synchronization",
+      "Distributed communication"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Synchronization”: it covers ordering access to shared resources to prevent races and deadlocks. “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Distributed communication” instead concerns exchanging messages between processes on separate machines.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-14",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Distributed communication",
+    "question": "A technical task involves exchanging messages between processes on separate machines. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Synchronization",
+      "Distributed communication",
+      "Consistency and scalability",
+      "Parallel models"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Distributed communication”: it covers exchanging messages between processes on separate machines. “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "networking/operations",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-15",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Consistency and scalability",
+    "question": "Which concept would you select to investigate a problem involving balancing correctness guarantees with availability and growth across nodes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Consistency and scalability",
+      "Parallel models",
+      "Concurrency",
+      "Distributed communication"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Consistency and scalability”: it covers balancing correctness guarantees with availability and growth across nodes. “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Distributed communication” instead concerns exchanging messages between processes on separate machines.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-16",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Parallel models",
+    "question": "A student is revising expressing work that can execute simultaneously across processing resources. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Concurrency",
+      "Synchronization",
+      "Distributed communication",
+      "Parallel models"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Parallel models”: it covers expressing work that can execute simultaneously across processing resources. “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks; “Distributed communication” instead concerns exchanging messages between processes on separate machines.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "concurrency/synchronisation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-17",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Concurrency",
+    "question": "Which topic is most useful when a system must support managing tasks that overlap in time and may access shared state?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Distributed communication",
+      "Consistency and scalability",
+      "Concurrency",
+      "Synchronization"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Concurrency”: it covers managing tasks that overlap in time and may access shared state. “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-18",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Synchronization",
+    "question": "A design review raises the need for ordering access to shared resources to prevent races and deadlocks. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Parallel models",
+      "Synchronization",
+      "Distributed communication",
+      "Consistency and scalability"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Synchronization”: it covers ordering access to shared resources to prevent races and deadlocks. “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Distributed communication” instead concerns exchanging messages between processes on separate machines; “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-19",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Distributed communication",
+    "question": "Which course topic should be applied to a task focused on exchanging messages between processes on separate machines?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Distributed communication",
+      "Consistency and scalability",
+      "Parallel models",
+      "Concurrency"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Distributed communication”: it covers exchanging messages between processes on separate machines. “Consistency and scalability” instead concerns balancing correctness guarantees with availability and growth across nodes; “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "networking/operations",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "parallel-and-distributed-computing-sample-20",
+    "course": "Parallel & Distributed Computing",
+    "topic": "Consistency and scalability",
+    "question": "A scenario asks for an approach to balancing correctness guarantees with availability and growth across nodes. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Parallel models",
+      "Concurrency",
+      "Synchronization",
+      "Consistency and scalability"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Consistency and scalability”: it covers balancing correctness guarantees with availability and growth across nodes. “Parallel models” instead concerns expressing work that can execute simultaneously across processing resources; “Concurrency” instead concerns managing tasks that overlap in time and may access shared state; “Synchronization” instead concerns ordering access to shared resources to prevent races and deadlocks.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
   }
 ]

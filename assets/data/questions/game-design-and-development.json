@@ -7,13 +7,13 @@
     "code": null,
     "language": null,
     "options": [
-      "Game architecture",
+      "Playtesting",
       "Game loops",
-      "Mechanics and feedback",
-      "Prototyping"
+      "Prototyping",
+      "Game architecture"
     ],
     "answer": 1,
-    "explanation": "The best match is “Game loops”: it covers structuring repeated player actions, goals and rewards. “Game architecture” instead concerns organizing game components, state and event behavior in software; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Prototyping” instead concerns testing a small playable version to explore a design assumption.",
+    "explanation": "The best match is “Game loops”: it covers structuring repeated player actions, goals and rewards. “Playtesting” instead concerns observing players to identify usability and balance problems; “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Game architecture” instead concerns organizing game components, state and event behavior in software.",
     "cognitiveLevel": "Apply",
     "GA": "GA2",
     "competency": "software/system design",
@@ -28,16 +28,16 @@
     "language": null,
     "options": [
       "Mechanics and feedback",
-      "Prototyping",
       "Game architecture",
-      "Playtesting"
+      "Playtesting",
+      "Game loops"
     ],
     "answer": 0,
-    "explanation": "The best match is “Mechanics and feedback”: it covers designing rules, choices and feedback that shape player experience. “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Game architecture” instead concerns organizing game components, state and event behavior in software; “Playtesting” instead concerns observing players to identify usability and balance problems.",
+    "explanation": "The best match is “Mechanics and feedback”: it covers designing rules, choices and feedback that shape player experience. “Game architecture” instead concerns organizing game components, state and event behavior in software; “Playtesting” instead concerns observing players to identify usability and balance problems; “Game loops” instead concerns structuring repeated player actions, goals and rewards.",
     "cognitiveLevel": "Understand",
-    "GA": "GA4",
+    "GA": "GA5",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "game-design-and-development-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Game architecture",
       "Playtesting",
       "Game loops",
+      "Mechanics and feedback",
       "Prototyping"
     ],
     "answer": 3,
-    "explanation": "The best match is “Prototyping”: it covers testing a small playable version to explore a design assumption. “Game architecture” instead concerns organizing game components, state and event behavior in software; “Playtesting” instead concerns observing players to identify usability and balance problems; “Game loops” instead concerns structuring repeated player actions, goals and rewards.",
+    "explanation": "The best match is “Prototyping”: it covers testing a small playable version to explore a design assumption. “Playtesting” instead concerns observing players to identify usability and balance problems; “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience.",
     "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "code reading/debugging",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "game-design-and-development-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Game loops",
       "Mechanics and feedback",
+      "Prototyping",
       "Game architecture",
-      "Playtesting"
+      "Game loops"
     ],
     "answer": 2,
-    "explanation": "The best match is “Game architecture”: it covers organizing game components, state and event behavior in software. “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Playtesting” instead concerns observing players to identify usability and balance problems.",
+    "explanation": "The best match is “Game architecture”: it covers organizing game components, state and event behavior in software. “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Game loops” instead concerns structuring repeated player actions, goals and rewards.",
     "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "secure engineering",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "game-design-and-development-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Game architecture",
+      "Playtesting",
+      "Mechanics and feedback",
+      "Prototyping"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Playtesting”: it covers observing players to identify usability and balance problems. “Game architecture” instead concerns organizing game components, state and event behavior in software; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Prototyping” instead concerns testing a small playable version to explore a design assumption.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "game-design-and-development-sample-6",
+    "course": "Game Design & Development",
+    "topic": "Game loops",
+    "question": "A learner needs to understand structuring repeated player actions, goals and rewards. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Game loops",
+      "Mechanics and feedback",
+      "Game architecture",
+      "Playtesting"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Game loops”: it covers structuring repeated player actions, goals and rewards. “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Game architecture” instead concerns organizing game components, state and event behavior in software; “Playtesting” instead concerns observing players to identify usability and balance problems.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-7",
+    "course": "Game Design & Development",
+    "topic": "Mechanics and feedback",
+    "question": "Which course area would help explain designing rules, choices and feedback that shape player experience to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Prototyping",
       "Playtesting",
       "Game loops",
       "Mechanics and feedback"
     ],
-    "answer": 1,
-    "explanation": "The best match is “Playtesting”: it covers observing players to identify usability and balance problems. “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience.",
-    "cognitiveLevel": "Apply",
+    "answer": 3,
+    "explanation": "The best match is “Mechanics and feedback”: it covers designing rules, choices and feedback that shape player experience. “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Playtesting” instead concerns observing players to identify usability and balance problems; “Game loops” instead concerns structuring repeated player actions, goals and rewards.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-8",
+    "course": "Game Design & Development",
+    "topic": "Prototyping",
+    "question": "A project brief describes testing a small playable version to explore a design assumption. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Game loops",
+      "Mechanics and feedback",
+      "Prototyping",
+      "Game architecture"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Prototyping”: it covers testing a small playable version to explore a design assumption. “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Game architecture” instead concerns organizing game components, state and event behavior in software.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-9",
+    "course": "Game Design & Development",
+    "topic": "Game architecture",
+    "question": "Which topic should a student connect with the goal of organizing game components, state and event behavior in software?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Prototyping",
+      "Game architecture",
+      "Playtesting",
+      "Mechanics and feedback"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Game architecture”: it covers organizing game components, state and event behavior in software. “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Playtesting” instead concerns observing players to identify usability and balance problems; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-10",
+    "course": "Game Design & Development",
+    "topic": "Playtesting",
+    "question": "A team is planning work around observing players to identify usability and balance problems. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Playtesting",
+      "Game loops",
+      "Prototyping",
+      "Game architecture"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Playtesting”: it covers observing players to identify usability and balance problems. “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Game architecture” instead concerns organizing game components, state and event behavior in software.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-11",
+    "course": "Game Design & Development",
+    "topic": "Game loops",
+    "question": "Which course topic gives the best starting point for reasoning about structuring repeated player actions, goals and rewards?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Mechanics and feedback",
+      "Prototyping",
+      "Playtesting",
+      "Game loops"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Game loops”: it covers structuring repeated player actions, goals and rewards. “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Playtesting” instead concerns observing players to identify usability and balance problems.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "game-design-and-development-sample-12",
+    "course": "Game Design & Development",
+    "topic": "Mechanics and feedback",
+    "question": "A study group is asked to discuss designing rules, choices and feedback that shape player experience. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Game architecture",
+      "Game loops",
+      "Mechanics and feedback",
+      "Prototyping"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Mechanics and feedback”: it covers designing rules, choices and feedback that shape player experience. “Game architecture” instead concerns organizing game components, state and event behavior in software; “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Prototyping” instead concerns testing a small playable version to explore a design assumption.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "game-design-and-development-sample-13",
+    "course": "Game Design & Development",
+    "topic": "Prototyping",
+    "question": "Which lesson would best prepare someone to work with testing a small playable version to explore a design assumption?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Mechanics and feedback",
+      "Prototyping",
+      "Game architecture",
+      "Playtesting"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Prototyping”: it covers testing a small playable version to explore a design assumption. “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Game architecture” instead concerns organizing game components, state and event behavior in software; “Playtesting” instead concerns observing players to identify usability and balance problems.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "game-design-and-development-sample-14",
+    "course": "Game Design & Development",
+    "topic": "Game architecture",
+    "question": "A technical task involves organizing game components, state and event behavior in software. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Game architecture",
+      "Playtesting",
+      "Game loops",
+      "Prototyping"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Game architecture”: it covers organizing game components, state and event behavior in software. “Playtesting” instead concerns observing players to identify usability and balance problems; “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Prototyping” instead concerns testing a small playable version to explore a design assumption.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "game-design-and-development-sample-15",
+    "course": "Game Design & Development",
+    "topic": "Playtesting",
+    "question": "Which concept would you select to investigate a problem involving observing players to identify usability and balance problems?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Game loops",
+      "Mechanics and feedback",
+      "Game architecture",
+      "Playtesting"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Playtesting”: it covers observing players to identify usability and balance problems. “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Game architecture” instead concerns organizing game components, state and event behavior in software.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "game-design-and-development-sample-16",
+    "course": "Game Design & Development",
+    "topic": "Game loops",
+    "question": "A student is revising structuring repeated player actions, goals and rewards. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Prototyping",
+      "Game architecture",
+      "Game loops",
+      "Mechanics and feedback"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Game loops”: it covers structuring repeated player actions, goals and rewards. “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Game architecture” instead concerns organizing game components, state and event behavior in software; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-17",
+    "course": "Game Design & Development",
+    "topic": "Mechanics and feedback",
+    "question": "Which topic is most useful when a system must support designing rules, choices and feedback that shape player experience?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Playtesting",
+      "Mechanics and feedback",
+      "Prototyping",
+      "Game architecture"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Mechanics and feedback”: it covers designing rules, choices and feedback that shape player experience. “Playtesting” instead concerns observing players to identify usability and balance problems; “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Game architecture” instead concerns organizing game components, state and event behavior in software.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-18",
+    "course": "Game Design & Development",
+    "topic": "Prototyping",
+    "question": "A design review raises the need for testing a small playable version to explore a design assumption. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Prototyping",
+      "Game architecture",
+      "Playtesting",
+      "Game loops"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Prototyping”: it covers testing a small playable version to explore a design assumption. “Game architecture” instead concerns organizing game components, state and event behavior in software; “Playtesting” instead concerns observing players to identify usability and balance problems; “Game loops” instead concerns structuring repeated player actions, goals and rewards.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-19",
+    "course": "Game Design & Development",
+    "topic": "Game architecture",
+    "question": "Which course topic should be applied to a task focused on organizing game components, state and event behavior in software?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Playtesting",
+      "Game loops",
+      "Mechanics and feedback",
+      "Game architecture"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Game architecture”: it covers organizing game components, state and event behavior in software. “Playtesting” instead concerns observing players to identify usability and balance problems; “Game loops” instead concerns structuring repeated player actions, goals and rewards; “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "game-design-and-development-sample-20",
+    "course": "Game Design & Development",
+    "topic": "Playtesting",
+    "question": "A scenario asks for an approach to observing players to identify usability and balance problems. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Mechanics and feedback",
+      "Prototyping",
+      "Playtesting",
+      "Game loops"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Playtesting”: it covers observing players to identify usability and balance problems. “Mechanics and feedback” instead concerns designing rules, choices and feedback that shape player experience; “Prototyping” instead concerns testing a small playable version to explore a design assumption; “Game loops” instead concerns structuring repeated player actions, goals and rewards.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
   }
 ]

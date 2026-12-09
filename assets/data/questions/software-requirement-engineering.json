@@ -8,14 +8,14 @@
     "language": null,
     "options": [
       "Stakeholders",
-      "Elicitation",
       "Specification",
-      "Validation"
+      "Validation",
+      "Change management"
     ],
     "answer": 0,
-    "explanation": "The best match is “Stakeholders”: it covers identifying people or systems affected by a proposed solution. “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Specification” instead concerns writing requirements that are clear, testable and traceable; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning.",
+    "explanation": "The best match is “Stakeholders”: it covers identifying people or systems affected by a proposed solution. “Specification” instead concerns writing requirements that are clear, testable and traceable; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle.",
     "cognitiveLevel": "Apply",
-    "GA": "GA5",
+    "GA": "GA2",
     "competency": "software/system design",
     "difficulty": "Easy"
   },
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Specification",
       "Validation",
       "Change management",
+      "Stakeholders",
       "Elicitation"
     ],
     "answer": 3,
-    "explanation": "The best match is “Elicitation”: it covers collecting needs through interviews, observation and other elicitation methods. “Specification” instead concerns writing requirements that are clear, testable and traceable; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA2",
+    "explanation": "The best match is “Elicitation”: it covers collecting needs through interviews, observation and other elicitation methods. “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "software-requirement-engineering-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Change management",
       "Stakeholders",
+      "Elicitation",
       "Specification",
-      "Validation"
+      "Change management"
     ],
     "answer": 2,
-    "explanation": "The best match is “Specification”: it covers writing requirements that are clear, testable and traceable. “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning.",
-    "cognitiveLevel": "Understand",
-    "GA": "GA3",
+    "explanation": "The best match is “Specification”: it covers writing requirements that are clear, testable and traceable. “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
     "competency": "code reading/debugging",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "software-requirement-engineering-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Elicitation",
+      "Specification",
       "Validation",
-      "Change management",
-      "Stakeholders"
+      "Stakeholders",
+      "Elicitation"
     ],
     "answer": 1,
-    "explanation": "The best match is “Validation”: it covers checking requirements with stakeholders for feasibility and shared meaning. “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA2",
+    "explanation": "The best match is “Validation”: it covers checking requirements with stakeholders for feasibility and shared meaning. “Specification” instead concerns writing requirements that are clear, testable and traceable; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
     "competency": "secure engineering",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "software-requirement-engineering-sample-5",
@@ -88,15 +88,315 @@
     "language": null,
     "options": [
       "Change management",
+      "Elicitation",
+      "Specification",
+      "Validation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Change management”: it covers evaluating and tracing requirement changes over a project's lifecycle. “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Specification” instead concerns writing requirements that are clear, testable and traceable; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "software-requirement-engineering-sample-6",
+    "course": "Software Requirement Engineering",
+    "topic": "Stakeholders",
+    "question": "A learner needs to understand identifying people or systems affected by a proposed solution. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Elicitation",
+      "Validation",
+      "Change management",
+      "Stakeholders"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Stakeholders”: it covers identifying people or systems affected by a proposed solution. “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-7",
+    "course": "Software Requirement Engineering",
+    "topic": "Elicitation",
+    "question": "Which course area would help explain collecting needs through interviews, observation and other elicitation methods to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Change management",
       "Stakeholders",
       "Elicitation",
       "Specification"
     ],
+    "answer": 2,
+    "explanation": "The best match is “Elicitation”: it covers collecting needs through interviews, observation and other elicitation methods. “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Specification” instead concerns writing requirements that are clear, testable and traceable.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-8",
+    "course": "Software Requirement Engineering",
+    "topic": "Specification",
+    "question": "A project brief describes writing requirements that are clear, testable and traceable. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Elicitation",
+      "Specification",
+      "Validation",
+      "Stakeholders"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Specification”: it covers writing requirements that are clear, testable and traceable. “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-9",
+    "course": "Software Requirement Engineering",
+    "topic": "Validation",
+    "question": "Which topic should a student connect with the goal of checking requirements with stakeholders for feasibility and shared meaning?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Validation",
+      "Change management",
+      "Elicitation",
+      "Specification"
+    ],
     "answer": 0,
-    "explanation": "The best match is “Change management”: it covers evaluating and tracing requirement changes over a project's lifecycle. “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Specification” instead concerns writing requirements that are clear, testable and traceable.",
+    "explanation": "The best match is “Validation”: it covers checking requirements with stakeholders for feasibility and shared meaning. “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Specification” instead concerns writing requirements that are clear, testable and traceable.",
     "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-10",
+    "course": "Software Requirement Engineering",
+    "topic": "Change management",
+    "question": "A team is planning work around evaluating and tracing requirement changes over a project's lifecycle. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Stakeholders",
+      "Specification",
+      "Validation",
+      "Change management"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Change management”: it covers evaluating and tracing requirement changes over a project's lifecycle. “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Specification” instead concerns writing requirements that are clear, testable and traceable; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning.",
+    "cognitiveLevel": "Understand",
     "GA": "GA4",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-11",
+    "course": "Software Requirement Engineering",
+    "topic": "Stakeholders",
+    "question": "Which course topic gives the best starting point for reasoning about identifying people or systems affected by a proposed solution?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Specification",
+      "Change management",
+      "Stakeholders",
+      "Elicitation"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Stakeholders”: it covers identifying people or systems affected by a proposed solution. “Specification” instead concerns writing requirements that are clear, testable and traceable; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-requirement-engineering-sample-12",
+    "course": "Software Requirement Engineering",
+    "topic": "Elicitation",
+    "question": "A study group is asked to discuss collecting needs through interviews, observation and other elicitation methods. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Stakeholders",
+      "Elicitation",
+      "Specification",
+      "Validation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Elicitation”: it covers collecting needs through interviews, observation and other elicitation methods. “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Specification” instead concerns writing requirements that are clear, testable and traceable; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-requirement-engineering-sample-13",
+    "course": "Software Requirement Engineering",
+    "topic": "Specification",
+    "question": "Which lesson would best prepare someone to work with writing requirements that are clear, testable and traceable?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Specification",
+      "Validation",
+      "Change management",
+      "Elicitation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Specification”: it covers writing requirements that are clear, testable and traceable. “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-requirement-engineering-sample-14",
+    "course": "Software Requirement Engineering",
+    "topic": "Validation",
+    "question": "A technical task involves checking requirements with stakeholders for feasibility and shared meaning. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Change management",
+      "Stakeholders",
+      "Specification",
+      "Validation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Validation”: it covers checking requirements with stakeholders for feasibility and shared meaning. “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Specification” instead concerns writing requirements that are clear, testable and traceable.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-requirement-engineering-sample-15",
+    "course": "Software Requirement Engineering",
+    "topic": "Change management",
+    "question": "Which concept would you select to investigate a problem involving evaluating and tracing requirement changes over a project's lifecycle?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Elicitation",
+      "Validation",
+      "Change management",
+      "Stakeholders"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Change management”: it covers evaluating and tracing requirement changes over a project's lifecycle. “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-requirement-engineering-sample-16",
+    "course": "Software Requirement Engineering",
+    "topic": "Stakeholders",
+    "question": "A student is revising identifying people or systems affected by a proposed solution. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Validation",
+      "Stakeholders",
+      "Elicitation",
+      "Specification"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Stakeholders”: it covers identifying people or systems affected by a proposed solution. “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Specification” instead concerns writing requirements that are clear, testable and traceable.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-17",
+    "course": "Software Requirement Engineering",
+    "topic": "Elicitation",
+    "question": "Which topic is most useful when a system must support collecting needs through interviews, observation and other elicitation methods?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Elicitation",
+      "Specification",
+      "Validation",
+      "Change management"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Elicitation”: it covers collecting needs through interviews, observation and other elicitation methods. “Specification” instead concerns writing requirements that are clear, testable and traceable; “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-18",
+    "course": "Software Requirement Engineering",
+    "topic": "Specification",
+    "question": "A design review raises the need for writing requirements that are clear, testable and traceable. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Validation",
+      "Change management",
+      "Stakeholders",
+      "Specification"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Specification”: it covers writing requirements that are clear, testable and traceable. “Validation” instead concerns checking requirements with stakeholders for feasibility and shared meaning; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-19",
+    "course": "Software Requirement Engineering",
+    "topic": "Validation",
+    "question": "Which course topic should be applied to a task focused on checking requirements with stakeholders for feasibility and shared meaning?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Stakeholders",
+      "Elicitation",
+      "Validation",
+      "Change management"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Validation”: it covers checking requirements with stakeholders for feasibility and shared meaning. “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods; “Change management” instead concerns evaluating and tracing requirement changes over a project's lifecycle.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-requirement-engineering-sample-20",
+    "course": "Software Requirement Engineering",
+    "topic": "Change management",
+    "question": "A scenario asks for an approach to evaluating and tracing requirement changes over a project's lifecycle. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Specification",
+      "Change management",
+      "Stakeholders",
+      "Elicitation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Change management”: it covers evaluating and tracing requirement changes over a project's lifecycle. “Specification” instead concerns writing requirements that are clear, testable and traceable; “Stakeholders” instead concerns identifying people or systems affected by a proposed solution; “Elicitation” instead concerns collecting needs through interviews, observation and other elicitation methods.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
   }
 ]

@@ -8,14 +8,14 @@
     "language": null,
     "options": [
       "Quality attributes",
-      "Verification and validation",
       "Test design",
-      "Reliability"
+      "Reliability",
+      "Quality measurement"
     ],
     "answer": 0,
-    "explanation": "The best match is “Quality attributes”: it covers describing measurable properties such as reliability, usability and performance. “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Reliability” instead concerns estimating whether software continues to perform correctly over time.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA3",
+    "explanation": "The best match is “Quality attributes”: it covers describing measurable properties such as reliability, usability and performance. “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality measurement” instead concerns using evidence and measures to monitor product quality.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
     "competency": "software/system design",
     "difficulty": "Easy"
   },
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Test design",
       "Reliability",
       "Quality measurement",
+      "Quality attributes",
       "Verification and validation"
     ],
     "answer": 3,
-    "explanation": "The best match is “Verification and validation”: it covers checking that a product is built correctly and meets user needs. “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality measurement” instead concerns using evidence and measures to monitor product quality.",
-    "cognitiveLevel": "Apply",
+    "explanation": "The best match is “Verification and validation”: it covers checking that a product is built correctly and meets user needs. “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance.",
+    "cognitiveLevel": "Understand",
     "GA": "GA2",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "software-quality-engineering-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Quality measurement",
       "Quality attributes",
+      "Verification and validation",
       "Test design",
-      "Reliability"
+      "Quality measurement"
     ],
     "answer": 2,
-    "explanation": "The best match is “Test design”: it covers choosing test cases that reveal faults across input and behavior classes. “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Reliability” instead concerns estimating whether software continues to perform correctly over time.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA4",
+    "explanation": "The best match is “Test design”: it covers choosing test cases that reveal faults across input and behavior classes. “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Quality measurement” instead concerns using evidence and measures to monitor product quality.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
     "competency": "code reading/debugging",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "software-quality-engineering-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Verification and validation",
+      "Test design",
       "Reliability",
-      "Quality measurement",
-      "Quality attributes"
+      "Quality attributes",
+      "Verification and validation"
     ],
     "answer": 1,
-    "explanation": "The best match is “Reliability”: it covers estimating whether software continues to perform correctly over time. “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance.",
-    "cognitiveLevel": "Understand",
+    "explanation": "The best match is “Reliability”: it covers estimating whether software continues to perform correctly over time. “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "secure engineering",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "software-quality-engineering-sample-5",
@@ -88,15 +88,315 @@
     "language": null,
     "options": [
       "Quality measurement",
+      "Verification and validation",
+      "Test design",
+      "Reliability"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Quality measurement”: it covers using evidence and measures to monitor product quality. “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Reliability” instead concerns estimating whether software continues to perform correctly over time.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "software-quality-engineering-sample-6",
+    "course": "Software Quality Engineering",
+    "topic": "Quality attributes",
+    "question": "A learner needs to understand describing measurable properties such as reliability, usability and performance. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Verification and validation",
+      "Reliability",
+      "Quality measurement",
+      "Quality attributes"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Quality attributes”: it covers describing measurable properties such as reliability, usability and performance. “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality measurement” instead concerns using evidence and measures to monitor product quality.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-7",
+    "course": "Software Quality Engineering",
+    "topic": "Verification and validation",
+    "question": "Which course area would help explain checking that a product is built correctly and meets user needs to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Quality measurement",
       "Quality attributes",
       "Verification and validation",
       "Test design"
     ],
+    "answer": 2,
+    "explanation": "The best match is “Verification and validation”: it covers checking that a product is built correctly and meets user needs. “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-8",
+    "course": "Software Quality Engineering",
+    "topic": "Test design",
+    "question": "A project brief describes choosing test cases that reveal faults across input and behavior classes. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Verification and validation",
+      "Test design",
+      "Reliability",
+      "Quality attributes"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Test design”: it covers choosing test cases that reveal faults across input and behavior classes. “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-9",
+    "course": "Software Quality Engineering",
+    "topic": "Reliability",
+    "question": "Which topic should a student connect with the goal of estimating whether software continues to perform correctly over time?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Reliability",
+      "Quality measurement",
+      "Verification and validation",
+      "Test design"
+    ],
     "answer": 0,
-    "explanation": "The best match is “Quality measurement”: it covers using evidence and measures to monitor product quality. “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes.",
+    "explanation": "The best match is “Reliability”: it covers estimating whether software continues to perform correctly over time. “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-10",
+    "course": "Software Quality Engineering",
+    "topic": "Quality measurement",
+    "question": "A team is planning work around using evidence and measures to monitor product quality. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Quality attributes",
+      "Test design",
+      "Reliability",
+      "Quality measurement"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Quality measurement”: it covers using evidence and measures to monitor product quality. “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Reliability” instead concerns estimating whether software continues to perform correctly over time.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-11",
+    "course": "Software Quality Engineering",
+    "topic": "Quality attributes",
+    "question": "Which course topic gives the best starting point for reasoning about describing measurable properties such as reliability, usability and performance?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Test design",
+      "Quality measurement",
+      "Quality attributes",
+      "Verification and validation"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Quality attributes”: it covers describing measurable properties such as reliability, usability and performance. “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-quality-engineering-sample-12",
+    "course": "Software Quality Engineering",
+    "topic": "Verification and validation",
+    "question": "A study group is asked to discuss checking that a product is built correctly and meets user needs. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Quality attributes",
+      "Verification and validation",
+      "Test design",
+      "Reliability"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Verification and validation”: it covers checking that a product is built correctly and meets user needs. “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Reliability” instead concerns estimating whether software continues to perform correctly over time.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-quality-engineering-sample-13",
+    "course": "Software Quality Engineering",
+    "topic": "Test design",
+    "question": "Which lesson would best prepare someone to work with choosing test cases that reveal faults across input and behavior classes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Test design",
+      "Reliability",
+      "Quality measurement",
+      "Verification and validation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Test design”: it covers choosing test cases that reveal faults across input and behavior classes. “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-quality-engineering-sample-14",
+    "course": "Software Quality Engineering",
+    "topic": "Reliability",
+    "question": "A technical task involves estimating whether software continues to perform correctly over time. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Quality measurement",
+      "Quality attributes",
+      "Test design",
+      "Reliability"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Reliability”: it covers estimating whether software continues to perform correctly over time. “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-quality-engineering-sample-15",
+    "course": "Software Quality Engineering",
+    "topic": "Quality measurement",
+    "question": "Which concept would you select to investigate a problem involving using evidence and measures to monitor product quality?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Verification and validation",
+      "Reliability",
+      "Quality measurement",
+      "Quality attributes"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Quality measurement”: it covers using evidence and measures to monitor product quality. “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance.",
     "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-quality-engineering-sample-16",
+    "course": "Software Quality Engineering",
+    "topic": "Quality attributes",
+    "question": "A student is revising describing measurable properties such as reliability, usability and performance. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Reliability",
+      "Quality attributes",
+      "Verification and validation",
+      "Test design"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Quality attributes”: it covers describing measurable properties such as reliability, usability and performance. “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-17",
+    "course": "Software Quality Engineering",
+    "topic": "Verification and validation",
+    "question": "Which topic is most useful when a system must support checking that a product is built correctly and meets user needs?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Verification and validation",
+      "Test design",
+      "Reliability",
+      "Quality measurement"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Verification and validation”: it covers checking that a product is built correctly and meets user needs. “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality measurement” instead concerns using evidence and measures to monitor product quality.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-18",
+    "course": "Software Quality Engineering",
+    "topic": "Test design",
+    "question": "A design review raises the need for choosing test cases that reveal faults across input and behavior classes. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Reliability",
+      "Quality measurement",
+      "Quality attributes",
+      "Test design"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Test design”: it covers choosing test cases that reveal faults across input and behavior classes. “Reliability” instead concerns estimating whether software continues to perform correctly over time; “Quality measurement” instead concerns using evidence and measures to monitor product quality; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-19",
+    "course": "Software Quality Engineering",
+    "topic": "Reliability",
+    "question": "Which course topic should be applied to a task focused on estimating whether software continues to perform correctly over time?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Quality attributes",
+      "Verification and validation",
+      "Reliability",
+      "Quality measurement"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Reliability”: it covers estimating whether software continues to perform correctly over time. “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs; “Quality measurement” instead concerns using evidence and measures to monitor product quality.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-quality-engineering-sample-20",
+    "course": "Software Quality Engineering",
+    "topic": "Quality measurement",
+    "question": "A scenario asks for an approach to using evidence and measures to monitor product quality. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Test design",
+      "Quality measurement",
+      "Quality attributes",
+      "Verification and validation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Quality measurement”: it covers using evidence and measures to monitor product quality. “Test design” instead concerns choosing test cases that reveal faults across input and behavior classes; “Quality attributes” instead concerns describing measurable properties such as reliability, usability and performance; “Verification and validation” instead concerns checking that a product is built correctly and meets user needs.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
   }
 ]

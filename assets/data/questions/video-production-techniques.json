@@ -7,15 +7,15 @@
     "code": null,
     "language": null,
     "options": [
-      "Editing",
+      "Delivery formats",
       "Pre-production",
-      "Composition and capture",
-      "Audio"
+      "Audio",
+      "Editing"
     ],
     "answer": 1,
-    "explanation": "The best match is “Pre-production”: it covers planning a production through audience, script, schedule and shot preparation. “Editing” instead concerns assembling and refining footage into a coherent sequence; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear.",
-    "cognitiveLevel": "Understand",
-    "GA": "GA3",
+    "explanation": "The best match is “Pre-production”: it covers planning a production through audience, script, schedule and shot preparation. “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Editing” instead concerns assembling and refining footage into a coherent sequence.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
     "competency": "software/system design",
     "difficulty": "Easy"
   },
@@ -28,16 +28,16 @@
     "language": null,
     "options": [
       "Composition and capture",
-      "Audio",
       "Editing",
-      "Delivery formats"
+      "Delivery formats",
+      "Pre-production"
     ],
     "answer": 0,
-    "explanation": "The best match is “Composition and capture”: it covers capturing images with deliberate framing, movement and exposure. “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Editing” instead concerns assembling and refining footage into a coherent sequence; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA2",
+    "explanation": "The best match is “Composition and capture”: it covers capturing images with deliberate framing, movement and exposure. “Editing” instead concerns assembling and refining footage into a coherent sequence; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA4",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "video-production-techniques-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Editing",
       "Delivery formats",
       "Pre-production",
+      "Composition and capture",
       "Audio"
     ],
     "answer": 3,
-    "explanation": "The best match is “Audio”: it covers recording and balancing sound so dialogue and ambience remain clear. “Editing” instead concerns assembling and refining footage into a coherent sequence; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA4",
+    "explanation": "The best match is “Audio”: it covers recording and balancing sound so dialogue and ambience remain clear. “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
     "competency": "code reading/debugging",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "video-production-techniques-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Pre-production",
       "Composition and capture",
+      "Audio",
       "Editing",
-      "Delivery formats"
+      "Pre-production"
     ],
     "answer": 2,
-    "explanation": "The best match is “Editing”: it covers assembling and refining footage into a coherent sequence. “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform.",
-    "cognitiveLevel": "Apply",
+    "explanation": "The best match is “Editing”: it covers assembling and refining footage into a coherent sequence. “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "secure engineering",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "video-production-techniques-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Editing",
+      "Delivery formats",
+      "Composition and capture",
+      "Audio"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Delivery formats”: it covers exporting media with settings suited to its delivery platform. “Editing” instead concerns assembling and refining footage into a coherent sequence; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "video-production-techniques-sample-6",
+    "course": "Video Production Techniques",
+    "topic": "Pre-production",
+    "question": "A learner needs to understand planning a production through audience, script, schedule and shot preparation. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Pre-production",
+      "Composition and capture",
+      "Editing",
+      "Delivery formats"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Pre-production”: it covers planning a production through audience, script, schedule and shot preparation. “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Editing” instead concerns assembling and refining footage into a coherent sequence; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-7",
+    "course": "Video Production Techniques",
+    "topic": "Composition and capture",
+    "question": "Which course area would help explain capturing images with deliberate framing, movement and exposure to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Audio",
       "Delivery formats",
       "Pre-production",
       "Composition and capture"
     ],
+    "answer": 3,
+    "explanation": "The best match is “Composition and capture”: it covers capturing images with deliberate framing, movement and exposure. “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-8",
+    "course": "Video Production Techniques",
+    "topic": "Audio",
+    "question": "A project brief describes recording and balancing sound so dialogue and ambience remain clear. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Pre-production",
+      "Composition and capture",
+      "Audio",
+      "Editing"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Audio”: it covers recording and balancing sound so dialogue and ambience remain clear. “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Editing” instead concerns assembling and refining footage into a coherent sequence.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-9",
+    "course": "Video Production Techniques",
+    "topic": "Editing",
+    "question": "Which topic should a student connect with the goal of assembling and refining footage into a coherent sequence?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Audio",
+      "Editing",
+      "Delivery formats",
+      "Composition and capture"
+    ],
     "answer": 1,
-    "explanation": "The best match is “Delivery formats”: it covers exporting media with settings suited to its delivery platform. “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure.",
+    "explanation": "The best match is “Editing”: it covers assembling and refining footage into a coherent sequence. “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-10",
+    "course": "Video Production Techniques",
+    "topic": "Delivery formats",
+    "question": "A team is planning work around exporting media with settings suited to its delivery platform. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Delivery formats",
+      "Pre-production",
+      "Audio",
+      "Editing"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Delivery formats”: it covers exporting media with settings suited to its delivery platform. “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Editing” instead concerns assembling and refining footage into a coherent sequence.",
     "cognitiveLevel": "Understand",
     "GA": "GA5",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-11",
+    "course": "Video Production Techniques",
+    "topic": "Pre-production",
+    "question": "Which course topic gives the best starting point for reasoning about planning a production through audience, script, schedule and shot preparation?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Composition and capture",
+      "Audio",
+      "Delivery formats",
+      "Pre-production"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Pre-production”: it covers planning a production through audience, script, schedule and shot preparation. “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "video-production-techniques-sample-12",
+    "course": "Video Production Techniques",
+    "topic": "Composition and capture",
+    "question": "A study group is asked to discuss capturing images with deliberate framing, movement and exposure. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Editing",
+      "Pre-production",
+      "Composition and capture",
+      "Audio"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Composition and capture”: it covers capturing images with deliberate framing, movement and exposure. “Editing” instead concerns assembling and refining footage into a coherent sequence; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "video-production-techniques-sample-13",
+    "course": "Video Production Techniques",
+    "topic": "Audio",
+    "question": "Which lesson would best prepare someone to work with recording and balancing sound so dialogue and ambience remain clear?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Composition and capture",
+      "Audio",
+      "Editing",
+      "Delivery formats"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Audio”: it covers recording and balancing sound so dialogue and ambience remain clear. “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Editing” instead concerns assembling and refining footage into a coherent sequence; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "video-production-techniques-sample-14",
+    "course": "Video Production Techniques",
+    "topic": "Editing",
+    "question": "A technical task involves assembling and refining footage into a coherent sequence. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Editing",
+      "Delivery formats",
+      "Pre-production",
+      "Audio"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Editing”: it covers assembling and refining footage into a coherent sequence. “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "video-production-techniques-sample-15",
+    "course": "Video Production Techniques",
+    "topic": "Delivery formats",
+    "question": "Which concept would you select to investigate a problem involving exporting media with settings suited to its delivery platform?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Pre-production",
+      "Composition and capture",
+      "Editing",
+      "Delivery formats"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Delivery formats”: it covers exporting media with settings suited to its delivery platform. “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Editing” instead concerns assembling and refining footage into a coherent sequence.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "video-production-techniques-sample-16",
+    "course": "Video Production Techniques",
+    "topic": "Pre-production",
+    "question": "A student is revising planning a production through audience, script, schedule and shot preparation. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Audio",
+      "Editing",
+      "Pre-production",
+      "Composition and capture"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Pre-production”: it covers planning a production through audience, script, schedule and shot preparation. “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Editing” instead concerns assembling and refining footage into a coherent sequence; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-17",
+    "course": "Video Production Techniques",
+    "topic": "Composition and capture",
+    "question": "Which topic is most useful when a system must support capturing images with deliberate framing, movement and exposure?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Delivery formats",
+      "Composition and capture",
+      "Audio",
+      "Editing"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Composition and capture”: it covers capturing images with deliberate framing, movement and exposure. “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Editing” instead concerns assembling and refining footage into a coherent sequence.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-18",
+    "course": "Video Production Techniques",
+    "topic": "Audio",
+    "question": "A design review raises the need for recording and balancing sound so dialogue and ambience remain clear. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Audio",
+      "Editing",
+      "Delivery formats",
+      "Pre-production"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Audio”: it covers recording and balancing sound so dialogue and ambience remain clear. “Editing” instead concerns assembling and refining footage into a coherent sequence; “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-19",
+    "course": "Video Production Techniques",
+    "topic": "Editing",
+    "question": "Which course topic should be applied to a task focused on assembling and refining footage into a coherent sequence?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Delivery formats",
+      "Pre-production",
+      "Composition and capture",
+      "Editing"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Editing”: it covers assembling and refining footage into a coherent sequence. “Delivery formats” instead concerns exporting media with settings suited to its delivery platform; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation; “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "video-production-techniques-sample-20",
+    "course": "Video Production Techniques",
+    "topic": "Delivery formats",
+    "question": "A scenario asks for an approach to exporting media with settings suited to its delivery platform. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Composition and capture",
+      "Audio",
+      "Delivery formats",
+      "Pre-production"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Delivery formats”: it covers exporting media with settings suited to its delivery platform. “Composition and capture” instead concerns capturing images with deliberate framing, movement and exposure; “Audio” instead concerns recording and balancing sound so dialogue and ambience remain clear; “Pre-production” instead concerns planning a production through audience, script, schedule and shot preparation.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
   }
 ]

@@ -7,13 +7,13 @@
     "code": null,
     "language": null,
     "options": [
-      "Data modeling",
+      "Feasibility and validation",
       "Problem definition",
-      "Stakeholder needs",
-      "Process modeling"
+      "Process modeling",
+      "Data modeling"
     ],
     "answer": 1,
-    "explanation": "The best match is “Problem definition”: it covers framing a business or organizational problem before selecting a solution. “Data modeling” instead concerns describing entities and relationships that a system must manage; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Process modeling” instead concerns representing activities, decisions and flows in a process model.",
+    "explanation": "The best match is “Problem definition”: it covers framing a business or organizational problem before selecting a solution. “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Data modeling” instead concerns describing entities and relationships that a system must manage.",
     "cognitiveLevel": "Apply",
     "GA": "GA2",
     "competency": "code reading/debugging",
@@ -28,16 +28,16 @@
     "language": null,
     "options": [
       "Stakeholder needs",
-      "Process modeling",
       "Data modeling",
-      "Feasibility and validation"
+      "Feasibility and validation",
+      "Problem definition"
     ],
     "answer": 0,
-    "explanation": "The best match is “Stakeholder needs”: it covers eliciting needs from people who use, operate or govern a system. “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Data modeling” instead concerns describing entities and relationships that a system must manage; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence.",
+    "explanation": "The best match is “Stakeholder needs”: it covers eliciting needs from people who use, operate or govern a system. “Data modeling” instead concerns describing entities and relationships that a system must manage; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution.",
     "cognitiveLevel": "Understand",
-    "GA": "GA5",
+    "GA": "GA4",
     "competency": "software/system design",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "system-analysis-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Data modeling",
       "Feasibility and validation",
       "Problem definition",
+      "Stakeholder needs",
       "Process modeling"
     ],
     "answer": 3,
-    "explanation": "The best match is “Process modeling”: it covers representing activities, decisions and flows in a process model. “Data modeling” instead concerns describing entities and relationships that a system must manage; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution.",
+    "explanation": "The best match is “Process modeling”: it covers representing activities, decisions and flows in a process model. “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system.",
     "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "system-analysis-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Problem definition",
       "Stakeholder needs",
+      "Process modeling",
       "Data modeling",
-      "Feasibility and validation"
+      "Problem definition"
     ],
     "answer": 2,
-    "explanation": "The best match is “Data modeling”: it covers describing entities and relationships that a system must manage. “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence.",
+    "explanation": "The best match is “Data modeling”: it covers describing entities and relationships that a system must manage. “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution.",
     "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "algorithms",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "system-analysis-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Data modeling",
+      "Feasibility and validation",
+      "Stakeholder needs",
+      "Process modeling"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Feasibility and validation”: it covers comparing solution options against practical constraints and evidence. “Data modeling” instead concerns describing entities and relationships that a system must manage; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Process modeling” instead concerns representing activities, decisions and flows in a process model.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "system-analysis-sample-6",
+    "course": "System Analysis",
+    "topic": "Problem definition",
+    "question": "A learner needs to understand framing a business or organizational problem before selecting a solution. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Problem definition",
+      "Stakeholder needs",
+      "Data modeling",
+      "Feasibility and validation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Problem definition”: it covers framing a business or organizational problem before selecting a solution. “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Data modeling” instead concerns describing entities and relationships that a system must manage; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-7",
+    "course": "System Analysis",
+    "topic": "Stakeholder needs",
+    "question": "Which course area would help explain eliciting needs from people who use, operate or govern a system to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Process modeling",
       "Feasibility and validation",
       "Problem definition",
       "Stakeholder needs"
     ],
+    "answer": 3,
+    "explanation": "The best match is “Stakeholder needs”: it covers eliciting needs from people who use, operate or govern a system. “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-8",
+    "course": "System Analysis",
+    "topic": "Process modeling",
+    "question": "A project brief describes representing activities, decisions and flows in a process model. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Problem definition",
+      "Stakeholder needs",
+      "Process modeling",
+      "Data modeling"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Process modeling”: it covers representing activities, decisions and flows in a process model. “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Data modeling” instead concerns describing entities and relationships that a system must manage.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-9",
+    "course": "System Analysis",
+    "topic": "Data modeling",
+    "question": "Which topic should a student connect with the goal of describing entities and relationships that a system must manage?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Process modeling",
+      "Data modeling",
+      "Feasibility and validation",
+      "Stakeholder needs"
+    ],
     "answer": 1,
-    "explanation": "The best match is “Feasibility and validation”: it covers comparing solution options against practical constraints and evidence. “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system.",
+    "explanation": "The best match is “Data modeling”: it covers describing entities and relationships that a system must manage. “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-10",
+    "course": "System Analysis",
+    "topic": "Feasibility and validation",
+    "question": "A team is planning work around comparing solution options against practical constraints and evidence. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Feasibility and validation",
+      "Problem definition",
+      "Process modeling",
+      "Data modeling"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Feasibility and validation”: it covers comparing solution options against practical constraints and evidence. “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Data modeling” instead concerns describing entities and relationships that a system must manage.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-11",
+    "course": "System Analysis",
+    "topic": "Problem definition",
+    "question": "Which course topic gives the best starting point for reasoning about framing a business or organizational problem before selecting a solution?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Stakeholder needs",
+      "Process modeling",
+      "Feasibility and validation",
+      "Problem definition"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Problem definition”: it covers framing a business or organizational problem before selecting a solution. “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-analysis-sample-12",
+    "course": "System Analysis",
+    "topic": "Stakeholder needs",
+    "question": "A study group is asked to discuss eliciting needs from people who use, operate or govern a system. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Data modeling",
+      "Problem definition",
+      "Stakeholder needs",
+      "Process modeling"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Stakeholder needs”: it covers eliciting needs from people who use, operate or govern a system. “Data modeling” instead concerns describing entities and relationships that a system must manage; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Process modeling” instead concerns representing activities, decisions and flows in a process model.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-analysis-sample-13",
+    "course": "System Analysis",
+    "topic": "Process modeling",
+    "question": "Which lesson would best prepare someone to work with representing activities, decisions and flows in a process model?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Stakeholder needs",
+      "Process modeling",
+      "Data modeling",
+      "Feasibility and validation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Process modeling”: it covers representing activities, decisions and flows in a process model. “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Data modeling” instead concerns describing entities and relationships that a system must manage; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-analysis-sample-14",
+    "course": "System Analysis",
+    "topic": "Data modeling",
+    "question": "A technical task involves describing entities and relationships that a system must manage. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Data modeling",
+      "Feasibility and validation",
+      "Problem definition",
+      "Process modeling"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Data modeling”: it covers describing entities and relationships that a system must manage. “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Process modeling” instead concerns representing activities, decisions and flows in a process model.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-analysis-sample-15",
+    "course": "System Analysis",
+    "topic": "Feasibility and validation",
+    "question": "Which concept would you select to investigate a problem involving comparing solution options against practical constraints and evidence?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Problem definition",
+      "Stakeholder needs",
+      "Data modeling",
+      "Feasibility and validation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Feasibility and validation”: it covers comparing solution options against practical constraints and evidence. “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Data modeling” instead concerns describing entities and relationships that a system must manage.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "system-analysis-sample-16",
+    "course": "System Analysis",
+    "topic": "Problem definition",
+    "question": "A student is revising framing a business or organizational problem before selecting a solution. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Process modeling",
+      "Data modeling",
+      "Problem definition",
+      "Stakeholder needs"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Problem definition”: it covers framing a business or organizational problem before selecting a solution. “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Data modeling” instead concerns describing entities and relationships that a system must manage; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-17",
+    "course": "System Analysis",
+    "topic": "Stakeholder needs",
+    "question": "Which topic is most useful when a system must support eliciting needs from people who use, operate or govern a system?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Feasibility and validation",
+      "Stakeholder needs",
+      "Process modeling",
+      "Data modeling"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Stakeholder needs”: it covers eliciting needs from people who use, operate or govern a system. “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Data modeling” instead concerns describing entities and relationships that a system must manage.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-18",
+    "course": "System Analysis",
+    "topic": "Process modeling",
+    "question": "A design review raises the need for representing activities, decisions and flows in a process model. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Process modeling",
+      "Data modeling",
+      "Feasibility and validation",
+      "Problem definition"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Process modeling”: it covers representing activities, decisions and flows in a process model. “Data modeling” instead concerns describing entities and relationships that a system must manage; “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-19",
+    "course": "System Analysis",
+    "topic": "Data modeling",
+    "question": "Which course topic should be applied to a task focused on describing entities and relationships that a system must manage?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Feasibility and validation",
+      "Problem definition",
+      "Stakeholder needs",
+      "Data modeling"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Data modeling”: it covers describing entities and relationships that a system must manage. “Feasibility and validation” instead concerns comparing solution options against practical constraints and evidence; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution; “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "system-analysis-sample-20",
+    "course": "System Analysis",
+    "topic": "Feasibility and validation",
+    "question": "A scenario asks for an approach to comparing solution options against practical constraints and evidence. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Stakeholder needs",
+      "Process modeling",
+      "Feasibility and validation",
+      "Problem definition"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Feasibility and validation”: it covers comparing solution options against practical constraints and evidence. “Stakeholder needs” instead concerns eliciting needs from people who use, operate or govern a system; “Process modeling” instead concerns representing activities, decisions and flows in a process model; “Problem definition” instead concerns framing a business or organizational problem before selecting a solution.",
     "cognitiveLevel": "Apply",
     "GA": "GA4",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   }
 ]

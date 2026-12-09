@@ -7,15 +7,15 @@
     "code": null,
     "language": null,
     "options": [
-      "Association rules",
+      "Evaluation",
       "Data preparation",
-      "Classification",
-      "Clustering"
+      "Clustering",
+      "Association rules"
     ],
     "answer": 1,
-    "explanation": "The best match is “Data preparation”: it covers cleaning and transforming records before extracting patterns. “Association rules” instead concerns finding items that frequently occur together in transactions; “Classification” instead concerns assigning examples to known categories from labeled data; “Clustering” instead concerns grouping examples by similarity without supplied category labels.",
+    "explanation": "The best match is “Data preparation”: it covers cleaning and transforming records before extracting patterns. “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Association rules” instead concerns finding items that frequently occur together in transactions.",
     "cognitiveLevel": "Apply",
-    "GA": "GA2",
+    "GA": "GA5",
     "competency": "data management/SQL",
     "difficulty": "Easy"
   },
@@ -28,16 +28,16 @@
     "language": null,
     "options": [
       "Classification",
-      "Clustering",
       "Association rules",
-      "Evaluation"
+      "Evaluation",
+      "Data preparation"
     ],
     "answer": 0,
-    "explanation": "The best match is “Classification”: it covers assigning examples to known categories from labeled data. “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Association rules” instead concerns finding items that frequently occur together in transactions; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA4",
+    "explanation": "The best match is “Classification”: it covers assigning examples to known categories from labeled data. “Association rules” instead concerns finding items that frequently occur together in transactions; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Data preparation” instead concerns cleaning and transforming records before extracting patterns.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
     "competency": "performance/capacity estimation",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "data-mining-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Association rules",
       "Evaluation",
       "Data preparation",
+      "Classification",
       "Clustering"
     ],
     "answer": 3,
-    "explanation": "The best match is “Clustering”: it covers grouping examples by similarity without supplied category labels. “Association rules” instead concerns finding items that frequently occur together in transactions; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Data preparation” instead concerns cleaning and transforming records before extracting patterns.",
-    "cognitiveLevel": "Understand",
-    "GA": "GA5",
+    "explanation": "The best match is “Clustering”: it covers grouping examples by similarity without supplied category labels. “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Classification” instead concerns assigning examples to known categories from labeled data.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
     "competency": "software/system design",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "data-mining-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Data preparation",
       "Classification",
+      "Clustering",
       "Association rules",
-      "Evaluation"
+      "Data preparation"
     ],
     "answer": 2,
-    "explanation": "The best match is “Association rules”: it covers finding items that frequently occur together in transactions. “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Classification” instead concerns assigning examples to known categories from labeled data; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA3",
+    "explanation": "The best match is “Association rules”: it covers finding items that frequently occur together in transactions. “Classification” instead concerns assigning examples to known categories from labeled data; “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Data preparation” instead concerns cleaning and transforming records before extracting patterns.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
     "competency": "algorithms",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "data-mining-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Association rules",
+      "Evaluation",
+      "Classification",
+      "Clustering"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Evaluation”: it covers checking whether discovered patterns are useful and reliable. “Association rules” instead concerns finding items that frequently occur together in transactions; “Classification” instead concerns assigning examples to known categories from labeled data; “Clustering” instead concerns grouping examples by similarity without supplied category labels.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "data-mining-sample-6",
+    "course": "Data Mining",
+    "topic": "Data preparation",
+    "question": "A learner needs to understand cleaning and transforming records before extracting patterns. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Data preparation",
+      "Classification",
+      "Association rules",
+      "Evaluation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Data preparation”: it covers cleaning and transforming records before extracting patterns. “Classification” instead concerns assigning examples to known categories from labeled data; “Association rules” instead concerns finding items that frequently occur together in transactions; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "data management/SQL",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-7",
+    "course": "Data Mining",
+    "topic": "Classification",
+    "question": "Which course area would help explain assigning examples to known categories from labeled data to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Clustering",
       "Evaluation",
       "Data preparation",
       "Classification"
     ],
+    "answer": 3,
+    "explanation": "The best match is “Classification”: it covers assigning examples to known categories from labeled data. “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Data preparation” instead concerns cleaning and transforming records before extracting patterns.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-8",
+    "course": "Data Mining",
+    "topic": "Clustering",
+    "question": "A project brief describes grouping examples by similarity without supplied category labels. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Data preparation",
+      "Classification",
+      "Clustering",
+      "Association rules"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Clustering”: it covers grouping examples by similarity without supplied category labels. “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Classification” instead concerns assigning examples to known categories from labeled data; “Association rules” instead concerns finding items that frequently occur together in transactions.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-9",
+    "course": "Data Mining",
+    "topic": "Association rules",
+    "question": "Which topic should a student connect with the goal of finding items that frequently occur together in transactions?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Clustering",
+      "Association rules",
+      "Evaluation",
+      "Classification"
+    ],
     "answer": 1,
-    "explanation": "The best match is “Evaluation”: it covers checking whether discovered patterns are useful and reliable. “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Classification” instead concerns assigning examples to known categories from labeled data.",
+    "explanation": "The best match is “Association rules”: it covers finding items that frequently occur together in transactions. “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Classification” instead concerns assigning examples to known categories from labeled data.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-10",
+    "course": "Data Mining",
+    "topic": "Evaluation",
+    "question": "A team is planning work around checking whether discovered patterns are useful and reliable. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Evaluation",
+      "Data preparation",
+      "Clustering",
+      "Association rules"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Evaluation”: it covers checking whether discovered patterns are useful and reliable. “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Association rules” instead concerns finding items that frequently occur together in transactions.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-11",
+    "course": "Data Mining",
+    "topic": "Data preparation",
+    "question": "Which course topic gives the best starting point for reasoning about cleaning and transforming records before extracting patterns?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Classification",
+      "Clustering",
+      "Evaluation",
+      "Data preparation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Data preparation”: it covers cleaning and transforming records before extracting patterns. “Classification” instead concerns assigning examples to known categories from labeled data; “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "data management/SQL",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "data-mining-sample-12",
+    "course": "Data Mining",
+    "topic": "Classification",
+    "question": "A study group is asked to discuss assigning examples to known categories from labeled data. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Association rules",
+      "Data preparation",
+      "Classification",
+      "Clustering"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Classification”: it covers assigning examples to known categories from labeled data. “Association rules” instead concerns finding items that frequently occur together in transactions; “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Clustering” instead concerns grouping examples by similarity without supplied category labels.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "data-mining-sample-13",
+    "course": "Data Mining",
+    "topic": "Clustering",
+    "question": "Which lesson would best prepare someone to work with grouping examples by similarity without supplied category labels?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Classification",
+      "Clustering",
+      "Association rules",
+      "Evaluation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Clustering”: it covers grouping examples by similarity without supplied category labels. “Classification” instead concerns assigning examples to known categories from labeled data; “Association rules” instead concerns finding items that frequently occur together in transactions; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "data-mining-sample-14",
+    "course": "Data Mining",
+    "topic": "Association rules",
+    "question": "A technical task involves finding items that frequently occur together in transactions. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Association rules",
+      "Evaluation",
+      "Data preparation",
+      "Clustering"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Association rules”: it covers finding items that frequently occur together in transactions. “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Clustering” instead concerns grouping examples by similarity without supplied category labels.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "data-mining-sample-15",
+    "course": "Data Mining",
+    "topic": "Evaluation",
+    "question": "Which concept would you select to investigate a problem involving checking whether discovered patterns are useful and reliable?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Data preparation",
+      "Classification",
+      "Association rules",
+      "Evaluation"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Evaluation”: it covers checking whether discovered patterns are useful and reliable. “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Classification” instead concerns assigning examples to known categories from labeled data; “Association rules” instead concerns finding items that frequently occur together in transactions.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "data-mining-sample-16",
+    "course": "Data Mining",
+    "topic": "Data preparation",
+    "question": "A student is revising cleaning and transforming records before extracting patterns. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Clustering",
+      "Association rules",
+      "Data preparation",
+      "Classification"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Data preparation”: it covers cleaning and transforming records before extracting patterns. “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Association rules” instead concerns finding items that frequently occur together in transactions; “Classification” instead concerns assigning examples to known categories from labeled data.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "data management/SQL",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-17",
+    "course": "Data Mining",
+    "topic": "Classification",
+    "question": "Which topic is most useful when a system must support assigning examples to known categories from labeled data?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Evaluation",
+      "Classification",
+      "Clustering",
+      "Association rules"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Classification”: it covers assigning examples to known categories from labeled data. “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Association rules” instead concerns finding items that frequently occur together in transactions.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-18",
+    "course": "Data Mining",
+    "topic": "Clustering",
+    "question": "A design review raises the need for grouping examples by similarity without supplied category labels. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Clustering",
+      "Association rules",
+      "Evaluation",
+      "Data preparation"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Clustering”: it covers grouping examples by similarity without supplied category labels. “Association rules” instead concerns finding items that frequently occur together in transactions; “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Data preparation” instead concerns cleaning and transforming records before extracting patterns.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-19",
+    "course": "Data Mining",
+    "topic": "Association rules",
+    "question": "Which course topic should be applied to a task focused on finding items that frequently occur together in transactions?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Evaluation",
+      "Data preparation",
+      "Classification",
+      "Association rules"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Association rules”: it covers finding items that frequently occur together in transactions. “Evaluation” instead concerns checking whether discovered patterns are useful and reliable; “Data preparation” instead concerns cleaning and transforming records before extracting patterns; “Classification” instead concerns assigning examples to known categories from labeled data.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "data-mining-sample-20",
+    "course": "Data Mining",
+    "topic": "Evaluation",
+    "question": "A scenario asks for an approach to checking whether discovered patterns are useful and reliable. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Classification",
+      "Clustering",
+      "Evaluation",
+      "Data preparation"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Evaluation”: it covers checking whether discovered patterns are useful and reliable. “Classification” instead concerns assigning examples to known categories from labeled data; “Clustering” instead concerns grouping examples by similarity without supplied category labels; “Data preparation” instead concerns cleaning and transforming records before extracting patterns.",
     "cognitiveLevel": "Apply",
     "GA": "GA2",
     "competency": "process/testing/tooling",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   }
 ]

@@ -44,8 +44,8 @@
     const response = await fetch(`./assets/data/questions/${encodeURIComponent(slug)}.json`);
     if (!response.ok) throw new Error(`Could not load question set: ${slug}`);
     const data = await response.json();
-    if (!Array.isArray(data) || data.some(item => !item.id || !Array.isArray(item.options) || item.options.length !== 4 || item.answer < 0 || item.answer > 3)) {
-      throw new Error(`Question set is invalid: ${slug}`);
+    if (!Array.isArray(data) || data.length < 15 || data.some(item => !item.id || !Array.isArray(item.options) || item.options.length !== 4 || item.answer < 0 || item.answer > 3)) {
+      throw new Error(`Question set is invalid or has fewer than 15 samples: ${slug}`);
     }
     return data;
   }
@@ -75,7 +75,6 @@
     initMock();
     initPartB();
     initProgress();
-    initContact();
     initShare();
     if ("serviceWorker" in navigator && location.protocol !== "file:") {
       navigator.serviceWorker.register("./service-worker.js").catch(error => console.warn("Offline caching is unavailable.", error));
@@ -101,15 +100,18 @@
     });
   }
   function initConsent() {
+    const preferences = $(".ad-preferences");
     const banner = $("#consent-banner");
     const essential = $("#consent-essential");
     const allow = $("#consent-ads");
     const open = $("#open-ad-choices");
-    if (!banner || !essential || !allow) return;
+    const status = $("#ad-choice-status");
+    if ((!preferences && !banner) || !essential || !allow) return;
     try { adsChoice = localStorage.getItem("skillsprint-ads-consent") || "unknown"; } catch (error) {
       console.warn("Ad preference could not be read; optional ads stay disabled.", error);
     }
-    if (!["allow", "essential"].includes(adsChoice)) banner.hidden = false;
+    if (!["allow", "essential"].includes(adsChoice)) adsChoice = "essential";
+    if (status) status.textContent = adsChoice === "allow" ? "Current setting: ads allowed on this device." : "Current setting: essential only; ads are off.";
     const setChoice = choice => {
       adsChoice = choice;
       try {
@@ -117,15 +119,17 @@
       } catch (error) {
         console.warn("Ad preference could not be saved in this browser.", error);
       }
-      banner.hidden = true;
+      if (banner) banner.hidden = true;
+      if (status) status.textContent = choice === "allow" ? "Current setting: ads allowed on this device." : "Current setting: essential only; ads are off.";
       if (choice === "allow") loadConfiguredAds();
       else if (window.__skillsprintAdsLoaded) location.reload();
     };
     essential.addEventListener("click", () => setChoice("essential"));
     allow.addEventListener("click", () => setChoice("allow"));
     open?.addEventListener("click", () => {
-      banner.hidden = false;
-      allow.focus();
+      if (!banner || preferences) return;
+      banner.hidden = !banner.hidden;
+      if (!banner.hidden) essential.focus();
     });
   }
   function initAds() {
@@ -188,23 +192,47 @@
   }
   function initHome() {
     const grid = $("#home-course-grid");
-    if (!grid) return;
     const program = $("#home-program");
     const search = $("#home-search");
-    const render = () => {
-      const chosen = program.value;
-      const term = search.value.trim().toLowerCase();
-      const courses = catalog.courses.filter(course =>
-        (!chosen || course.group === "Core" || course.programs.includes(chosen)) &&
-        (!term || `${course.title} ${course.programs.join(" ")} ${course.topics.join(" ")}`.toLowerCase().includes(term))
-      );
-      grid.innerHTML = courses.length ? courses.map(courseCard).join("") : '<p class="empty-state">No matching courses.</p>';
-    };
-    program.addEventListener("change", render);
-    search.addEventListener("input", render);
-    const dateEl = $("#days-left");
-    if (dateEl) dateEl.textContent = Math.max(0, Math.ceil((new Date("2027-01-23T00:00:00") - new Date()) / 86400000));
-    render();
+    if (grid && program && search) {
+      const render = () => {
+        const chosen = program.value;
+        const term = search.value.trim().toLowerCase();
+        const courses = catalog.courses.filter(course =>
+          (!chosen || course.group === "Core" || course.programs.includes(chosen)) &&
+          (!term || `${course.title} ${course.programs.join(" ")} ${course.topics.join(" ")}`.toLowerCase().includes(term))
+        );
+        grid.innerHTML = courses.length ? courses.map(courseCard).join("") : '<p class="empty-state">No matching courses.</p>';
+      };
+      program.addEventListener("change", render);
+      search.addEventListener("input", render);
+      render();
+    }
+    const questionCard = $("#home-question");
+    if (questionCard) {
+      const coreCourses = catalog.courses.filter(course => course.group === "Core");
+      const chosenCourse = coreCourses[Math.floor(Math.random() * coreCourses.length)];
+      getCourseQuestions(chosenCourse.slug).then(bank => {
+        const question = bank[Math.floor(Math.random() * bank.length)];
+        if (!question) throw new Error("The quick practice set is empty.");
+        questionCard.innerHTML = `<span class="eyebrow">Quick practice · ${escapeHtml(question.course)}</span><h2>${escapeHtml(question.question)}</h2>${question.code ? `<pre><code>${escapeHtml(question.code)}</code></pre>` : ""}<ol class="option-list">${question.options.map((option, index) => `<li><button class="option-button" data-home-answer="${index}">${String.fromCharCode(65 + index)}. ${escapeHtml(option)}</button></li>`).join("")}</ol><p id="home-answer-feedback" class="answer-explanation" hidden></p><a class="text-link" href="./practice.html?course=${encodeURIComponent(chosenCourse.slug)}">More practice questions →</a>`;
+        $$("[data-home-answer]", questionCard).forEach(button => button.addEventListener("click", () => {
+          const selected = Number(button.dataset.homeAnswer);
+          $$("[data-home-answer]", questionCard).forEach(option => {
+            const index = Number(option.dataset.homeAnswer);
+            option.disabled = true;
+            if (index === question.answer) option.classList.add("correct");
+            else if (index === selected) option.classList.add("incorrect");
+          });
+          const feedback = $("#home-answer-feedback", questionCard);
+          feedback.textContent = `${selected === question.answer ? "Correct. " : `Not quite. The best answer is ${question.options[question.answer]}. `}${question.explanation}`;
+          feedback.hidden = false;
+        }));
+      }).catch(error => {
+        console.error(error);
+        questionCard.innerHTML = '<p class="notice warning" role="alert">Sample question could not be loaded. <a href="./practice.html">Open practice questions</a>.</p>';
+      });
+    }
   }
   function courseCard(course) {
     return `<a class="course-card" href="./course-${encodeURIComponent(course.slug)}.html"><span class="eyebrow">${escapeHtml(course.group)}${course.programs.length ? ` · ${escapeHtml(course.programs.join(", "))}` : ""}</span><strong>${escapeHtml(course.title)}</strong><span>View topics and practice →</span></a>`;
@@ -306,7 +334,7 @@
       const prior = sessionAnswers[q.id];
       const answered = Boolean(prior);
       const bookmark = state.bookmarks.includes(q.id);
-      area.innerHTML = `<article class="question-card"><div class="question-meta"><span class="pill">${escapeHtml(q.course)}</span><span class="pill">${escapeHtml(q.topic)}</span><span class="pill">${escapeHtml(q.cognitiveLevel)} · ${escapeHtml(q.GA)} · ${escapeHtml(q.difficulty)}</span></div><h2>Question ${index + 1} of ${questions.length}</h2><p>${escapeHtml(q.question)}</p>${q.code ? `<pre><code>${escapeHtml(q.code)}</code></pre>` : ""}<ol class="option-list">${q.options.map((option, i) => `<li><button class="option-button${answered && i === q.answer ? " correct" : ""}${answered && prior.selected === i && i !== q.answer ? " incorrect" : ""}" data-option="${i}" ${answered ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${escapeHtml(option)}</button></li>`).join("")}</ol><div class="question-actions"><button class="text-button" id="bookmark-question">${bookmark ? "★ Bookmarked" : "☆ Bookmark"}</button><a class="text-button" href="./contact.html?topic=${encodeURIComponent(q.id)}">Report an issue</a></div>${answered ? `<div class="answer-explanation"><strong>${prior.correct ? "Correct." : "Review this one."}</strong> ${escapeHtml(q.explanation)}</div>` : ""}<div class="question-actions">${answered ? '<button class="button" id="next-question">Next</button>' : mode === "timed" ? '<button class="button secondary" id="skip-question">Skip question</button>' : '<button class="text-button" id="show-hint">Show hint</button>'}</div><div id="hint" hidden class="answer-explanation">Focus on the course concept that most directly matches the task described.</div></article><div class="ad-slot between-questions" data-ad-position="content" aria-label="Optional advertisement"><span>Optional ad placement · disabled until configured and allowed</span></div>`;
+      area.innerHTML = `<article class="question-card"><div class="question-meta"><span class="pill">${escapeHtml(q.course)}</span><span class="pill">${escapeHtml(q.topic)}</span><span class="pill">${escapeHtml(q.cognitiveLevel)} · ${escapeHtml(q.GA)} · ${escapeHtml(q.difficulty)}</span></div><h2>Question ${index + 1} of ${questions.length}</h2><p>${escapeHtml(q.question)}</p>${q.code ? `<pre><code>${escapeHtml(q.code)}</code></pre>` : ""}<ol class="option-list">${q.options.map((option, i) => `<li><button class="option-button${answered && i === q.answer ? " correct" : ""}${answered && prior.selected === i && i !== q.answer ? " incorrect" : ""}" data-option="${i}" ${answered ? "disabled" : ""}>${String.fromCharCode(65 + i)}. ${escapeHtml(option)}</button></li>`).join("")}</ol><div class="question-actions"><button class="text-button" id="bookmark-question">${bookmark ? "★ Bookmarked" : "☆ Bookmark"}</button></div>${answered ? `<div class="answer-explanation"><strong>${prior.correct ? "Correct." : "Review this one."}</strong> ${escapeHtml(q.explanation)}</div>` : ""}<div class="question-actions">${answered ? '<button class="button" id="next-question">Next</button>' : mode === "timed" ? '<button class="button secondary" id="skip-question">Skip question</button>' : '<button class="text-button" id="show-hint">Show hint</button>'}</div><div id="hint" hidden class="answer-explanation">Focus on the course concept that most directly matches the task described.</div></article><div class="ad-slot between-questions" data-ad-position="content" aria-label="Optional advertisement"><span>Optional ad placement · disabled until configured and allowed</span></div>`;
       loadConfiguredAds();
       $$(".option-button", area).forEach(button => button.addEventListener("click", () => {
         const selected = Number(button.dataset.option);
@@ -336,8 +364,10 @@
         mode = $("#practice-mode").value;
         sessionAnswers = {};
         if (mode === "review") pool = pool.filter(q => state.bookmarks.includes(q.id) || state.answers[q.id]?.correct === false);
+        const availableCount = pool.length;
         if (mode === "timed") pool = shuffle(pool).slice(0, 20);
-        else pool.sort((a, b) => a.course.localeCompare(b.course) || a.id.localeCompare(b.id));
+        else if (mode === "instant") pool = shuffle(pool).slice(0, 15);
+        else pool = shuffle(pool);
         questions = pool;
         index = 0;
         if (!questions.length) {
@@ -345,7 +375,7 @@
           return;
         }
         const poolNote = $("#practice-pool-note");
-        if (poolNote) poolNote.textContent = `Loaded ${questions.length} unique sample question${questions.length === 1 ? "" : "s"}; timed mode uses up to 20 without repeats.`;
+        if (poolNote) poolNote.textContent = `Showing ${questions.length} random question${questions.length === 1 ? "" : "s"} from ${availableCount} available; a different mix may appear next time.`;
         if (mode === "timed") {
           remaining = 40 * 60;
           const clock = $("#practice-clock");
@@ -362,6 +392,8 @@
         area.innerHTML = '<div class="notice warning" role="alert">Questions could not be loaded. Check your connection or reload the page.</div>';
       }
     });
+    if (!requested) courseSelect.value = catalog.courses[0]?.slug || "";
+    start.click();
   }
   function initMock() {
     const start = $("#start-mock");
@@ -599,30 +631,6 @@
       state = emptyState();
       saveState();
       location.reload();
-    });
-  }
-  function initContact() {
-    const form = $("#feedback-form");
-    if (!form) return;
-    const topic = $("#feedback-topic");
-    const message = $("#feedback-message");
-    const requested = new URLSearchParams(location.search).get("topic");
-    if (requested) {
-      topic.value = "Practice question issue";
-      message.value = `Question reference: ${requested}\n\n`;
-    }
-    form.addEventListener("submit", event => {
-      event.preventDefault();
-      const body = `SkillSprint NSCT feedback\nTopic: ${topic.value}\nDate: ${new Date().toISOString()}\n\n${message.value.trim()}\n`;
-      const blob = new Blob([body], { type: "text/plain;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url;
-      link.download = "skillsprint-feedback.txt";
-      link.click();
-      URL.revokeObjectURL(url);
-      $("#feedback-status").textContent = "Feedback note downloaded. This site did not send or store your message.";
-      form.reset();
     });
   }
   function initShare() {

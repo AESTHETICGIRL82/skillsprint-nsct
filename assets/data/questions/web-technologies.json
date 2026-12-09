@@ -8,14 +8,14 @@
     "language": null,
     "options": [
       "HTTP and URLs",
-      "HTML semantics",
       "CSS layout",
-      "JavaScript and the DOM"
+      "JavaScript and the DOM",
+      "Accessibility and security"
     ],
     "answer": 0,
-    "explanation": "The best match is “HTTP and URLs”: it covers understanding how browsers and servers exchange requests and responses. “HTML semantics” instead concerns structuring page content with meaningful elements; “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA3",
+    "explanation": "The best match is “HTTP and URLs”: it covers understanding how browsers and servers exchange requests and responses. “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
     "competency": "software/system design",
     "difficulty": "Easy"
   },
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "CSS layout",
       "JavaScript and the DOM",
       "Accessibility and security",
+      "HTTP and URLs",
       "HTML semantics"
     ],
     "answer": 3,
-    "explanation": "The best match is “HTML semantics”: it covers structuring page content with meaningful elements. “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks.",
-    "cognitiveLevel": "Apply",
+    "explanation": "The best match is “HTML semantics”: it covers structuring page content with meaningful elements. “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses.",
+    "cognitiveLevel": "Understand",
     "GA": "GA2",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "web-technologies-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Accessibility and security",
       "HTTP and URLs",
+      "HTML semantics",
       "CSS layout",
-      "JavaScript and the DOM"
+      "Accessibility and security"
     ],
     "answer": 2,
-    "explanation": "The best match is “CSS layout”: it covers controlling layout, presentation and responsive behavior. “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA4",
+    "explanation": "The best match is “CSS layout”: it covers controlling layout, presentation and responsive behavior. “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “HTML semantics” instead concerns structuring page content with meaningful elements; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
     "competency": "code reading/debugging",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "web-technologies-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "HTML semantics",
+      "CSS layout",
       "JavaScript and the DOM",
-      "Accessibility and security",
-      "HTTP and URLs"
+      "HTTP and URLs",
+      "HTML semantics"
     ],
     "answer": 1,
-    "explanation": "The best match is “JavaScript and the DOM”: it covers responding to user events and updating page behavior. “HTML semantics” instead concerns structuring page content with meaningful elements; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses.",
-    "cognitiveLevel": "Understand",
+    "explanation": "The best match is “JavaScript and the DOM”: it covers responding to user events and updating page behavior. “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “HTML semantics” instead concerns structuring page content with meaningful elements.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "secure engineering",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "web-technologies-sample-5",
@@ -88,15 +88,315 @@
     "language": null,
     "options": [
       "Accessibility and security",
+      "HTML semantics",
+      "CSS layout",
+      "JavaScript and the DOM"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Accessibility and security”: it covers building pages that work for assistive technology and resist common attacks. “HTML semantics” instead concerns structuring page content with meaningful elements; “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "web-technologies-sample-6",
+    "course": "Web Technologies",
+    "topic": "HTTP and URLs",
+    "question": "A learner needs to understand understanding how browsers and servers exchange requests and responses. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "HTML semantics",
+      "JavaScript and the DOM",
+      "Accessibility and security",
+      "HTTP and URLs"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “HTTP and URLs”: it covers understanding how browsers and servers exchange requests and responses. “HTML semantics” instead concerns structuring page content with meaningful elements; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-7",
+    "course": "Web Technologies",
+    "topic": "HTML semantics",
+    "question": "Which course area would help explain structuring page content with meaningful elements to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Accessibility and security",
       "HTTP and URLs",
       "HTML semantics",
       "CSS layout"
     ],
+    "answer": 2,
+    "explanation": "The best match is “HTML semantics”: it covers structuring page content with meaningful elements. “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “CSS layout” instead concerns controlling layout, presentation and responsive behavior.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-8",
+    "course": "Web Technologies",
+    "topic": "CSS layout",
+    "question": "A project brief describes controlling layout, presentation and responsive behavior. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "HTML semantics",
+      "CSS layout",
+      "JavaScript and the DOM",
+      "HTTP and URLs"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “CSS layout”: it covers controlling layout, presentation and responsive behavior. “HTML semantics” instead concerns structuring page content with meaningful elements; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-9",
+    "course": "Web Technologies",
+    "topic": "JavaScript and the DOM",
+    "question": "Which topic should a student connect with the goal of responding to user events and updating page behavior?",
+    "code": null,
+    "language": null,
+    "options": [
+      "JavaScript and the DOM",
+      "Accessibility and security",
+      "HTML semantics",
+      "CSS layout"
+    ],
     "answer": 0,
-    "explanation": "The best match is “Accessibility and security”: it covers building pages that work for assistive technology and resist common attacks. “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “HTML semantics” instead concerns structuring page content with meaningful elements; “CSS layout” instead concerns controlling layout, presentation and responsive behavior.",
+    "explanation": "The best match is “JavaScript and the DOM”: it covers responding to user events and updating page behavior. “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTML semantics” instead concerns structuring page content with meaningful elements; “CSS layout” instead concerns controlling layout, presentation and responsive behavior.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-10",
+    "course": "Web Technologies",
+    "topic": "Accessibility and security",
+    "question": "A team is planning work around building pages that work for assistive technology and resist common attacks. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "HTTP and URLs",
+      "CSS layout",
+      "JavaScript and the DOM",
+      "Accessibility and security"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Accessibility and security”: it covers building pages that work for assistive technology and resist common attacks. “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-11",
+    "course": "Web Technologies",
+    "topic": "HTTP and URLs",
+    "question": "Which course topic gives the best starting point for reasoning about understanding how browsers and servers exchange requests and responses?",
+    "code": null,
+    "language": null,
+    "options": [
+      "CSS layout",
+      "Accessibility and security",
+      "HTTP and URLs",
+      "HTML semantics"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “HTTP and URLs”: it covers understanding how browsers and servers exchange requests and responses. “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTML semantics” instead concerns structuring page content with meaningful elements.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "web-technologies-sample-12",
+    "course": "Web Technologies",
+    "topic": "HTML semantics",
+    "question": "A study group is asked to discuss structuring page content with meaningful elements. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "HTTP and URLs",
+      "HTML semantics",
+      "CSS layout",
+      "JavaScript and the DOM"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “HTML semantics”: it covers structuring page content with meaningful elements. “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "web-technologies-sample-13",
+    "course": "Web Technologies",
+    "topic": "CSS layout",
+    "question": "Which lesson would best prepare someone to work with controlling layout, presentation and responsive behavior?",
+    "code": null,
+    "language": null,
+    "options": [
+      "CSS layout",
+      "JavaScript and the DOM",
+      "Accessibility and security",
+      "HTML semantics"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “CSS layout”: it covers controlling layout, presentation and responsive behavior. “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTML semantics” instead concerns structuring page content with meaningful elements.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "web-technologies-sample-14",
+    "course": "Web Technologies",
+    "topic": "JavaScript and the DOM",
+    "question": "A technical task involves responding to user events and updating page behavior. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Accessibility and security",
+      "HTTP and URLs",
+      "CSS layout",
+      "JavaScript and the DOM"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “JavaScript and the DOM”: it covers responding to user events and updating page behavior. “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “CSS layout” instead concerns controlling layout, presentation and responsive behavior.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "web-technologies-sample-15",
+    "course": "Web Technologies",
+    "topic": "Accessibility and security",
+    "question": "Which concept would you select to investigate a problem involving building pages that work for assistive technology and resist common attacks?",
+    "code": null,
+    "language": null,
+    "options": [
+      "HTML semantics",
+      "JavaScript and the DOM",
+      "Accessibility and security",
+      "HTTP and URLs"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Accessibility and security”: it covers building pages that work for assistive technology and resist common attacks. “HTML semantics” instead concerns structuring page content with meaningful elements; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses.",
     "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Hard"
+  },
+  {
+    "id": "web-technologies-sample-16",
+    "course": "Web Technologies",
+    "topic": "HTTP and URLs",
+    "question": "A student is revising understanding how browsers and servers exchange requests and responses. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "JavaScript and the DOM",
+      "HTTP and URLs",
+      "HTML semantics",
+      "CSS layout"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “HTTP and URLs”: it covers understanding how browsers and servers exchange requests and responses. “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “HTML semantics” instead concerns structuring page content with meaningful elements; “CSS layout” instead concerns controlling layout, presentation and responsive behavior.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-17",
+    "course": "Web Technologies",
+    "topic": "HTML semantics",
+    "question": "Which topic is most useful when a system must support structuring page content with meaningful elements?",
+    "code": null,
+    "language": null,
+    "options": [
+      "HTML semantics",
+      "CSS layout",
+      "JavaScript and the DOM",
+      "Accessibility and security"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “HTML semantics”: it covers structuring page content with meaningful elements. “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-18",
+    "course": "Web Technologies",
+    "topic": "CSS layout",
+    "question": "A design review raises the need for controlling layout, presentation and responsive behavior. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "JavaScript and the DOM",
+      "Accessibility and security",
+      "HTTP and URLs",
+      "CSS layout"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “CSS layout”: it covers controlling layout, presentation and responsive behavior. “JavaScript and the DOM” instead concerns responding to user events and updating page behavior; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-19",
+    "course": "Web Technologies",
+    "topic": "JavaScript and the DOM",
+    "question": "Which course topic should be applied to a task focused on responding to user events and updating page behavior?",
+    "code": null,
+    "language": null,
+    "options": [
+      "HTTP and URLs",
+      "HTML semantics",
+      "JavaScript and the DOM",
+      "Accessibility and security"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “JavaScript and the DOM”: it covers responding to user events and updating page behavior. “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “HTML semantics” instead concerns structuring page content with meaningful elements; “Accessibility and security” instead concerns building pages that work for assistive technology and resist common attacks.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "web-technologies-sample-20",
+    "course": "Web Technologies",
+    "topic": "Accessibility and security",
+    "question": "A scenario asks for an approach to building pages that work for assistive technology and resist common attacks. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "CSS layout",
+      "Accessibility and security",
+      "HTTP and URLs",
+      "HTML semantics"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Accessibility and security”: it covers building pages that work for assistive technology and resist common attacks. “CSS layout” instead concerns controlling layout, presentation and responsive behavior; “HTTP and URLs” instead concerns understanding how browsers and servers exchange requests and responses; “HTML semantics” instead concerns structuring page content with meaningful elements.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
   }
 ]

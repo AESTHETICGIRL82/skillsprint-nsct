@@ -7,15 +7,15 @@
     "code": null,
     "language": null,
     "options": [
-      "Code quality",
       "Version control",
       "Build and integration",
+      "Refactoring",
       "Modular design"
     ],
     "answer": 3,
-    "explanation": "The best match is “Modular design”: it covers breaking an implementation into modules with clear responsibilities. “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Build and integration” instead concerns automating repeatable builds and combining changes safely.",
-    "cognitiveLevel": "Understand",
-    "GA": "GA3",
+    "explanation": "The best match is “Modular design”: it covers breaking an implementation into modules with clear responsibilities. “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Refactoring” instead concerns improving internal structure without changing externally visible behavior.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
     "competency": "software/system design",
     "difficulty": "Easy"
   },
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Build and integration",
       "Refactoring",
+      "Modular design",
       "Code quality",
-      "Version control"
+      "Build and integration"
     ],
     "answer": 2,
-    "explanation": "The best match is “Code quality”: it covers making code understandable, maintainable and consistent with conventions. “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA2",
+    "explanation": "The best match is “Code quality”: it covers making code understandable, maintainable and consistent with conventions. “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Build and integration” instead concerns automating repeatable builds and combining changes safely.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA4",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "software-construction-and-development-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Modular design",
+      "Code quality",
       "Version control",
-      "Build and integration",
-      "Refactoring"
+      "Refactoring",
+      "Modular design"
     ],
     "answer": 1,
-    "explanation": "The best match is “Version control”: it covers tracking changes so collaborators can review and restore earlier versions. “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Refactoring” instead concerns improving internal structure without changing externally visible behavior.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA4",
+    "explanation": "The best match is “Version control”: it covers tracking changes so collaborators can review and restore earlier versions. “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
     "competency": "code reading/debugging",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "software-construction-and-development-sample-4",
@@ -68,16 +68,16 @@
     "language": null,
     "options": [
       "Build and integration",
-      "Refactoring",
       "Modular design",
-      "Code quality"
+      "Code quality",
+      "Version control"
     ],
     "answer": 0,
-    "explanation": "The best match is “Build and integration”: it covers automating repeatable builds and combining changes safely. “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions.",
-    "cognitiveLevel": "Apply",
+    "explanation": "The best match is “Build and integration”: it covers automating repeatable builds and combining changes safely. “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "secure engineering",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "software-construction-and-development-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Code quality",
+      "Version control",
+      "Build and integration",
+      "Refactoring"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Refactoring”: it covers improving internal structure without changing externally visible behavior. “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Build and integration” instead concerns automating repeatable builds and combining changes safely.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "software-construction-and-development-sample-6",
+    "course": "Software Construction & Development",
+    "topic": "Modular design",
+    "question": "A learner needs to understand breaking an implementation into modules with clear responsibilities. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Build and integration",
+      "Refactoring",
+      "Modular design",
+      "Code quality"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Modular design”: it covers breaking an implementation into modules with clear responsibilities. “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-7",
+    "course": "Software Construction & Development",
+    "topic": "Code quality",
+    "question": "Which course area would help explain making code understandable, maintainable and consistent with conventions to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Modular design",
       "Code quality",
       "Version control",
       "Refactoring"
     ],
+    "answer": 1,
+    "explanation": "The best match is “Code quality”: it covers making code understandable, maintainable and consistent with conventions. “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Refactoring” instead concerns improving internal structure without changing externally visible behavior.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-8",
+    "course": "Software Construction & Development",
+    "topic": "Version control",
+    "question": "A project brief describes tracking changes so collaborators can review and restore earlier versions. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Version control",
+      "Build and integration",
+      "Modular design",
+      "Code quality"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Version control”: it covers tracking changes so collaborators can review and restore earlier versions. “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-9",
+    "course": "Software Construction & Development",
+    "topic": "Build and integration",
+    "question": "Which topic should a student connect with the goal of automating repeatable builds and combining changes safely?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Refactoring",
+      "Code quality",
+      "Version control",
+      "Build and integration"
+    ],
     "answer": 3,
-    "explanation": "The best match is “Refactoring”: it covers improving internal structure without changing externally visible behavior. “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions.",
+    "explanation": "The best match is “Build and integration”: it covers automating repeatable builds and combining changes safely. “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-10",
+    "course": "Software Construction & Development",
+    "topic": "Refactoring",
+    "question": "A team is planning work around improving internal structure without changing externally visible behavior. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Version control",
+      "Build and integration",
+      "Refactoring",
+      "Modular design"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Refactoring”: it covers improving internal structure without changing externally visible behavior. “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities.",
     "cognitiveLevel": "Understand",
     "GA": "GA5",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-11",
+    "course": "Software Construction & Development",
+    "topic": "Modular design",
+    "question": "Which course topic gives the best starting point for reasoning about breaking an implementation into modules with clear responsibilities?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Refactoring",
+      "Modular design",
+      "Code quality",
+      "Version control"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Modular design”: it covers breaking an implementation into modules with clear responsibilities. “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-construction-and-development-sample-12",
+    "course": "Software Construction & Development",
+    "topic": "Code quality",
+    "question": "A study group is asked to discuss making code understandable, maintainable and consistent with conventions. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Code quality",
+      "Version control",
+      "Build and integration",
+      "Modular design"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Code quality”: it covers making code understandable, maintainable and consistent with conventions. “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-construction-and-development-sample-13",
+    "course": "Software Construction & Development",
+    "topic": "Version control",
+    "question": "Which lesson would best prepare someone to work with tracking changes so collaborators can review and restore earlier versions?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Build and integration",
+      "Refactoring",
+      "Code quality",
+      "Version control"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Version control”: it covers tracking changes so collaborators can review and restore earlier versions. “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-construction-and-development-sample-14",
+    "course": "Software Construction & Development",
+    "topic": "Build and integration",
+    "question": "A technical task involves automating repeatable builds and combining changes safely. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Modular design",
+      "Version control",
+      "Build and integration",
+      "Refactoring"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Build and integration”: it covers automating repeatable builds and combining changes safely. “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Refactoring” instead concerns improving internal structure without changing externally visible behavior.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-construction-and-development-sample-15",
+    "course": "Software Construction & Development",
+    "topic": "Refactoring",
+    "question": "Which concept would you select to investigate a problem involving improving internal structure without changing externally visible behavior?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Build and integration",
+      "Refactoring",
+      "Modular design",
+      "Code quality"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Refactoring”: it covers improving internal structure without changing externally visible behavior. “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "software-construction-and-development-sample-16",
+    "course": "Software Construction & Development",
+    "topic": "Modular design",
+    "question": "A student is revising breaking an implementation into modules with clear responsibilities. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Modular design",
+      "Code quality",
+      "Version control",
+      "Build and integration"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Modular design”: it covers breaking an implementation into modules with clear responsibilities. “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Build and integration” instead concerns automating repeatable builds and combining changes safely.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-17",
+    "course": "Software Construction & Development",
+    "topic": "Code quality",
+    "question": "Which topic is most useful when a system must support making code understandable, maintainable and consistent with conventions?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Version control",
+      "Build and integration",
+      "Refactoring",
+      "Code quality"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Code quality”: it covers making code understandable, maintainable and consistent with conventions. “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions; “Build and integration” instead concerns automating repeatable builds and combining changes safely; “Refactoring” instead concerns improving internal structure without changing externally visible behavior.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-18",
+    "course": "Software Construction & Development",
+    "topic": "Version control",
+    "question": "A design review raises the need for tracking changes so collaborators can review and restore earlier versions. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Refactoring",
+      "Modular design",
+      "Version control",
+      "Build and integration"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Version control”: it covers tracking changes so collaborators can review and restore earlier versions. “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Build and integration” instead concerns automating repeatable builds and combining changes safely.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-19",
+    "course": "Software Construction & Development",
+    "topic": "Build and integration",
+    "question": "Which course topic should be applied to a task focused on automating repeatable builds and combining changes safely?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Code quality",
+      "Build and integration",
+      "Refactoring",
+      "Modular design"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Build and integration”: it covers automating repeatable builds and combining changes safely. “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Refactoring” instead concerns improving internal structure without changing externally visible behavior; “Modular design” instead concerns breaking an implementation into modules with clear responsibilities.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "secure engineering",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "software-construction-and-development-sample-20",
+    "course": "Software Construction & Development",
+    "topic": "Refactoring",
+    "question": "A scenario asks for an approach to improving internal structure without changing externally visible behavior. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Refactoring",
+      "Modular design",
+      "Code quality",
+      "Version control"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Refactoring”: it covers improving internal structure without changing externally visible behavior. “Modular design” instead concerns breaking an implementation into modules with clear responsibilities; “Code quality” instead concerns making code understandable, maintainable and consistent with conventions; “Version control” instead concerns tracking changes so collaborators can review and restore earlier versions.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
   }
 ]

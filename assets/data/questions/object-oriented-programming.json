@@ -7,15 +7,15 @@
     "code": null,
     "language": null,
     "options": [
-      "Polymorphism",
+      "Composition and interfaces",
       "Classes and objects",
-      "Encapsulation",
-      "Inheritance"
+      "Inheritance",
+      "Polymorphism"
     ],
     "answer": 1,
-    "explanation": "The best match is “Classes and objects”: it covers creating instances from definitions that combine state and behavior. “Polymorphism” instead concerns allowing one interface to support different implementations; “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Inheritance” instead concerns deriving a specialized type from a more general type.",
-    "cognitiveLevel": "Understand",
-    "GA": "GA3",
+    "explanation": "The best match is “Classes and objects”: it covers creating instances from definitions that combine state and behavior. “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Inheritance” instead concerns deriving a specialized type from a more general type; “Polymorphism” instead concerns allowing one interface to support different implementations.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA4",
     "competency": "code reading/debugging",
     "difficulty": "Easy"
   },
@@ -28,16 +28,16 @@
     "language": null,
     "options": [
       "Encapsulation",
-      "Inheritance",
       "Polymorphism",
-      "Composition and interfaces"
+      "Composition and interfaces",
+      "Classes and objects"
     ],
     "answer": 0,
-    "explanation": "The best match is “Encapsulation”: it covers hiding internal state behind a controlled public interface. “Inheritance” instead concerns deriving a specialized type from a more general type; “Polymorphism” instead concerns allowing one interface to support different implementations; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy.",
-    "cognitiveLevel": "Analyze",
+    "explanation": "The best match is “Encapsulation”: it covers hiding internal state behind a controlled public interface. “Polymorphism” instead concerns allowing one interface to support different implementations; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior.",
+    "cognitiveLevel": "Understand",
     "GA": "GA2",
     "competency": "software/system design",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "object-oriented-programming-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Polymorphism",
       "Composition and interfaces",
       "Classes and objects",
+      "Encapsulation",
       "Inheritance"
     ],
     "answer": 3,
-    "explanation": "The best match is “Inheritance”: it covers deriving a specialized type from a more general type. “Polymorphism” instead concerns allowing one interface to support different implementations; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior.",
-    "cognitiveLevel": "Evaluate",
-    "GA": "GA5",
+    "explanation": "The best match is “Inheritance”: it covers deriving a specialized type from a more general type. “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Encapsulation” instead concerns hiding internal state behind a controlled public interface.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
     "competency": "process/testing/tooling",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "object-oriented-programming-sample-4",
@@ -67,17 +67,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Classes and objects",
       "Encapsulation",
+      "Inheritance",
       "Polymorphism",
-      "Composition and interfaces"
+      "Classes and objects"
     ],
     "answer": 2,
-    "explanation": "The best match is “Polymorphism”: it covers allowing one interface to support different implementations. “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy.",
-    "cognitiveLevel": "Apply",
+    "explanation": "The best match is “Polymorphism”: it covers allowing one interface to support different implementations. “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Inheritance” instead concerns deriving a specialized type from a more general type; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA2",
     "competency": "algorithms",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "object-oriented-programming-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Polymorphism",
+      "Composition and interfaces",
+      "Encapsulation",
+      "Inheritance"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Composition and interfaces”: it covers assembling behavior from collaborating objects rather than a deep type hierarchy. “Polymorphism” instead concerns allowing one interface to support different implementations; “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Inheritance” instead concerns deriving a specialized type from a more general type.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "object-oriented-programming-sample-6",
+    "course": "Object Oriented Programming",
+    "topic": "Classes and objects",
+    "question": "A learner needs to understand creating instances from definitions that combine state and behavior. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Classes and objects",
+      "Encapsulation",
+      "Polymorphism",
+      "Composition and interfaces"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Classes and objects”: it covers creating instances from definitions that combine state and behavior. “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Polymorphism” instead concerns allowing one interface to support different implementations; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-7",
+    "course": "Object Oriented Programming",
+    "topic": "Encapsulation",
+    "question": "Which course area would help explain hiding internal state behind a controlled public interface to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Inheritance",
       "Composition and interfaces",
       "Classes and objects",
       "Encapsulation"
     ],
-    "answer": 1,
-    "explanation": "The best match is “Composition and interfaces”: it covers assembling behavior from collaborating objects rather than a deep type hierarchy. “Inheritance” instead concerns deriving a specialized type from a more general type; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Encapsulation” instead concerns hiding internal state behind a controlled public interface.",
-    "cognitiveLevel": "Understand",
+    "answer": 3,
+    "explanation": "The best match is “Encapsulation”: it covers hiding internal state behind a controlled public interface. “Inheritance” instead concerns deriving a specialized type from a more general type; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-8",
+    "course": "Object Oriented Programming",
+    "topic": "Inheritance",
+    "question": "A project brief describes deriving a specialized type from a more general type. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Classes and objects",
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Inheritance”: it covers deriving a specialized type from a more general type. “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Polymorphism” instead concerns allowing one interface to support different implementations.",
+    "cognitiveLevel": "Evaluate",
     "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-9",
+    "course": "Object Oriented Programming",
+    "topic": "Polymorphism",
+    "question": "Which topic should a student connect with the goal of allowing one interface to support different implementations?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Inheritance",
+      "Polymorphism",
+      "Composition and interfaces",
+      "Encapsulation"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Polymorphism”: it covers allowing one interface to support different implementations. “Inheritance” instead concerns deriving a specialized type from a more general type; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Encapsulation” instead concerns hiding internal state behind a controlled public interface.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-10",
+    "course": "Object Oriented Programming",
+    "topic": "Composition and interfaces",
+    "question": "A team is planning work around assembling behavior from collaborating objects rather than a deep type hierarchy. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Composition and interfaces",
+      "Classes and objects",
+      "Inheritance",
+      "Polymorphism"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Composition and interfaces”: it covers assembling behavior from collaborating objects rather than a deep type hierarchy. “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Inheritance” instead concerns deriving a specialized type from a more general type; “Polymorphism” instead concerns allowing one interface to support different implementations.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
     "competency": "performance/capacity estimation",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-11",
+    "course": "Object Oriented Programming",
+    "topic": "Classes and objects",
+    "question": "Which course topic gives the best starting point for reasoning about creating instances from definitions that combine state and behavior?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Encapsulation",
+      "Inheritance",
+      "Composition and interfaces",
+      "Classes and objects"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Classes and objects”: it covers creating instances from definitions that combine state and behavior. “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Inheritance” instead concerns deriving a specialized type from a more general type; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "object-oriented-programming-sample-12",
+    "course": "Object Oriented Programming",
+    "topic": "Encapsulation",
+    "question": "A study group is asked to discuss hiding internal state behind a controlled public interface. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Polymorphism",
+      "Classes and objects",
+      "Encapsulation",
+      "Inheritance"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Encapsulation”: it covers hiding internal state behind a controlled public interface. “Polymorphism” instead concerns allowing one interface to support different implementations; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Inheritance” instead concerns deriving a specialized type from a more general type.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "object-oriented-programming-sample-13",
+    "course": "Object Oriented Programming",
+    "topic": "Inheritance",
+    "question": "Which lesson would best prepare someone to work with deriving a specialized type from a more general type?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism",
+      "Composition and interfaces"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Inheritance”: it covers deriving a specialized type from a more general type. “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Polymorphism” instead concerns allowing one interface to support different implementations; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "object-oriented-programming-sample-14",
+    "course": "Object Oriented Programming",
+    "topic": "Polymorphism",
+    "question": "A technical task involves allowing one interface to support different implementations. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Polymorphism",
+      "Composition and interfaces",
+      "Classes and objects",
+      "Inheritance"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Polymorphism”: it covers allowing one interface to support different implementations. “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Inheritance” instead concerns deriving a specialized type from a more general type.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "object-oriented-programming-sample-15",
+    "course": "Object Oriented Programming",
+    "topic": "Composition and interfaces",
+    "question": "Which concept would you select to investigate a problem involving assembling behavior from collaborating objects rather than a deep type hierarchy?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Classes and objects",
+      "Encapsulation",
+      "Polymorphism",
+      "Composition and interfaces"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Composition and interfaces”: it covers assembling behavior from collaborating objects rather than a deep type hierarchy. “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Polymorphism” instead concerns allowing one interface to support different implementations.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "object-oriented-programming-sample-16",
+    "course": "Object Oriented Programming",
+    "topic": "Classes and objects",
+    "question": "A student is revising creating instances from definitions that combine state and behavior. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Inheritance",
+      "Polymorphism",
+      "Classes and objects",
+      "Encapsulation"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Classes and objects”: it covers creating instances from definitions that combine state and behavior. “Inheritance” instead concerns deriving a specialized type from a more general type; “Polymorphism” instead concerns allowing one interface to support different implementations; “Encapsulation” instead concerns hiding internal state behind a controlled public interface.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-17",
+    "course": "Object Oriented Programming",
+    "topic": "Encapsulation",
+    "question": "Which topic is most useful when a system must support hiding internal state behind a controlled public interface?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Composition and interfaces",
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Encapsulation”: it covers hiding internal state behind a controlled public interface. “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Inheritance” instead concerns deriving a specialized type from a more general type; “Polymorphism” instead concerns allowing one interface to support different implementations.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-18",
+    "course": "Object Oriented Programming",
+    "topic": "Inheritance",
+    "question": "A design review raises the need for deriving a specialized type from a more general type. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Inheritance",
+      "Polymorphism",
+      "Composition and interfaces",
+      "Classes and objects"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Inheritance”: it covers deriving a specialized type from a more general type. “Polymorphism” instead concerns allowing one interface to support different implementations; “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-19",
+    "course": "Object Oriented Programming",
+    "topic": "Polymorphism",
+    "question": "Which course topic should be applied to a task focused on allowing one interface to support different implementations?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Composition and interfaces",
+      "Classes and objects",
+      "Encapsulation",
+      "Polymorphism"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Polymorphism”: it covers allowing one interface to support different implementations. “Composition and interfaces” instead concerns assembling behavior from collaborating objects rather than a deep type hierarchy; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior; “Encapsulation” instead concerns hiding internal state behind a controlled public interface.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "object-oriented-programming-sample-20",
+    "course": "Object Oriented Programming",
+    "topic": "Composition and interfaces",
+    "question": "A scenario asks for an approach to assembling behavior from collaborating objects rather than a deep type hierarchy. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Encapsulation",
+      "Inheritance",
+      "Composition and interfaces",
+      "Classes and objects"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Composition and interfaces”: it covers assembling behavior from collaborating objects rather than a deep type hierarchy. “Encapsulation” instead concerns hiding internal state behind a controlled public interface; “Inheritance” instead concerns deriving a specialized type from a more general type; “Classes and objects” instead concerns creating instances from definitions that combine state and behavior.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
   }
 ]

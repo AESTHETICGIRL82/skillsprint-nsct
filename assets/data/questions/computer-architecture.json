@@ -7,13 +7,13 @@
     "code": null,
     "language": null,
     "options": [
-      "Datapaths and control",
       "Pipelining",
       "Memory hierarchy",
+      "I/O and performance",
       "Instruction sets"
     ],
     "answer": 3,
-    "explanation": "The best match is “Instruction sets”: it covers defining the operations and programmer-visible state of a processor. “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “Pipelining” instead concerns overlapping instruction stages to improve throughput; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time.",
+    "explanation": "The best match is “Instruction sets”: it covers defining the operations and programmer-visible state of a processor. “Pipelining” instead concerns overlapping instruction stages to improve throughput; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks.",
     "cognitiveLevel": "Apply",
     "GA": "GA4",
     "competency": "algorithms",
@@ -27,17 +27,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Memory hierarchy",
       "I/O and performance",
+      "Instruction sets",
       "Datapaths and control",
-      "Pipelining"
+      "Memory hierarchy"
     ],
     "answer": 2,
-    "explanation": "The best match is “Datapaths and control”: it covers moving data through execution units under coordinated control signals. “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Pipelining” instead concerns overlapping instruction stages to improve throughput.",
-    "cognitiveLevel": "Evaluate",
+    "explanation": "The best match is “Datapaths and control”: it covers moving data through execution units under coordinated control signals. “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time.",
+    "cognitiveLevel": "Understand",
     "GA": "GA2",
     "competency": "performance/capacity estimation",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "computer-architecture-sample-3",
@@ -47,17 +47,17 @@
     "code": null,
     "language": null,
     "options": [
-      "Instruction sets",
+      "Datapaths and control",
       "Pipelining",
-      "Memory hierarchy",
-      "I/O and performance"
+      "I/O and performance",
+      "Instruction sets"
     ],
     "answer": 1,
-    "explanation": "The best match is “Pipelining”: it covers overlapping instruction stages to improve throughput. “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks.",
-    "cognitiveLevel": "Understand",
+    "explanation": "The best match is “Pipelining”: it covers overlapping instruction stages to improve throughput. “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor.",
+    "cognitiveLevel": "Analyze",
     "GA": "GA3",
     "competency": "code reading/debugging",
-    "difficulty": "Medium"
+    "difficulty": "Easy"
   },
   {
     "id": "computer-architecture-sample-4",
@@ -68,16 +68,16 @@
     "language": null,
     "options": [
       "Memory hierarchy",
-      "I/O and performance",
       "Instruction sets",
-      "Datapaths and control"
+      "Datapaths and control",
+      "Pipelining"
     ],
     "answer": 0,
-    "explanation": "The best match is “Memory hierarchy”: it covers using multiple storage levels to balance capacity, cost and access time. “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals.",
-    "cognitiveLevel": "Analyze",
-    "GA": "GA5",
+    "explanation": "The best match is “Memory hierarchy”: it covers using multiple storage levels to balance capacity, cost and access time. “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “Pipelining” instead concerns overlapping instruction stages to improve throughput.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
     "competency": "software/system design",
-    "difficulty": "Hard"
+    "difficulty": "Easy"
   },
   {
     "id": "computer-architecture-sample-5",
@@ -87,16 +87,316 @@
     "code": null,
     "language": null,
     "options": [
+      "Datapaths and control",
+      "Pipelining",
+      "Memory hierarchy",
+      "I/O and performance"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “I/O and performance”: it covers moving data between a processor and external devices while measuring bottlenecks. “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “Pipelining” instead concerns overlapping instruction stages to improve throughput; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "process/testing/tooling",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "computer-architecture-sample-6",
+    "course": "Computer Architecture",
+    "topic": "Instruction sets",
+    "question": "A learner needs to understand defining the operations and programmer-visible state of a processor. Which topic should they review first?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Memory hierarchy",
+      "I/O and performance",
+      "Instruction sets",
+      "Datapaths and control"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Instruction sets”: it covers defining the operations and programmer-visible state of a processor. “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-7",
+    "course": "Computer Architecture",
+    "topic": "Datapaths and control",
+    "question": "Which course area would help explain moving data through execution units under coordinated control signals to a new team member?",
+    "code": null,
+    "language": null,
+    "options": [
       "Instruction sets",
       "Datapaths and control",
       "Pipelining",
       "I/O and performance"
     ],
+    "answer": 1,
+    "explanation": "The best match is “Datapaths and control”: it covers moving data through execution units under coordinated control signals. “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Pipelining” instead concerns overlapping instruction stages to improve throughput; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-8",
+    "course": "Computer Architecture",
+    "topic": "Pipelining",
+    "question": "A project brief describes overlapping instruction stages to improve throughput. Which topic from this course applies?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Pipelining",
+      "Memory hierarchy",
+      "Instruction sets",
+      "Datapaths and control"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Pipelining”: it covers overlapping instruction stages to improve throughput. “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-9",
+    "course": "Computer Architecture",
+    "topic": "Memory hierarchy",
+    "question": "Which topic should a student connect with the goal of using multiple storage levels to balance capacity, cost and access time?",
+    "code": null,
+    "language": null,
+    "options": [
+      "I/O and performance",
+      "Datapaths and control",
+      "Pipelining",
+      "Memory hierarchy"
+    ],
     "answer": 3,
+    "explanation": "The best match is “Memory hierarchy”: it covers using multiple storage levels to balance capacity, cost and access time. “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “Pipelining” instead concerns overlapping instruction stages to improve throughput.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-10",
+    "course": "Computer Architecture",
+    "topic": "I/O and performance",
+    "question": "A team is planning work around moving data between a processor and external devices while measuring bottlenecks. Which course concept is relevant?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Pipelining",
+      "Memory hierarchy",
+      "I/O and performance",
+      "Instruction sets"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “I/O and performance”: it covers moving data between a processor and external devices while measuring bottlenecks. “Pipelining” instead concerns overlapping instruction stages to improve throughput; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-11",
+    "course": "Computer Architecture",
+    "topic": "Instruction sets",
+    "question": "Which course topic gives the best starting point for reasoning about defining the operations and programmer-visible state of a processor?",
+    "code": null,
+    "language": null,
+    "options": [
+      "I/O and performance",
+      "Instruction sets",
+      "Datapaths and control",
+      "Pipelining"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Instruction sets”: it covers defining the operations and programmer-visible state of a processor. “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “Pipelining” instead concerns overlapping instruction stages to improve throughput.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA5",
+    "competency": "algorithms",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "computer-architecture-sample-12",
+    "course": "Computer Architecture",
+    "topic": "Datapaths and control",
+    "question": "A study group is asked to discuss moving data through execution units under coordinated control signals. Which topic should guide its notes?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Datapaths and control",
+      "Pipelining",
+      "Memory hierarchy",
+      "Instruction sets"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Datapaths and control”: it covers moving data through execution units under coordinated control signals. “Pipelining” instead concerns overlapping instruction stages to improve throughput; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "computer-architecture-sample-13",
+    "course": "Computer Architecture",
+    "topic": "Pipelining",
+    "question": "Which lesson would best prepare someone to work with overlapping instruction stages to improve throughput?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Memory hierarchy",
+      "I/O and performance",
+      "Datapaths and control",
+      "Pipelining"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Pipelining”: it covers overlapping instruction stages to improve throughput. “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA4",
+    "competency": "code reading/debugging",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "computer-architecture-sample-14",
+    "course": "Computer Architecture",
+    "topic": "Memory hierarchy",
+    "question": "A technical task involves using multiple storage levels to balance capacity, cost and access time. Which course topic is most closely related?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Instruction sets",
+      "Pipelining",
+      "Memory hierarchy",
+      "I/O and performance"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Memory hierarchy”: it covers using multiple storage levels to balance capacity, cost and access time. “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Pipelining” instead concerns overlapping instruction stages to improve throughput; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA2",
+    "competency": "software/system design",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "computer-architecture-sample-15",
+    "course": "Computer Architecture",
+    "topic": "I/O and performance",
+    "question": "Which concept would you select to investigate a problem involving moving data between a processor and external devices while measuring bottlenecks?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Memory hierarchy",
+      "I/O and performance",
+      "Instruction sets",
+      "Datapaths and control"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “I/O and performance”: it covers moving data between a processor and external devices while measuring bottlenecks. “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA3",
+    "competency": "process/testing/tooling",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "computer-architecture-sample-16",
+    "course": "Computer Architecture",
+    "topic": "Instruction sets",
+    "question": "A student is revising defining the operations and programmer-visible state of a processor. Which course topic should they associate with it?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Instruction sets",
+      "Datapaths and control",
+      "Pipelining",
+      "Memory hierarchy"
+    ],
+    "answer": 0,
+    "explanation": "The best match is “Instruction sets”: it covers defining the operations and programmer-visible state of a processor. “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “Pipelining” instead concerns overlapping instruction stages to improve throughput; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time.",
+    "cognitiveLevel": "Apply",
+    "GA": "GA5",
+    "competency": "algorithms",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-17",
+    "course": "Computer Architecture",
+    "topic": "Datapaths and control",
+    "question": "Which topic is most useful when a system must support moving data through execution units under coordinated control signals?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Pipelining",
+      "Memory hierarchy",
+      "I/O and performance",
+      "Datapaths and control"
+    ],
+    "answer": 3,
+    "explanation": "The best match is “Datapaths and control”: it covers moving data through execution units under coordinated control signals. “Pipelining” instead concerns overlapping instruction stages to improve throughput; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks.",
+    "cognitiveLevel": "Evaluate",
+    "GA": "GA2",
+    "competency": "performance/capacity estimation",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-18",
+    "course": "Computer Architecture",
+    "topic": "Pipelining",
+    "question": "A design review raises the need for overlapping instruction stages to improve throughput. Which course area fits?",
+    "code": null,
+    "language": null,
+    "options": [
+      "I/O and performance",
+      "Instruction sets",
+      "Pipelining",
+      "Memory hierarchy"
+    ],
+    "answer": 2,
+    "explanation": "The best match is “Pipelining”: it covers overlapping instruction stages to improve throughput. “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Memory hierarchy” instead concerns using multiple storage levels to balance capacity, cost and access time.",
+    "cognitiveLevel": "Understand",
+    "GA": "GA3",
+    "competency": "code reading/debugging",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-19",
+    "course": "Computer Architecture",
+    "topic": "Memory hierarchy",
+    "question": "Which course topic should be applied to a task focused on using multiple storage levels to balance capacity, cost and access time?",
+    "code": null,
+    "language": null,
+    "options": [
+      "Datapaths and control",
+      "Memory hierarchy",
+      "I/O and performance",
+      "Instruction sets"
+    ],
+    "answer": 1,
+    "explanation": "The best match is “Memory hierarchy”: it covers using multiple storage levels to balance capacity, cost and access time. “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “I/O and performance” instead concerns moving data between a processor and external devices while measuring bottlenecks; “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor.",
+    "cognitiveLevel": "Analyze",
+    "GA": "GA4",
+    "competency": "software/system design",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "computer-architecture-sample-20",
+    "course": "Computer Architecture",
+    "topic": "I/O and performance",
+    "question": "A scenario asks for an approach to moving data between a processor and external devices while measuring bottlenecks. Which topic is the closest match?",
+    "code": null,
+    "language": null,
+    "options": [
+      "I/O and performance",
+      "Instruction sets",
+      "Datapaths and control",
+      "Pipelining"
+    ],
+    "answer": 0,
     "explanation": "The best match is “I/O and performance”: it covers moving data between a processor and external devices while measuring bottlenecks. “Instruction sets” instead concerns defining the operations and programmer-visible state of a processor; “Datapaths and control” instead concerns moving data through execution units under coordinated control signals; “Pipelining” instead concerns overlapping instruction stages to improve throughput.",
     "cognitiveLevel": "Apply",
     "GA": "GA2",
     "competency": "process/testing/tooling",
-    "difficulty": "Easy"
+    "difficulty": "Medium"
   }
 ]
